@@ -1,0 +1,8 @@
+# Reading List
+## Variational Information Bottleneck based Methods
+- [Explaining A Black-box By Using A Deep Variational Information Bottleneck Approach
+](https://arxiv.org/abs/1902.06918)
+- [Learning to Explain: An Information-Theoretic Perspective on Model Interpretation](https://arxiv.org/abs/1802.07814)
+- [GREEDY ATTACK AND GUMBEL ATTACK: GENERATING ADVERSARIAL EXAMPLES FOR DISCRETE DATA](https://arxiv.org/abs/1805.12316)
+- [Variational Information Planning for Sequential Decision Making](http://proceedings.mlr.press/v89/pacheco19a/pacheco19a.pdf)
+- [Towards a Deep and Unified Understanding of Deep Neural Models in NLP](https://www.microsoft.com/en-us/research/uploads/prod/2019/05/camera_paper_with_supp_3.pdf)
