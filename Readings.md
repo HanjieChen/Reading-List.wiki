@@ -1,5 +1,7 @@
 # Reading List
 ## Variational Information Bottleneck based Methods
+- [Restricting the Flow: Information Bottlenecks for Attribution](https://arxiv.org/abs/2001.00396)
+- [A Game Theoretic Approach to Class-wise Selective Rationalization](https://arxiv.org/abs/1910.12853)
 - [Explaining A Black-box By Using A Deep Variational Information Bottleneck Approach
 ](https://arxiv.org/abs/1902.06918)
 - [Learning to Explain: An Information-Theoretic Perspective on Model Interpretation](https://arxiv.org/abs/1802.07814)
