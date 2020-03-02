@@ -8,3 +8,7 @@
 - [GREEDY ATTACK AND GUMBEL ATTACK: GENERATING ADVERSARIAL EXAMPLES FOR DISCRETE DATA](https://arxiv.org/abs/1805.12316)
 - [Variational Information Planning for Sequential Decision Making](http://proceedings.mlr.press/v89/pacheco19a/pacheco19a.pdf)
 - [Towards a Deep and Unified Understanding of Deep Neural Models in NLP](https://www.microsoft.com/en-us/research/uploads/prod/2019/05/camera_paper_with_supp_3.pdf)
+
+## Learn masks for interpretation
+- [Learning to Explain: An Information-Theoretic Perspective on Model Interpretation](https://arxiv.org/abs/1802.07814)
+- [Towards Explanation of DNN-based Prediction with Guided Feature Inversion](https://arxiv.org/abs/1804.00506)
