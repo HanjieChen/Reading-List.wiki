@@ -15,3 +15,4 @@
 
 ## Learn with regularization
 - [Learning Credible Deep Neural Networks with Rationale Regularization](https://arxiv.org/abs/1908.05601)
+- [Incorporating Priors with Feature Attribution on Text Classification](https://arxiv.org/abs/1906.08286)
