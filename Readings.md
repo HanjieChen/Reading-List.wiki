@@ -16,3 +16,7 @@
 ## Learn with regularization
 - [Learning Credible Deep Neural Networks with Rationale Regularization](https://arxiv.org/abs/1908.05601)
 - [Incorporating Priors with Feature Attribution on Text Classification](https://arxiv.org/abs/1906.08286)
+
+## e-SNLI
+- [Generating Token-Level Explanations for Natural Language Inference](https://arxiv.org/abs/1904.10717)
+- [e-SNLI: Natural Language Inference with Natural Language Explanations](https://arxiv.org/abs/1812.01193)
