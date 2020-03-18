@@ -12,6 +12,7 @@
 ## Learn masks for interpretation
 - [Learning to Explain: An Information-Theoretic Perspective on Model Interpretation](https://arxiv.org/abs/1802.07814)
 - [Towards Explanation of DNN-based Prediction with Guided Feature Inversion](https://arxiv.org/abs/1804.00506)
+- [Self-Supervised Discovering of Causal Features: Towards Interpretable Reinforcement Learning](https://arxiv.org/pdf/2003.07069.pdf)
 
 ## Learn with regularization
 - [Learning Credible Deep Neural Networks with Rationale Regularization](https://arxiv.org/abs/1908.05601)
