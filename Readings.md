@@ -18,6 +18,9 @@
 - [Learning Credible Deep Neural Networks with Rationale Regularization](https://arxiv.org/abs/1908.05601)
 - [Incorporating Priors with Feature Attribution on Text Classification](https://arxiv.org/abs/1906.08286)
 
+## Improve interpretability and accuracy
+- [NEURAL GENERATORS OF SPARSE LOCAL LINEAR MODELS FOR ACHIEVING BOTH ACCURACY AND INTERPRETABILITY](https://arxiv.org/pdf/2003.06441.pdf)
+
 ## e-SNLI
 - [Generating Token-Level Explanations for Natural Language Inference](https://arxiv.org/abs/1904.10717)
 - [e-SNLI: Natural Language Inference with Natural Language Explanations](https://arxiv.org/abs/1812.01193)
