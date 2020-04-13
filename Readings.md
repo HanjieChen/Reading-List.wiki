@@ -9,6 +9,7 @@
 - [Variational Information Planning for Sequential Decision Making](http://proceedings.mlr.press/v89/pacheco19a/pacheco19a.pdf)
 - [Towards a Deep and Unified Understanding of Deep Neural Models in NLP](https://www.microsoft.com/en-us/research/uploads/prod/2019/05/camera_paper_with_supp_3.pdf)
 - [Specializing Word Embeddings (for Parsing) by Information Bottleneck](https://arxiv.org/pdf/1910.00163.pdf)
+- [Deep Variational Information Bottleneck](https://arxiv.org/abs/1612.00410)
 
 ## Learn masks for interpretation
 - [Learning to Explain: An Information-Theoretic Perspective on Model Interpretation](https://arxiv.org/abs/1802.07814)
