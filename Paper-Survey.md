@@ -7,3 +7,6 @@
 ## Influence Functions
 Find supporting training examples as explanations
 - [Explaining Black Box Predictions and Unveiling Data Artifacts through Influence Functions](https://arxiv.org/pdf/2005.06676.pdf)
+
+## Interpretation for analyzing tasks
+- [Designing and Interpreting Probes with Control Tasks](https://arxiv.org/pdf/1909.03368.pdf)
