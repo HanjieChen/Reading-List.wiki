@@ -3,3 +3,7 @@
 - [Interpreting Hierarchical Linguistic Interactions in DNNs](https://arxiv.org/pdf/2007.04298.pdf)
 - [Explaining Explanations: Axiomatic Feature Interactions for Deep Networks](https://arxiv.org/pdf/2002.04138.pdf)
 - [Perturbed Masking: Parameter-free Probing for Analyzing and Interpreting BERT](https://arxiv.org/pdf/2004.14786.pdf)
+
+## Influence Functions
+# Find supporting training examples as explanations
+- [Explaining Black Box Predictions and Unveiling Data Artifacts through Influence Functions](https://arxiv.org/pdf/2005.06676.pdf)
