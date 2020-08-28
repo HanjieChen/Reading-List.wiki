@@ -10,4 +10,4 @@ Find supporting training examples as explanations
 
 ## Interpretation for analyzing tasks
 - [Designing and Interpreting Probes with Control Tasks](https://arxiv.org/pdf/1909.03368.pdf)
-Explore whether the ELMo representations really encode the information for down-stream tasks (e.g POS tagging)
+Explore whether the ELMo representations really encode the linguistic structure for down-stream tasks (e.g POS tagging)
