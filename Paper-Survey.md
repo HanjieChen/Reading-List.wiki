@@ -5,5 +5,5 @@
 - [Perturbed Masking: Parameter-free Probing for Analyzing and Interpreting BERT](https://arxiv.org/pdf/2004.14786.pdf)
 
 ## Influence Functions
-# Find supporting training examples as explanations
+Find supporting training examples as explanations
 - [Explaining Black Box Predictions and Unveiling Data Artifacts through Influence Functions](https://arxiv.org/pdf/2005.06676.pdf)
