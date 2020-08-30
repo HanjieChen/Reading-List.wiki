@@ -13,3 +13,6 @@ Find supporting training examples as explanations
 Explore whether the ELMo representations really encode the linguistic structure for down-stream tasks (e.g POS tagging)
 - [Information-Theoretic Probing for Linguistic Structure](https://arxiv.org/pdf/2004.03061.pdf)
 Discuss the structure of the encoded information by BERT
+
+## Explainability Evaluation
+- [Explainability Fact Sheets: A Framework for Systematic Assessment of Explainable Approaches](https://arxiv.org/pdf/1912.05100.pdf)
