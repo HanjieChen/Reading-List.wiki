@@ -20,6 +20,7 @@ An overview of explainable AI
 - [Evaluating Explainable AI: Which Algorithmic Explanations Help Users Predict Model Behavior?](https://arxiv.org/pdf/2005.01831.pdf)
 Explore whether explanations can help user judgements. Proposed a way to generate counterfactual examples.
 - [Aligning Faithful Interpretations with their Social Attribution](https://arxiv.org/pdf/2006.01067.pdf)
+Faithfulness of interpretations.
 
 ## Interpretation Methods
 - [Interpretable Neural Predictions with Differentiable Binary Variables](https://arxiv.org/pdf/1905.08160.pdf)
