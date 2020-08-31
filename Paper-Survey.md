@@ -28,3 +28,4 @@ Very similar to our previous idea of using Beta distribution with reparameteriza
 
 ## Meta-learning for Few-Shot Text Classification
 - [FEW-SHOT TEXT CLASSIFICATION WITH DISTRIBUTIONAL SIGNATURES](https://arxiv.org/pdf/1908.06039.pdf)
+Another application of integrating an additional layer to learn word importance during training.
