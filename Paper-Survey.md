@@ -26,5 +26,5 @@ Faithfulness of interpretations. Criticize existing explanation methods in terms
 - [Interpretable Neural Predictions with Differentiable Binary Variables](https://arxiv.org/pdf/1905.08160.pdf)
 Very similar to our previous idea of using Beta distribution with reparameterization. Test on both SST and NLI, but word-pair level (attention) did not work well.
 
-## Meta-learning for few-shot text classification
+## Meta-learning for Few-Shot Text Classification
 - [FEW-SHOT TEXT CLASSIFICATION WITH DISTRIBUTIONAL SIGNATURES](https://arxiv.org/pdf/1908.06039.pdf)
