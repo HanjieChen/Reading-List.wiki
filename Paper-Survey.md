@@ -31,3 +31,6 @@ Very similar to our previous idea of using Beta distribution with reparameteriza
 Another application of integrating an additional layer to learn word importance during training.
 - [Diverse Few-Shot Text Classification with Multiple Metrics](https://arxiv.org/pdf/1805.07513.pdf)
 Detect similar tasks, and share encoder.
+
+## Interpretability and robustness
+- [Concise Explanations of Neural Networks using Adversarial Training](https://proceedings.icml.cc/static/paper_files/icml/2020/5160-Paper.pdf)
