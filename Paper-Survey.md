@@ -36,3 +36,4 @@ Detect similar tasks, and share encoder.
 
 ## Interpretability and robustness
 - [Concise Explanations of Neural Networks using Adversarial Training](https://proceedings.icml.cc/static/paper_files/icml/2020/5160-Paper.pdf)
+- [Proper Network Interpretability Helps Adversarial Robustness in Classification](https://proceedings.icml.cc/static/paper_files/icml/2020/1661-Paper.pdf)
