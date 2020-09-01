@@ -29,6 +29,8 @@ Very similar to our previous idea of using Beta distribution with reparameteriza
 Leverage the model that learned the low-dimensional representation to help identify the key differences between the groups. Define Global Counterfactual Explanations.
 - [Concept Bottleneck Models](https://proceedings.icml.cc/static/paper_files/icml/2020/6530-Paper.pdf)
 Utilize human-annotated concepts to guide model training.
+- [Cost-Effective Interactive Attention Learning with Neural Attention Processes](https://proceedings.icml.cc/static/paper_files/icml/2020/579-Paper.pdf)
+Interactive learning framework with human annotators.
 
 ## Meta-learning for Few-Shot Text Classification
 - [FEW-SHOT TEXT CLASSIFICATION WITH DISTRIBUTIONAL SIGNATURES](https://arxiv.org/pdf/1908.06039.pdf)
