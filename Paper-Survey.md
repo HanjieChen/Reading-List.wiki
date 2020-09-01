@@ -34,8 +34,12 @@ Another application of integrating an additional layer to learn word importance 
 - [Diverse Few-Shot Text Classification with Multiple Metrics](https://arxiv.org/pdf/1805.07513.pdf)
 Detect similar tasks, and share encoder.
 
-## Interpretability and robustness
+## Interpretability and Robustness
 - [Concise Explanations of Neural Networks using Adversarial Training](https://proceedings.icml.cc/static/paper_files/icml/2020/5160-Paper.pdf)
 - [Proper Network Interpretability Helps Adversarial Robustness in Classification](https://proceedings.icml.cc/static/paper_files/icml/2020/1661-Paper.pdf)
 - [Fairwashing Explanations with Off-Manifold Detergent](https://proceedings.icml.cc/static/paper_files/icml/2020/3760-Paper.pdf)
 Make explanations robust.
+
+## Shapley Values for Interpretation
+- [Interpreting Hierarchical Linguistic Interactions in DNNs](https://arxiv.org/pdf/2007.04298.pdf)
+- [The Many Shapley Values for Model Explanation](https://proceedings.icml.cc/static/paper_files/icml/2020/334-Paper.pdf)
