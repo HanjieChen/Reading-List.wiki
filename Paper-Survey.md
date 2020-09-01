@@ -23,6 +23,7 @@ Explore whether explanations can help user judgements. Proposed a way to generat
 - [Aligning Faithful Interpretations with their Social Attribution](https://arxiv.org/pdf/2006.01067.pdf)
 Faithfulness of interpretations. Criticize existing explanation methods in terms of faithfulness evaluation.
 - [When Explanations Lie: Why Many Modified BP Attributions Fail](https://proceedings.icml.cc/static/paper_files/icml/2020/1105-Paper.pdf)
+The saliency map is only determined by first layers.
 
 ## Interpretation Methods
 - [Interpretable Neural Predictions with Differentiable Binary Variables](https://arxiv.org/pdf/1905.08160.pdf)
