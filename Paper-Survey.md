@@ -52,6 +52,7 @@ Make explanations robust.
 Interesting work by utilizing self-information.
 - [Robust and Stable Black Box Explanations](https://proceedings.icml.cc/static/paper_files/icml/2020/5945-Paper.pdf)
 - [Concise Explanations of Neural Networks using Adversarial Training](https://proceedings.icml.cc/static/paper_files/icml/2020/5160-Paper.pdf)
+Robust models have better explanations.
 
 ## Shapley Values for Interpretation
 - [Interpreting Hierarchical Linguistic Interactions in DNNs](https://arxiv.org/pdf/2007.04298.pdf)
