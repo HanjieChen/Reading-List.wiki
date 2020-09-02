@@ -46,6 +46,7 @@ Detect similar tasks, and share encoder.
 - [Proper Network Interpretability Helps Adversarial Robustness in Classification](https://proceedings.icml.cc/static/paper_files/icml/2020/1661-Paper.pdf)
 - [Fairwashing Explanations with Off-Manifold Detergent](https://proceedings.icml.cc/static/paper_files/icml/2020/3760-Paper.pdf)
 Make explanations robust.
+- [Informative Dropout for Robust Representation Learning: A Shape-bias Perspective](https://proceedings.icml.cc/static/paper_files/icml/2020/528-Paper.pdf)
 
 ## Shapley Values for Interpretation
 - [Interpreting Hierarchical Linguistic Interactions in DNNs](https://arxiv.org/pdf/2007.04298.pdf)
