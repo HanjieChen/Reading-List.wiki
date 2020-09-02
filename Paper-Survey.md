@@ -7,6 +7,7 @@
 ## Influence Functions
 Find supporting training examples as explanations
 - [Explaining Black Box Predictions and Unveiling Data Artifacts through Influence Functions](https://arxiv.org/pdf/2005.06676.pdf)
+- [On Second-Order Group Influence Functions for Black-Box Predictions](https://proceedings.icml.cc/static/paper_files/icml/2020/4261-Paper.pdf)
 
 ## Interpretation for analyzing tasks
 - [Designing and Interpreting Probes with Control Tasks](https://arxiv.org/pdf/1909.03368.pdf)
