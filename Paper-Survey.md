@@ -54,4 +54,4 @@ Make explanations robust.
 
 ## Improving Transparency
 - [Transparency Promotion with Model-Agnostic Linear Competitors](https://proceedings.icml.cc/static/paper_files/icml/2020/1828-Paper.pdf)
-Balance the trade-off between transparency and interpretability.
+Balance the trade-off between transparency and interpretability. Hybrid framework with NN and linear model. 
