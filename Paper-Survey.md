@@ -48,6 +48,7 @@ Detect similar tasks, and share encoder.
 Make explanations robust.
 - [Informative Dropout for Robust Representation Learning: A Shape-bias Perspective](https://proceedings.icml.cc/static/paper_files/icml/2020/528-Paper.pdf)
 Interesting work by utilizing self-information.
+- [Robust and Stable Black Box Explanations](https://proceedings.icml.cc/static/paper_files/icml/2020/5945-Paper.pdf)
 
 ## Shapley Values for Interpretation
 - [Interpreting Hierarchical Linguistic Interactions in DNNs](https://arxiv.org/pdf/2007.04298.pdf)
