@@ -46,6 +46,7 @@ Detect similar tasks, and share encoder.
 ## Interpretability and Robustness
 - [Concise Explanations of Neural Networks using Adversarial Training](https://proceedings.icml.cc/static/paper_files/icml/2020/5160-Paper.pdf)
 - [Proper Network Interpretability Helps Adversarial Robustness in Classification](https://proceedings.icml.cc/static/paper_files/icml/2020/1661-Paper.pdf)
+Robust interpretation to adversarial attacks.
 - [Fairwashing Explanations with Off-Manifold Detergent](https://proceedings.icml.cc/static/paper_files/icml/2020/3760-Paper.pdf)
 Make explanations robust.
 - [Informative Dropout for Robust Representation Learning: A Shape-bias Perspective](https://proceedings.icml.cc/static/paper_files/icml/2020/528-Paper.pdf)
