@@ -14,7 +14,7 @@ Find supporting training examples as explanations
 - [Designing and Interpreting Probes with Control Tasks](https://arxiv.org/pdf/1909.03368.pdf)
 Explore whether the ELMo representations really encode the linguistic structure for down-stream tasks (e.g POS tagging)
 - [Information-Theoretic Probing for Linguistic Structure](https://arxiv.org/pdf/2004.03061.pdf)
-Discuss the structure of the encoded information by BERT
+Discuss the structure of the encoded information in BERT
 - [Interpretations are Useful: Penalizing Explanations to Align Neural Networks with Prior Knowledge](https://proceedings.icml.cc/static/paper_files/icml/2020/992-Paper.pdf)
 
 ## Explainability Evaluation
