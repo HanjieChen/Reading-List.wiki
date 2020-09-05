@@ -4,7 +4,8 @@
 - [Explaining Explanations: Axiomatic Feature Interactions for Deep Networks](https://arxiv.org/pdf/2002.04138.pdf)
 - [Perturbed Masking: Parameter-free Probing for Analyzing and Interpreting BERT](https://arxiv.org/pdf/2004.14786.pdf)
 - [The Shapley Taylor Interaction Index](https://proceedings.icml.cc/static/paper_files/icml/2020/625-Paper.pdf)
-- [FEATURE INTERACTION INTERPRETABILITY: A CASE FOR EXPLAINING AD-RECOMMENDATION SYSTEMS VIA NEURAL INTERACTION DETECTION](https://arxiv.org/pdf/2006.10966.pdf)
+- [FEATURE INTERACTION INTERPRETABILITY: A CASE FOR EXPLAINING AD-RECOMMENDATION SYSTEMS VIA NEURAL INTERACTION DETECTION](https://arxiv.org/pdf/2006.10966.pdf) 
+Gradient-based method + LIME.
 
 ## Influence Functions
 Find supporting training examples as explanations
