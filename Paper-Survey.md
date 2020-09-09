@@ -2,6 +2,7 @@
 - [Multivariate Information Bottleneck](https://arxiv.org/pdf/1301.2270.pdf)
 - [Nonlinear Information Bottleneck](https://arxiv.org/pdf/1705.02436.pdf)
 - [ON THE INFORMATION BOTTLENECK THEORY OF DEEP LEARNING](https://openreview.net/pdf?id=ry_WPG-A-)
+- [The Information Bottleneck Problem and Its Applications in Machine Learning](https://arxiv.org/pdf/2004.14941.pdf)
 
 ## Feature Interactions
 - [Rationalizing Text Matching: Learning Sparse Alignments via Optimal Transport](https://arxiv.org/pdf/2005.13111.pdf)
