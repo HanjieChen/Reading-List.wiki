@@ -5,6 +5,7 @@
 Interesting point: upper bound with empirical distribution in the training data.
 - [ON THE INFORMATION BOTTLENECK THEORY OF DEEP LEARNING](https://openreview.net/pdf?id=ry_WPG-A-)
 - [The Information Bottleneck Problem and Its Applications in Machine Learning](https://arxiv.org/pdf/2004.14941.pdf)
+- [Information Bottleneck Co-clustering](https://cs.gmu.edu/~carlotta/publications/IBCC_TMW_final.pdf)
 
 ## Feature Interactions
 - [Rationalizing Text Matching: Learning Sparse Alignments via Optimal Transport](https://arxiv.org/pdf/2005.13111.pdf)
