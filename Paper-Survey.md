@@ -16,6 +16,7 @@ Interesting point: upper bound with empirical distribution in the training data.
 - [FEATURE INTERACTION INTERPRETABILITY: A CASE FOR EXPLAINING AD-RECOMMENDATION SYSTEMS VIA NEURAL INTERACTION DETECTION](https://arxiv.org/pdf/2006.10966.pdf) 
 Gradient-based method + LIME.
 - [DETECTING STATISTICAL INTERACTIONS FROM NEURAL NETWORK WEIGHTS](https://arxiv.org/pdf/1705.04977.pdf)
+Analyze feedforward neural networks.
 - [How does this interaction affect me? Interpretable attribution for feature interactions](https://arxiv.org/pdf/2006.10965.pdf)
 - [Attentional Factorization Machines: Learning the Weight of Feature Interactions via Attention Networks](https://www.ijcai.org/Proceedings/2017/0435.pdf)    
 
