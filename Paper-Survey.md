@@ -1,5 +1,6 @@
 ## Information Bottleneck
 - [Multivariate Information Bottleneck](https://arxiv.org/pdf/1301.2270.pdf)
+- [Agglomerative Information Bottleneck](https://papers.nips.cc/paper/1651-agglomerative-information-bottleneck.pdf)
 - [Agglomerative Multivariate Information Bottleneck](https://papers.nips.cc/paper/1952-agglomerative-multivariate-information-bottleneck.pdf)
 - [Nonlinear Information Bottleneck](https://arxiv.org/pdf/1705.02436.pdf)
 Interesting point: upper bound with empirical distribution in the training data.
