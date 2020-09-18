@@ -1,4 +1,5 @@
 ## Information Bottleneck
+- [The information bottleneck method](https://arxiv.org/pdf/physics/0004057.pdf)
 - [Multivariate Information Bottleneck](https://arxiv.org/pdf/1301.2270.pdf)
 - [Agglomerative Information Bottleneck](https://papers.nips.cc/paper/1651-agglomerative-information-bottleneck.pdf)
 - [Agglomerative Multivariate Information Bottleneck](https://papers.nips.cc/paper/1952-agglomerative-multivariate-information-bottleneck.pdf)
