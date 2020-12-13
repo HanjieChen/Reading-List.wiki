@@ -1,4 +1,5 @@
 ## Interpretability and Robustness
+- [Explanations can be manipulated and geometry is to blame](https://papers.nips.cc/paper/2019/file/bb836c01cdc9120a9c984c525e4b1a4a-Paper.pdf)
 - [Fooling Neural Network Interpretations via Adversarial Model Manipulation](https://papers.nips.cc/paper/2019/file/7fea637fd6d02b8f0adf6f7dc36aed93-Paper.pdf)
 - [Concise Explanations of Neural Networks using Adversarial Training](https://proceedings.icml.cc/static/paper_files/icml/2020/5160-Paper.pdf)
 Make explanations sparse via adversarial training.
