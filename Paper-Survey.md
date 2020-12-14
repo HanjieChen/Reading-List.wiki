@@ -8,7 +8,7 @@
 - [Fooling Neural Network Interpretations via Adversarial Model Manipulation](https://papers.nips.cc/paper/2019/file/7fea637fd6d02b8f0adf6f7dc36aed93-Paper.pdf)
 - [Concise Explanations of Neural Networks using Adversarial Training](https://proceedings.icml.cc/static/paper_files/icml/2020/5160-Paper.pdf)
 Make explanations sparse via adversarial training.
-- [Proper Network Interpretability Helps Adversarial Robustness in Classification](https://proceedings.icml.cc/static/paper_files/icml/2020/1661-Paper.pdf)
+- [Proper Network Interpretability Helps Adversarial Robustness in Classification](https://arxiv.org/pdf/2006.14748.pdf)
 Robust interpretation to adversarial attacks.
 - [Fairwashing Explanations with Off-Manifold Detergent](https://proceedings.icml.cc/static/paper_files/icml/2020/3760-Paper.pdf)
 Make explanations robust.
