@@ -1,5 +1,6 @@
 ## Interpretability and Robustness
 - [TextAttack: A Framework for Adversarial Attacks, Data Augmentation, and Adversarial Training in NLP](https://arxiv.org/pdf/2005.05909.pdf)
+- [Reevaluating Adversarial Examples in Natural Language](https://arxiv.org/pdf/2004.14174.pdf)
 - [Attacks Meet Interpretability: Attribute-steered Detection of Adversarial Samples](https://proceedings.neurips.cc/paper/2018/file/b994697479c5716eda77e8e9713e5f0f-Paper.pdf)
 - [Explanations can be manipulated and geometry is to blame](https://papers.nips.cc/paper/2019/file/bb836c01cdc9120a9c984c525e4b1a4a-Paper.pdf)
 - [Fooling Neural Network Interpretations via Adversarial Model Manipulation](https://papers.nips.cc/paper/2019/file/7fea637fd6d02b8f0adf6f7dc36aed93-Paper.pdf)
