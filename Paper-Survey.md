@@ -1,4 +1,5 @@
 ## Interpretability and Robustness
+- [Searching for a Search Method: Benchmarking Search Algorithms for Generating NLP Adversarial Examples](https://arxiv.org/pdf/2009.06368.pdf)
 - [TextAttack: A Framework for Adversarial Attacks, Data Augmentation, and Adversarial Training in NLP](https://arxiv.org/pdf/2005.05909.pdf)
 - [Reevaluating Adversarial Examples in Natural Language](https://arxiv.org/pdf/2004.14174.pdf)
 - [Attacks Meet Interpretability: Attribute-steered Detection of Adversarial Samples](https://proceedings.neurips.cc/paper/2018/file/b994697479c5716eda77e8e9713e5f0f-Paper.pdf)
