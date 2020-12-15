@@ -1,4 +1,5 @@
 ## Interpretability and Robustness
+- [Investigating Robustness and Interpretability of Link Prediction via Adversarial Modifications](https://arxiv.org/pdf/1905.00563.pdf)
 - [Towards Robust Interpretability with Self-Explaining Neural Networks](https://papers.nips.cc/paper/2018/file/3e9f0fc9b2f89e043bc6233994dfcf76-Paper.pdf)
 - [Searching for a Search Method: Benchmarking Search Algorithms for Generating NLP Adversarial Examples](https://arxiv.org/pdf/2009.06368.pdf)
 - [TextAttack: A Framework for Adversarial Attacks, Data Augmentation, and Adversarial Training in NLP](https://arxiv.org/pdf/2005.05909.pdf)
