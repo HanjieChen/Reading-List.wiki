@@ -1,4 +1,5 @@
 ## Interpretability and Robustness
+- [Improving the Adversarial Robustness and Interpretability of Deep Neural Networks by Regularizing their Input Gradients](https://arxiv.org/pdf/1711.09404.pdf)
 - [Interpretable Adversarial Perturbation in Input Embedding Space for Text](https://www.ijcai.org/Proceedings/2018/0601.pdf)
 - [Attention Meets Perturbations: Robust and Interpretable Attention with Adversarial Training](https://arxiv.org/pdf/2009.12064.pdf)
 - [Investigating Robustness and Interpretability of Link Prediction via Adversarial Modifications](https://arxiv.org/pdf/1905.00563.pdf)
