@@ -63,7 +63,6 @@ Discuss the structure of the encoded information in BERT
 
 ## Explainability Evaluation
 - [The Struggles and Subjectivity of Feature-Based Explanations: Shapley Values vs. Minimal Sufficient Subsets](https://arxiv.org/pdf/2009.11023.pdf)
-An overview of explainable AI
 - [Explainability Fact Sheets: A Framework for Systematic Assessment of Explainable Approaches](https://arxiv.org/pdf/1912.05100.pdf)
 An overview of explainable AI
 - [Evaluating Explainable AI: Which Algorithmic Explanations Help Users Predict Model Behavior?](https://arxiv.org/pdf/2005.01831.pdf)
