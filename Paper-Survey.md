@@ -1,4 +1,5 @@
 ## Interpretability and Robustness
+- [Gradient-based Analysis of NLP Models is Manipulable](https://arxiv.org/pdf/2010.05419.pdf)
 - [Interpretation of Neural Networks Is Fragile](https://arxiv.org/pdf/1710.10547.pdf)
 - [Towards Robust Explanations for Deep Neural Networks](https://arxiv.org/pdf/2012.10425.pdf)
 - [Improving the Adversarial Robustness and Interpretability of Deep Neural Networks by Regularizing their Input Gradients](https://arxiv.org/pdf/1711.09404.pdf)
