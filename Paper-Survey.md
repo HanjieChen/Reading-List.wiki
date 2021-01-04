@@ -1,4 +1,8 @@
 ## Interpretability and Robustness
+- [Smoothed Geometry for Robust Attribution](https://arxiv.org/pdf/2006.06643.pdf)
+- [A simple defense against adversarial attacks on heatmap explanations](https://arxiv.org/pdf/2007.06381.pdf)
+- [Smoothed Geometry for Robust Attribution](https://arxiv.org/pdf/2006.06643.pdf)
+- [Fairwashing Explanations with Off-Manifold Detergent](https://arxiv.org/pdf/2007.09969.pdf)
 - [Fooling LIME and SHAP: Adversarial Attacks on Post hoc Explanation Methods](https://arxiv.org/pdf/1911.02508.pdf)
 - [Gradient-based Analysis of NLP Models is Manipulable](https://arxiv.org/pdf/2010.05419.pdf)
 - [Interpretation of Neural Networks Is Fragile](https://arxiv.org/pdf/1710.10547.pdf)
@@ -18,8 +22,6 @@
 Make explanations sparse via adversarial training.
 - [Proper Network Interpretability Helps Adversarial Robustness in Classification](https://arxiv.org/pdf/2006.14748.pdf)
 Robust interpretation to adversarial attacks.
-- [Fairwashing Explanations with Off-Manifold Detergent](https://proceedings.icml.cc/static/paper_files/icml/2020/3760-Paper.pdf)
-Make explanations robust.
 - [Informative Dropout for Robust Representation Learning: A Shape-bias Perspective](https://proceedings.icml.cc/static/paper_files/icml/2020/528-Paper.pdf)
 Interesting work by utilizing self-information.
 - [Robust and Stable Black Box Explanations](https://proceedings.icml.cc/static/paper_files/icml/2020/5945-Paper.pdf)
