@@ -8,6 +8,7 @@
 - [Towards Robust Explanations for Deep Neural Networks](https://arxiv.org/pdf/2012.10425.pdf)
 - [Improving the Adversarial Robustness and Interpretability of Deep Neural Networks by Regularizing their Input Gradients](https://arxiv.org/pdf/1711.09404.pdf)
 - [Interpretable Adversarial Perturbation in Input Embedding Space for Text](https://www.ijcai.org/Proceedings/2018/0601.pdf)
+- [ADVERSARIAL TRAINING METHODS FOR SEMI-SUPERVISED TEXT CLASSIFICATION](https://arxiv.org/pdf/1605.07725.pdf)
 - [Attention Meets Perturbations: Robust and Interpretable Attention with Adversarial Training](https://arxiv.org/pdf/2009.12064.pdf)
 - [Investigating Robustness and Interpretability of Link Prediction via Adversarial Modifications](https://arxiv.org/pdf/1905.00563.pdf)
 - [Towards Robust Interpretability with Self-Explaining Neural Networks](https://papers.nips.cc/paper/2018/file/3e9f0fc9b2f89e043bc6233994dfcf76-Paper.pdf)
