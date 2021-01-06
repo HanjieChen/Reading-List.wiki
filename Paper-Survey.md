@@ -1,5 +1,4 @@
 ## Interpretability and Robustness
-- [Smoothed Geometry for Robust Attribution](https://arxiv.org/pdf/2006.06643.pdf)
 - [A simple defense against adversarial attacks on heatmap explanations](https://arxiv.org/pdf/2007.06381.pdf)
 - [Smoothed Geometry for Robust Attribution](https://arxiv.org/pdf/2006.06643.pdf)
 - [Fairwashing Explanations with Off-Manifold Detergent](https://arxiv.org/pdf/2007.09969.pdf)
