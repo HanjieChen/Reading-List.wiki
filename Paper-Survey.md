@@ -1,4 +1,5 @@
 ## Interpretability and Robustness
+- [Make Up Your Mind! Adversarial Generation of Inconsistent Natural Language Explanations](https://www.aclweb.org/anthology/2020.acl-main.382.pdf)
 - [Interpreting Adversarial Examples by Activation Promotion and Suppression](https://arxiv.org/pdf/1904.02057.pdf)
 - [STRUCTURED ADVERSARIAL ATTACK: TOWARDS GENERAL IMPLEMENTATION AND BETTER INTERPRETABILITY](https://arxiv.org/pdf/1808.01664.pdf)
 - [A simple defense against adversarial attacks on heatmap explanations](https://arxiv.org/pdf/2007.06381.pdf)
