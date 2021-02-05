@@ -80,6 +80,8 @@ Explore whether explanations can help user judgements. Proposed a way to generat
 Faithfulness of interpretations. Criticize existing explanation methods in terms of faithfulness evaluation.
 - [When Explanations Lie: Why Many Modified BP Attributions Fail](https://proceedings.icml.cc/static/paper_files/icml/2020/1105-Paper.pdf)
 The saliency map is only determined by first layers.
+- [When Can Models Learn From Explanations? A Formal Framework for Understanding the Roles of Explanation Data](https://arxiv.org/pdf/2102.02201.pdf)
+
 
 ## Interpretation Methods
 - [Interpretable Neural Predictions with Differentiable Binary Variables](https://arxiv.org/pdf/1905.08160.pdf)
