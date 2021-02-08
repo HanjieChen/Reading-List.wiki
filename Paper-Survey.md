@@ -1,4 +1,5 @@
 ## Interpretability and Robustness
+- [Robust Attribution Regularization](https://arxiv.org/pdf/1905.09957.pdf)
 - [Fooling Network Interpretation in Image Classification](https://arxiv.org/pdf/1812.02843v2.pdf)
 - [Interpretable Deep Learning under Fire](https://arxiv.org/pdf/1812.00891.pdf)
 - [Interpreting Adversarial Examples by Activation Promotion and Suppression](https://arxiv.org/pdf/1904.02057.pdf)
