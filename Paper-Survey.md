@@ -1,4 +1,7 @@
 ## Interpretability and Robustness
+- [Fooling Network Interpretation in Image Classification](https://arxiv.org/pdf/1812.02843v2.pdf)
+- [Interpretable Deep Learning under Fire](https://arxiv.org/pdf/1812.00891.pdf)
+- [Interpreting Adversarial Examples by Activation Promotion and Suppression](https://arxiv.org/pdf/1904.02057.pdf)
 - [Statistical stability indices for LIME: obtaining reliable explanations for Machine Learning models](https://arxiv.org/pdf/2001.11757.pdf)
 - [On the (In)fidelity and Sensitivity of Explanations](https://arxiv.org/pdf/1901.09392.pdf)
 - [Visualizing and Understanding the Effectiveness of BERT](https://arxiv.org/pdf/1908.05620.pdf)
