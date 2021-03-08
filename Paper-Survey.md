@@ -1,4 +1,5 @@
 ## Interpretability and Robustness
+- [How Does Mixup Help Robustness and Generalization?](https://arxiv.org/pdf/2010.04819.pdf)
 - [Adversarial Training for Large Neural Language Models](https://arxiv.org/pdf/2004.08994.pdf)
 - [Pathologies of Neural Models Make Interpretations Difficult](https://arxiv.org/pdf/1804.07781.pdf)
 - [Robust Attribution Regularization](https://arxiv.org/pdf/1905.09957.pdf)
