@@ -1,4 +1,6 @@
 ## Interpretability and Robustness
+- [A Closer Look at Accuracy vs. Robustness](https://proceedings.neurips.cc//paper/2020/file/61d77652c97ef636343742fc3dcf3ba9-Paper.pdf)
+- [Getting a CLUE: A Method for Explaining Uncertainty Estimates](https://openreview.net/pdf?id=XSLF1XFq5h)
 - [Understanding and Mitigating the Tradeoff Between Robustness and Accuracy](https://arxiv.org/pdf/2002.10716.pdf)
 - [How Does Mixup Help Robustness and Generalization?](https://arxiv.org/pdf/2010.04819.pdf)
 - [Adversarial Training for Large Neural Language Models](https://arxiv.org/pdf/2004.08994.pdf)
