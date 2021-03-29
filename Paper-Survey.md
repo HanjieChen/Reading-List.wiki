@@ -1,4 +1,6 @@
 ## Interpretability and Robustness
+- [Universal Adversarial Triggers for Attacking and Analyzing NLP](https://arxiv.org/pdf/1908.07125.pdf)
+- [Robust Encodings: A Framework for Combating Adversarial Typos](https://arxiv.org/pdf/2005.01229.pdf)
 - [A Closer Look at Accuracy vs. Robustness](https://proceedings.neurips.cc//paper/2020/file/61d77652c97ef636343742fc3dcf3ba9-Paper.pdf)
 - [Getting a CLUE: A Method for Explaining Uncertainty Estimates](https://openreview.net/pdf?id=XSLF1XFq5h)
 - [Understanding and Mitigating the Tradeoff Between Robustness and Accuracy](https://arxiv.org/pdf/2002.10716.pdf)
