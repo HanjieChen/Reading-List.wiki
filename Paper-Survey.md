@@ -1,4 +1,6 @@
 ## Interpretability and Robustness
+- [Is BERT Really Robust? A Strong Baseline for Natural Language Attack on Text Classification and Entailment](https://arxiv.org/pdf/1907.11932.pdf)
+- [Contextualized Perturbation for Textual Adversarial Attack](https://arxiv.org/pdf/2009.07502.pdf)
 - [Universal Adversarial Triggers for Attacking and Analyzing NLP](https://arxiv.org/pdf/1908.07125.pdf)
 - [Robust Encodings: A Framework for Combating Adversarial Typos](https://arxiv.org/pdf/2005.01229.pdf)
 - [A Closer Look at Accuracy vs. Robustness](https://proceedings.neurips.cc//paper/2020/file/61d77652c97ef636343742fc3dcf3ba9-Paper.pdf)
