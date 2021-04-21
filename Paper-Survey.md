@@ -1,4 +1,5 @@
 ## Interpretability and Robustness
+- [Generating Natural Language Adversarial Examples through Probability Weighted Word Saliency](https://www.aclweb.org/anthology/P19-1103.pdf)
 - [Is BERT Really Robust? A Strong Baseline for Natural Language Attack on Text Classification and Entailment](https://arxiv.org/pdf/1907.11932.pdf)
 - [Contextualized Perturbation for Textual Adversarial Attack](https://arxiv.org/pdf/2009.07502.pdf)
 - [Universal Adversarial Triggers for Attacking and Analyzing NLP](https://arxiv.org/pdf/1908.07125.pdf)
