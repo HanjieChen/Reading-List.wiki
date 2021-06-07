@@ -1,4 +1,5 @@
 ## Interpretability and Robustness
+- [Concealed Data Poisoning Attacks on NLP Models](https://www.aclweb.org/anthology/2021.naacl-main.13.pdf)
 - [Adversarial Examples Are Not Bugs, They Are Features](https://papers.nips.cc/paper/2019/file/e2c420d928d4bf8ce0ff2ec19b371514-Paper.pdf)
 - [Generating Natural Language Adversarial Examples through Probability Weighted Word Saliency](https://www.aclweb.org/anthology/P19-1103.pdf)
 - [Is BERT Really Robust? A Strong Baseline for Natural Language Attack on Text Classification and Entailment](https://arxiv.org/pdf/1907.11932.pdf)
