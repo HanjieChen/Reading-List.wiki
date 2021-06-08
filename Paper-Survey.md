@@ -1,3 +1,6 @@
+## Human and Interpretation
+- [Explanation-Based Human Debugging of NLP Models: A Survey](https://arxiv.org/pdf/2104.15135.pdf)
+
 ## Interpretability and Robustness
 - [Concealed Data Poisoning Attacks on NLP Models](https://www.aclweb.org/anthology/2021.naacl-main.13.pdf)
 - [Adversarial Examples Are Not Bugs, They Are Features](https://papers.nips.cc/paper/2019/file/e2c420d928d4bf8ce0ff2ec19b371514-Paper.pdf)
