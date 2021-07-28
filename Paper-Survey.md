@@ -1,6 +1,7 @@
 ## Human and Interpretation
 - [Evaluating Saliency Methods for Neural Language Models](https://arxiv.org/pdf/2104.05824.pdf)
 - [Explanation-Based Human Debugging of NLP Models: A Survey](https://arxiv.org/pdf/2104.15135.pdf)
+- [ASK YOUR HUMANS: USING HUMAN INSTRUCTIONS TO IMPROVE GENERALIZATION IN REINFORCEMENT LEARNING](https://arxiv.org/pdf/2011.00517.pdf)
 
 ## Interpretability and Robustness
 - [On the Lack of Robust Interpretability of Neural Text Classifiers](https://arxiv.org/pdf/2106.04631.pdf)
