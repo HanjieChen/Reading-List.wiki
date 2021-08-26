@@ -4,6 +4,7 @@
 - [ASK YOUR HUMANS: USING HUMAN INSTRUCTIONS TO IMPROVE GENERALIZATION IN REINFORCEMENT LEARNING](https://arxiv.org/pdf/2011.00517.pdf)
 
 ## Interpretability and Robustness
+- [Robust Encodings: A Framework for Combating Adversarial Typos](https://aclanthology.org/2020.acl-main.245.pdf)
 - [On the Lack of Robust Interpretability of Neural Text Classifiers](https://arxiv.org/pdf/2106.04631.pdf)
 - [Concealed Data Poisoning Attacks on NLP Models](https://www.aclweb.org/anthology/2021.naacl-main.13.pdf)
 - [Adversarial Examples Are Not Bugs, They Are Features](https://papers.nips.cc/paper/2019/file/e2c420d928d4bf8ce0ff2ec19b371514-Paper.pdf)
