@@ -1,2 +1,3 @@
 ## Shortcut Mitigation
-- [Evaluating Saliency Methods for Neural Language Models](https://arxiv.org/pdf/2104.05824.pdf)
+- [Towards Interpreting and Mitigating Shortcut Learning Behavior of NLU Models](https://aclanthology.org/2021.naacl-main.71.pdf)
+- [Shortcut Learning in Deep Neural Networks](https://arxiv.org/pdf/2004.07780.pdf)
