@@ -9,6 +9,8 @@
 - [BAYES-TREX: a Bayesian Sampling Approach to Model Transparency by Example](https://arxiv.org/pdf/2002.10248.pdf)
 - [Scene Uncertainty and the Wellington Posterior of Deterministic Image Classifiers](https://arxiv.org/pdf/2106.13870.pdf)
 - [Uncertainty Interpretation of the Machine Learning Survival Model Predictions](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9524631)
+- [To Trust or Not to Trust a Regressor: Estimating and Explaining Trustworthiness of Regression Predictions](https://arxiv.org/pdf/2104.06982.pdf)
+
 
 
 ## Human understanding on interpretation
