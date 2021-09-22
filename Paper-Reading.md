@@ -6,6 +6,7 @@
 
 ## Uncertainty
 - [GETTING A CLUE: A METHOD FOR EXPLAINING UNCERTAINTY ESTIMATES?](https://arxiv.org/pdf/2006.06848.pdf)
+- [BAYES-TREX: a Bayesian Sampling Approach to Model Transparency by Example](https://arxiv.org/pdf/2002.10248.pdf)
 
 ## Human understanding on interpretation
 - [Machine Learning Explainability for External Stakeholders](https://arxiv.org/pdf/2007.05408.pdf)
