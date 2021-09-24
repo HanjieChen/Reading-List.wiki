@@ -27,6 +27,12 @@
 - [Addressing Failure Prediction by Learning Model Confidence](https://arxiv.org/pdf/1910.04851.pdf)
 - [Uncertainty-Aware Attention for Reliable Interpretation and Prediction](https://proceedings.neurips.cc/paper/2018/file/285e19f20beded7d215102b49d5c09a0-Paper.pdf)
 - [Uncertainty-aware Self-training for Few-shot Text Classification](https://www.microsoft.com/en-us/research/uploads/prod/2020/06/ust_neurips_2020.pdf)
+- [A Baseline for Detecting Misclassified and Out-of-Distribution Examples in Neural Networks](https://arxiv.org/pdf/1610.02136.pdf)
+- [The need for uncertainty quantification in machine-assisted medical decision making](https://www.osti.gov/pages/servlets/purl/1561669)
+- [Using Pre-Training Can Improve Model Robustness and Uncertainty](https://arxiv.org/pdf/1901.09960.pdf)
+- [Can You Trust Your Model's Uncertainty? Evaluating Predictive Uncertainty Under Dataset Shift](https://arxiv.org/pdf/1906.02530.pdf)
+- [Calibrated Language Model Fine-Tuning for In- and Out-of-Distribution Data](https://aclanthology.org/2020.emnlp-main.102.pdf)
+- [Calibrate Before Use Improving Few-Shot Performance of Language Models](https://arxiv.org/pdf/2102.09690.pdf)
 
 ## Human understanding on interpretation
 - [Machine Learning Explainability for External Stakeholders](https://arxiv.org/pdf/2007.05408.pdf)
