@@ -1,4 +1,5 @@
 ## Shortcut Learning
+- [Patch Shortcuts: Interpretable Proxy Models Efficiently Find Black-Box Vulnerabilities](https://openaccess.thecvf.com/content/CVPR2021W/SAIAD/papers/Rosenzweig_Patch_Shortcuts_Interpretable_Proxy_Models_Efficiently_Find_Black-Box_Vulnerabilities_CVPRW_2021_paper.pdf)
 - [Why Machine Reading Comprehension Models Learn Shortcuts?](https://aclanthology.org/2021.findings-acl.85.pdf)
 - [Towards Interpreting and Mitigating Shortcut Learning Behavior of NLU Models](https://aclanthology.org/2021.naacl-main.71.pdf)
 - [Shortcut Learning in Deep Neural Networks](https://arxiv.org/pdf/2004.07780.pdf)
