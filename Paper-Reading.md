@@ -47,6 +47,7 @@
 - [Can You Trust Your Model's Uncertainty? Evaluating Predictive Uncertainty Under Dataset Shift](https://arxiv.org/pdf/1906.02530.pdf)
 - [Calibrated Language Model Fine-Tuning for In- and Out-of-Distribution Data](https://aclanthology.org/2020.emnlp-main.102.pdf)
 - [Calibrate Before Use Improving Few-Shot Performance of Language Models](https://arxiv.org/pdf/2102.09690.pdf)
+- [To Trust Or Not To Trust A Classifie](https://arxiv.org/pdf/1805.11783.pdf)
 
 ## Human understanding on interpretation
 - [Machine Learning Explainability for External Stakeholders](https://arxiv.org/pdf/2007.05408.pdf)
