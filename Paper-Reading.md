@@ -51,7 +51,7 @@
 - [What Uncertainties Do We Need in Bayesian Deep Learning for Computer Vision?](https://arxiv.org/pdf/1703.04977.pdf)
 - [On Calibration of Modern Neural Networks](https://arxiv.org/pdf/1706.04599.pdf)
 - [Dropout as a Bayesian Approximation: Representing Model Uncertainty in Deep Learning](https://arxiv.org/pdf/1506.02142.pdf)
-
+- [Accurate Layerwise Interpretable Competence Estimation](https://arxiv.org/pdf/1910.11363.pdf)
 
 
 
