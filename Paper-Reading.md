@@ -52,7 +52,7 @@
 - [On Calibration of Modern Neural Networks](https://arxiv.org/pdf/1706.04599.pdf)
 - [Dropout as a Bayesian Approximation: Representing Model Uncertainty in Deep Learning](https://arxiv.org/pdf/1506.02142.pdf)
 - [Accurate Layerwise Interpretable Competence Estimation](https://arxiv.org/pdf/1910.11363.pdf)
-
+- [EXPLAINING IMAGE CLASSIFIERS BY COUNTERFACTUAL GENERATION](https://arxiv.org/pdf/1807.08024.pdf)
 
 
 ## Human understanding on interpretation
