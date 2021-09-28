@@ -48,6 +48,12 @@
 - [Calibrated Language Model Fine-Tuning for In- and Out-of-Distribution Data](https://aclanthology.org/2020.emnlp-main.102.pdf)
 - [Calibrate Before Use Improving Few-Shot Performance of Language Models](https://arxiv.org/pdf/2102.09690.pdf)
 - [To Trust Or Not To Trust A Classifie](https://arxiv.org/pdf/1805.11783.pdf)
+- [What Uncertainties Do We Need in Bayesian Deep Learning for Computer Vision?](https://arxiv.org/pdf/1703.04977.pdf)
+- [On Calibration of Modern Neural Networks](https://arxiv.org/pdf/1706.04599.pdf)
+- [Dropout as a Bayesian Approximation: Representing Model Uncertainty in Deep Learning](https://arxiv.org/pdf/1506.02142.pdf)
+
+
+
 
 ## Human understanding on interpretation
 - [Machine Learning Explainability for External Stakeholders](https://arxiv.org/pdf/2007.05408.pdf)
