@@ -53,6 +53,7 @@
 - [Dropout as a Bayesian Approximation: Representing Model Uncertainty in Deep Learning](https://arxiv.org/pdf/1506.02142.pdf)
 - [Accurate Layerwise Interpretable Competence Estimation](https://arxiv.org/pdf/1910.11363.pdf)
 - [EXPLAINING IMAGE CLASSIFIERS BY COUNTERFACTUAL GENERATION](https://arxiv.org/pdf/1807.08024.pdf)
+- [A Review of Uncertainty Quantification in Deep Learning: Techniques, Applications and Challenges](https://arxiv.org/pdf/2011.06225.pdf)
 
 
 ## Human understanding on interpretation
