@@ -1,4 +1,16 @@
 ## Few-shot learning
 - [Generalizing from a Few Examples: A Survey on Few-Shot Learning](https://arxiv.org/pdf/1904.05046.pdf)
+
+### Benchmark datasets
+- [Few-shot Natural Language Generation for Task-Oriented Dialog](https://aclanthology.org/2020.findings-emnlp.17/)
+- [Few-Shot NLG with Pre-Trained Language Model](https://aclanthology.org/2020.acl-main.18/)
+
+### Data augmentation
+- [AugNLG: Few-shot Natural Language Generation using Self-trained Data Augmentation](https://aclanthology.org/2021.acl-long.95/)
+- [Improving Zero and Few-Shot Abstractive Summarization with Intermediate Fine-tuning and Data Augmentation](https://aclanthology.org/2021.naacl-main.57/)
+
+### Data selection
 - [On Training Instance Selection for Few-Shot Neural Text Generation](https://aclanthology.org/2021.acl-short.2.pdf)
+
+### Feature augmentation
 - [Interventional Few-Shot Learning](https://arxiv.org/pdf/2009.13000.pdf)
