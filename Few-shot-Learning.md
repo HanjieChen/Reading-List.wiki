@@ -12,5 +12,8 @@
 ### Data selection
 - [On Training Instance Selection for Few-Shot Neural Text Generation](https://aclanthology.org/2021.acl-short.2.pdf)
 
+### Prompt design
+- [Few-Shot Text Generation with Pattern-Exploiting Training](https://arxiv.org/abs/2012.11926)
+
 ### Feature augmentation
 - [Interventional Few-Shot Learning](https://arxiv.org/pdf/2009.13000.pdf)
