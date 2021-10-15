@@ -55,6 +55,8 @@
 - [EXPLAINING IMAGE CLASSIFIERS BY COUNTERFACTUAL GENERATION](https://arxiv.org/pdf/1807.08024.pdf)
 - [A Review of Uncertainty Quantification in Deep Learning: Techniques, Applications and Challenges](https://arxiv.org/pdf/2011.06225.pdf)
 - [Calibration of Pre-trained Transformers](https://arxiv.org/pdf/2003.07892.pdf)
+- [A BASELINE FOR DETECTING MISCLASSIFIED AND OUT-OF-DISTRIBUTION EXAMPLES IN NEURAL NETWORKS](https://arxiv.org/pdf/1610.02136.pdf)
+- [Pathologies of Neural Models Make Interpretations Difficult](https://arxiv.org/pdf/1804.07781.pdf)
 
 ## Human understanding on interpretation
 - [Machine Learning Explainability for External Stakeholders](https://arxiv.org/pdf/2007.05408.pdf)
