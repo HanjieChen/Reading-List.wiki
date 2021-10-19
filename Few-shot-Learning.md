@@ -8,6 +8,9 @@
 ### Data augmentation
 - [AugNLG: Few-shot Natural Language Generation using Self-trained Data Augmentation](https://aclanthology.org/2021.acl-long.95/)
 - [Improving Zero and Few-Shot Abstractive Summarization with Intermediate Fine-tuning and Data Augmentation](https://aclanthology.org/2021.naacl-main.57/)
+- [Data Augmentation Approaches in Natural Language Processing: A Survey](https://arxiv.org/abs/2110.01852)
+- [C2C-GenDA: Cluster-to-Cluster Generation for Data Augmentation of Slot Filling](https://arxiv.org/abs/2012.07004)
+- [Data Augmentation for Spoken Language Understanding via Pretrained Language Models](https://arxiv.org/abs/2004.13952)
 
 ### Data selection
 - [On Training Instance Selection for Few-Shot Neural Text Generation](https://aclanthology.org/2021.acl-short.2.pdf)
