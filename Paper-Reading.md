@@ -1,4 +1,5 @@
 ## Shortcut Learning
+- [Competency Problems:On Finding and Removing Artifacts in Language Data](https://arxiv.org/pdf/2104.08646.pdf)
 - [Regularizing Models via Pointwise Mutual Information for Named Entity Recognition](https://arxiv.org/pdf/2104.07249.pdf)
 - [Issues with Entailment-based Zero-shot Text Classification](https://aclanthology.org/2021.acl-short.99.pdf)
 - [Avoiding Inference Heuristics in Few-shot Prompt-based Finetuning](https://arxiv.org/pdf/2109.04144.pdf)
