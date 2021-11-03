@@ -1,4 +1,5 @@
 ## Shortcut Learning
+- [Identifying and Mitigating Spurious Correlations for Improving Robustness in NLP Models](https://arxiv.org/pdf/2110.07736.pdf)
 - [Competency Problems:On Finding and Removing Artifacts in Language Data](https://arxiv.org/pdf/2104.08646.pdf)
 - [Regularizing Models via Pointwise Mutual Information for Named Entity Recognition](https://arxiv.org/pdf/2104.07249.pdf)
 - [Issues with Entailment-based Zero-shot Text Classification](https://aclanthology.org/2021.acl-short.99.pdf)
