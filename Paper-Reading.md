@@ -60,6 +60,7 @@
 - [A BASELINE FOR DETECTING MISCLASSIFIED AND OUT-OF-DISTRIBUTION EXAMPLES IN NEURAL NETWORKS](https://arxiv.org/pdf/1610.02136.pdf)
 - [Pathologies of Neural Models Make Interpretations Difficult](https://arxiv.org/pdf/1804.07781.pdf)
 - [Explaining by Removing: A Unified Framework for Model Explanation](https://jmlr.org/papers/volume22/20-1316/20-1316.pdf)
+- [Reliable Post hoc Explanations: Modeling Uncertainty in Explainability](https://arxiv.org/pdf/2008.05030.pdf)
 
 ## Human understanding on interpretation
 - [Machine Learning Explainability for External Stakeholders](https://arxiv.org/pdf/2007.05408.pdf)
