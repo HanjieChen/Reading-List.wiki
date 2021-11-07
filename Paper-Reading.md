@@ -65,4 +65,4 @@
 
 ## Explanation and Interpretability
 - [Machine Learning Explainability for External Stakeholders](https://arxiv.org/pdf/2007.05408.pdf)
-- [SELFEXPLAIN: A Self-Explaining Architecture for Neural Text Classifiers](https://arxiv.org/pdf/2103.12279.pdf) concept-level
+- [SELFEXPLAIN: A Self-Explaining Architecture for Neural Text Classifiers](https://arxiv.org/pdf/2103.12279.pdf) (Concept-level)
