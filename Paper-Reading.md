@@ -1,6 +1,7 @@
 ## Shortcut Learning
+- [Shortcutted Commonsense: Data Spuriousness in Deep Learning of Commonsense Reasoning](https://aclanthology.org/2021.emnlp-main.113.pdf)
 - [Identifying and Mitigating Spurious Correlations for Improving Robustness in NLP Models](https://arxiv.org/pdf/2110.07736.pdf)
-- [Competency Problems:On Finding and Removing Artifacts in Language Data](https://arxiv.org/pdf/2104.08646.pdf)
+- [Competency Problems: On Finding and Removing Artifacts in Language Data](https://arxiv.org/pdf/2104.08646.pdf)
 - [Regularizing Models via Pointwise Mutual Information for Named Entity Recognition](https://arxiv.org/pdf/2104.07249.pdf)
 - [Issues with Entailment-based Zero-shot Text Classification](https://aclanthology.org/2021.acl-short.99.pdf)
 - [Avoiding Inference Heuristics in Few-shot Prompt-based Finetuning](https://arxiv.org/pdf/2109.04144.pdf)
