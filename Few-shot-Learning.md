@@ -17,6 +17,7 @@
 
 ### Prompt design
 - [Few-Shot Text Generation with Pattern-Exploiting Training](https://arxiv.org/abs/2012.11926)
+- [Avoiding Inference Heuristics in Few-shot Prompt-based Finetuning](https://arxiv.org/pdf/2109.04144.pdf)
 
 ### Feature augmentation
 - [Interventional Few-Shot Learning](https://arxiv.org/pdf/2009.13000.pdf)
