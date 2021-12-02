@@ -1,25 +1,46 @@
 ## Shortcut Learning
 - [Shortcutted Commonsense: Data Spuriousness in Deep Learning of Commonsense Reasoning](https://aclanthology.org/2021.emnlp-main.113.pdf)
+  - [EMNLP 2021] Ruben Branco, António Branco, João António Rodrigues, João Ricardo Silva
 - [Identifying and Mitigating Spurious Correlations for Improving Robustness in NLP Models](https://arxiv.org/pdf/2110.07736.pdf)
+  - [Arxiv 2021 Oct] Tianlu Wang, Diyi Yang, Xuezhi Wang
 - [Competency Problems: On Finding and Removing Artifacts in Language Data](https://arxiv.org/pdf/2104.08646.pdf)
+  - [EMNLP 2021] Matt Gardner, William Merrill, Jesse Dodge, Matthew E. Peters, Alexis Ross, Sameer Singh, Noah A. Smith
 - [Regularizing Models via Pointwise Mutual Information for Named Entity Recognition](https://arxiv.org/pdf/2104.07249.pdf)
+  - [Arxiv 2021 Apr] Minbyul Jeong, Jaewoo Kang
 - [Issues with Entailment-based Zero-shot Text Classification](https://aclanthology.org/2021.acl-short.99.pdf)
+  - [ACL 2021] Tingting Ma, Jin-Ge Yao, Chin-Yew Lin, Tiejun Zhao
 - [Avoiding Inference Heuristics in Few-shot Prompt-based Finetuning](https://arxiv.org/pdf/2109.04144.pdf)
+  - [EMNLP 2021] Prasetya Ajie Utama, Nafise Sadat Moosavi, Victor Sanh, Iryna Gurevych
 - [A Case Study of the Shortcut Effects in Visual Commonsense Reasoning](https://www.aaai.org/AAAI21Papers/AAAI-9821.YeK.pdf)
+  - [AAAI 2021] Keren Ye, Adriana Kovashka
 - [Improving robustness against common corruptions by covariate shift adaptation](https://proceedings.neurips.cc/paper/2020/file/85690f81aadc1749175c187784afc9ee-Paper.pdf)
+  - [NeurIPS 2020] Steffen Schneider, Evgenia Rusak, Luisa Eck, Oliver Bringmann, Wieland Brendel, Matthias Bethge
 - [Beyond accuracy: quantifying trial-by-trial behaviour of CNNs and humans by measuring error consistency](https://arxiv.org/pdf/2006.16736.pdf)
+  - [NeurIPS 2020] Robert Geirhos, Kristof Meding, Felix A. Wichmann
 - [Unsupervised Learning of Debiased Representations with Pseudo-Attributes](https://arxiv.org/pdf/2108.02943.pdf)
+  - [Arxiv 2021 Aug] Seonguk Seo, Joon-Young Lee, Bohyung Han 
 - [Fairness via Representation Neutralization](https://arxiv.org/pdf/2106.12674.pdf)
+  - [NeurIPS 2021] Mengnan Du, Subhabrata Mukherjee, Guanchu Wang, Ruixiang Tang, Ahmed Hassan Awadallah, Xia Hu
 - [Latent Adversarial Debiasing: Mitigating Collider Bias in Deep Neural Networks](https://arxiv.org/pdf/2011.11486.pdf)
+  - [Arxiv 2020 Nov] Luke Darlow, Stanisław Jastrzębski, Amos Storkey
 - [On the Importance of Regularisation & Auxiliary Information in OOD Detection](https://arxiv.org/pdf/2107.07564.pdf)
+  - [Arxiv 2021 Jul] John Mitros, Brian Mac Namee
 - [Debiasing Methods in Natural Language Understanding Make Bias More Accessible](https://arxiv.org/pdf/2109.04095.pdf)
+  - [EMNLP 2021] Michael Mendelson, Yonatan Belinkov
 - [Causally-motivated Shortcut Removal Using Auxiliary Labels](https://arxiv.org/pdf/2105.06422.pdf)
+  - [Arxiv 2021 May] Maggie Makar, Ben Packer, Dan Moldovan, Davis Blalock, Yoni Halpern, Alexander D'Amour
 - [Patch Shortcuts: Interpretable Proxy Models Efficiently Find Black-Box Vulnerabilities](https://openaccess.thecvf.com/content/CVPR2021W/SAIAD/papers/Rosenzweig_Patch_Shortcuts_Interpretable_Proxy_Models_Efficiently_Find_Black-Box_Vulnerabilities_CVPRW_2021_paper.pdf)
+  - [CVPR 2021] Julia Rosenzweig, Joachim Sicking, Sebastian Houben, Michael Mock, Maram Akila
 - [Why Machine Reading Comprehension Models Learn Shortcuts?](https://aclanthology.org/2021.findings-acl.85.pdf)
+  - [ACL 2021] Yuxuan Lai, Chen Zhang, Yansong Feng, Quzhe Huang, Dongyan Zhao
 - [Towards Interpreting and Mitigating Shortcut Learning Behavior of NLU Models](https://aclanthology.org/2021.naacl-main.71.pdf)
+  - [NAACL 2021] Mengnan Du, Varun Manjunatha, Rajiv Jain, Ruchi Deshpande, Franck Dernoncourt, Jiuxiang Gu, Tong Sun, Xia Hu
 - [Shortcut Learning in Deep Neural Networks](https://arxiv.org/pdf/2004.07780.pdf)
+  - [Nature 2020 Nov] Robert Geirhos, Jörn-Henrik Jacobsen, Claudio Michaelis, Richard Zemel, Wieland Brendel, Matthias Bethge, Felix A. Wichmann
 - [Debugging Tests for Model Explanations](https://arxiv.org/pdf/2011.05429.pdf)
+  - [NeurIPS 2020] Julius Adebayo, Michael Muelly, Ilaria Liccardi, Been Kim
 - [Learning Which Features Matter: RoBERTa Acquires a Preference for Linguistic Generalizations (Eventually)](https://aclanthology.org/2020.emnlp-main.16.pdf)
+  - [EMNLP 2020] Alex Warstadt, Yian Zhang, Haau-Sing Li, Haokun Liu, Samuel R. Bowman
 
 ## Uncertainty
 - [GETTING A CLUE: A METHOD FOR EXPLAINING UNCERTAINTY ESTIMATES?](https://arxiv.org/pdf/2006.06848.pdf)
