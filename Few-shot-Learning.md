@@ -22,5 +22,5 @@
 ### Feature augmentation
 - [Interventional Few-Shot Learning](https://arxiv.org/pdf/2009.13000.pdf)
 
-## Few-shot shortcuts
+### Few-shot shortcuts
 - [Rectifying the Shortcut Learning of Background for Few-Shot Learning](https://arxiv.org/pdf/2107.07746.pdf)
