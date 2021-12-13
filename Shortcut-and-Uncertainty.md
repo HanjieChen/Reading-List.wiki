@@ -1,4 +1,6 @@
 ## Shortcut Learning
+- [Dataset Cartography: Mapping and Diagnosing Datasets with Training Dynamics](https://arxiv.org/pdf/2009.10795.pdf)
+  - [EMNLP 2020] Swabha Swayamdipta, Roy Schwartz, Nicholas Lourie, Yizhong Wang, Hannaneh Hajishirzi, Noah A. Smith, Yejin Choi
 - [Shortcutted Commonsense: Data Spuriousness in Deep Learning of Commonsense Reasoning](https://aclanthology.org/2021.emnlp-main.113.pdf)
   - [EMNLP 2021] Ruben Branco, António Branco, João António Rodrigues, João Ricardo Silva
 - [Identifying and Mitigating Spurious Correlations for Improving Robustness in NLP Models](https://arxiv.org/pdf/2110.07736.pdf)
