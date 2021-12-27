@@ -24,3 +24,4 @@
 
 ### Few-shot shortcuts
 - [Rectifying the Shortcut Learning of Background for Few-Shot Learning](https://arxiv.org/pdf/2107.07746.pdf)
+- [Avoiding Inference Heuristics in Few-shot Prompt-based Finetuning](https://arxiv.org/pdf/2109.04144.pdf)
