@@ -26,3 +26,5 @@
 - [Rectifying the Shortcut Learning of Background for Few-Shot Learning](https://arxiv.org/pdf/2107.07746.pdf)
 - [Avoiding Inference Heuristics in Few-shot Prompt-based Finetuning](https://arxiv.org/pdf/2109.04144.pdf)
 - [Pre-training also Transfers Non-Robustness](https://arxiv.org/pdf/2106.10989.pdf)
+- [Issues with Entailment-based Zero-shot Text Classification](https://aclanthology.org/2021.acl-short.99.pdf)
+- [Calibrate Before Use: Improving Few-Shot Performance of Language Models](https://arxiv.org/pdf/2102.09690.pdf)
