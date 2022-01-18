@@ -33,6 +33,6 @@
 - [Calibrate Before Use: Improving Few-Shot Performance of Language Models](https://arxiv.org/pdf/2102.09690.pdf)
 
 ### Optimization-based approach
-- [What Uncertainties Do We Need in Bayesian Deep Learning for Computer Vision?](https://arxiv.org/abs/1703.04977)
+- [**What Uncertainties Do We Need in Bayesian Deep Learning for Computer Vision?**](https://arxiv.org/abs/1703.04977)
 - [Meta-Learning for Low-resource Natural Language Generation in Task-oriented Dialogue Systems](https://www.ijcai.org/proceedings/2019/0437.pdf)
 - [Towards Low-Resource Semi-Supervised Dialogue Generation with Meta-Learning](https://aclanthology.org/2020.findings-emnlp.368.pdf)
