@@ -11,9 +11,12 @@
 - [Data Augmentation Approaches in Natural Language Processing: A Survey](https://arxiv.org/abs/2110.01852)
 - [C2C-GenDA: Cluster-to-Cluster Generation for Data Augmentation of Slot Filling](https://arxiv.org/abs/2012.07004)
 - [Data Augmentation for Spoken Language Understanding via Pretrained Language Models](https://arxiv.org/abs/2004.13952)
+- [Velocidapter: Task-oriented Dialogue Comprehension Modeling Pairing Synthetic Text Generation with Domain Adaptation](https://aclanthology.org/2021.sigdial-1.14.pdf)
 
 ### Data selection
 - [On Training Instance Selection for Few-Shot Neural Text Generation](https://aclanthology.org/2021.acl-short.2.pdf)
+- [Best Practices for Data-Efficient Modeling in NLG: How to Train Production-Ready Neural Models with Less Data](https://aclanthology.org/2020.coling-industry.7.pdf)
+- [Getting to Production with Few-shot Natural Language Generation Models](https://aclanthology.org/2021.sigdial-1.8.pdf)
 
 ### Prompt design
 - [Few-Shot Text Generation with Pattern-Exploiting Training](https://arxiv.org/abs/2012.11926)
@@ -28,3 +31,8 @@
 - [Pre-training also Transfers Non-Robustness](https://arxiv.org/pdf/2106.10989.pdf)
 - [Issues with Entailment-based Zero-shot Text Classification](https://aclanthology.org/2021.acl-short.99.pdf)
 - [Calibrate Before Use: Improving Few-Shot Performance of Language Models](https://arxiv.org/pdf/2102.09690.pdf)
+
+### Optimization-based approach
+- [What Uncertainties Do We Need in Bayesian Deep Learning for Computer Vision?](https://arxiv.org/abs/1703.04977)
+- [Meta-Learning for Low-resource Natural Language Generation in Task-oriented Dialogue Systems](https://www.ijcai.org/proceedings/2019/0437.pdf)
+- [Towards Low-Resource Semi-Supervised Dialogue Generation with Meta-Learning](https://aclanthology.org/2020.findings-emnlp.368.pdf)
