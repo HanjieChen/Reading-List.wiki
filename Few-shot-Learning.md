@@ -1,5 +1,6 @@
 ## Few-shot learning
 - [Generalizing from a Few Examples: A Survey on Few-Shot Learning](https://arxiv.org/pdf/1904.05046.pdf)
+- [SimpleShot: Revisiting Nearest-Neighbor Classification for Few-Shot Learning](https://arxiv.org/pdf/1911.04623v2.pdf)
 
 ### Benchmark datasets
 - [Few-shot Natural Language Generation for Task-Oriented Dialog](https://aclanthology.org/2020.findings-emnlp.17/)
@@ -18,9 +19,16 @@
 - [Best Practices for Data-Efficient Modeling in NLG: How to Train Production-Ready Neural Models with Less Data](https://aclanthology.org/2020.coling-industry.7.pdf)
 - [Getting to Production with Few-shot Natural Language Generation Models](https://aclanthology.org/2021.sigdial-1.8.pdf)
 
+### Self-training 
+- [REVISITING SELF-TRAINING FOR NEURAL SEQUENCE GENERATION](https://arxiv.org/pdf/1909.13788.pdf)
+- [Neural Data-to-Text Generation with LM-based Text Augmentation](https://arxiv.org/pdf/2102.03556.pdf)
+- [Data-to-Text Generation with Iterative Text Editing](https://aclanthology.org/2020.inlg-1.9.pdf)
+- [Semi-Supervised Neural Text Generation by Joint Learning of Natural Language Generation and Natural Language Understanding Models](https://aclanthology.org/W19-8669.pdf)
+
 ### Prompt design
 - [Few-Shot Text Generation with Pattern-Exploiting Training](https://arxiv.org/abs/2012.11926)
 - [Avoiding Inference Heuristics in Few-shot Prompt-based Finetuning](https://arxiv.org/pdf/2109.04144.pdf)
+- [The Power of Scale for Parameter-Efficient Prompt Tuning](https://arxiv.org/pdf/2104.08691v2.pdf)
 
 ### Feature augmentation
 - [Interventional Few-Shot Learning](https://arxiv.org/pdf/2009.13000.pdf)
