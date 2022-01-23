@@ -16,11 +16,13 @@
 
 ### Data selection
 - [On Training Instance Selection for Few-Shot Neural Text Generation](https://aclanthology.org/2021.acl-short.2.pdf)
-- [Best Practices for Data-Efficient Modeling in NLG: How to Train Production-Ready Neural Models with Less Data](https://aclanthology.org/2020.coling-industry.7.pdf)
-- [Getting to Production with Few-shot Natural Language Generation Models](https://aclanthology.org/2021.sigdial-1.8.pdf)
+- [Gradual Fine-Tuning for Low-Resource Domain Adaptation](https://arxiv.org/pdf/2103.02205.pdf)
 
 ### Self-training 
 - [REVISITING SELF-TRAINING FOR NEURAL SEQUENCE GENERATION](https://arxiv.org/pdf/1909.13788.pdf)
+- [Best Practices for Data-Efficient Modeling in NLG: How to Train Production-Ready Neural Models with Less Data](https://aclanthology.org/2020.coling-industry.7.pdf)
+- [Getting to Production with Few-shot Natural Language Generation Models](https://aclanthology.org/2021.sigdial-1.8.pdf)
+- [A Good Sample is Hard to Find: Noise Injection Sampling and Self-Training for Neural Language Generation Models](https://arxiv.org/pdf/1911.03373.pdf)
 - [Neural Data-to-Text Generation with LM-based Text Augmentation](https://arxiv.org/pdf/2102.03556.pdf)
 - [Data-to-Text Generation with Iterative Text Editing](https://aclanthology.org/2020.inlg-1.9.pdf)
 - [Semi-Supervised Neural Text Generation by Joint Learning of Natural Language Generation and Natural Language Understanding Models](https://aclanthology.org/W19-8669.pdf)
