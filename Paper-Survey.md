@@ -119,6 +119,7 @@ Leverage the model that learned the low-dimensional representation to help ident
 Utilize human-annotated concepts to guide model training.
 - [Cost-Effective Interactive Attention Learning with Neural Attention Processes](https://proceedings.icml.cc/static/paper_files/icml/2020/579-Paper.pdf)
 Interactive learning framework with human annotators.
+- [FASTSHAP: REAL-TIME SHAPLEY VALUE ESTIMATION](https://arxiv.org/pdf/2107.07436.pdf)
 
 ## Meta-learning for Few-Shot Text Classification
 - [FEW-SHOT TEXT CLASSIFICATION WITH DISTRIBUTIONAL SIGNATURES](https://arxiv.org/pdf/1908.06039.pdf)
