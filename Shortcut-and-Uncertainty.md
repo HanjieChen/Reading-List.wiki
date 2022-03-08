@@ -43,6 +43,7 @@
   - [NeurIPS 2020] Julius Adebayo, Michael Muelly, Ilaria Liccardi, Been Kim
 - [Learning Which Features Matter: RoBERTa Acquires a Preference for Linguistic Generalizations (Eventually)](https://aclanthology.org/2020.emnlp-main.16.pdf)
   - [EMNLP 2020] Alex Warstadt, Yian Zhang, Haau-Sing Li, Haokun Liu, Samuel R. Bowman
+- [The Dangers of Underclaiming: Reasons for Caution When Reporting How NLP Systems Fail](https://cims.nyu.edu/~sbowman/bowman2021hype.pdf)
 
 ## Uncertainty
 - [GETTING A CLUE: A METHOD FOR EXPLAINING UNCERTAINTY ESTIMATES?](https://arxiv.org/pdf/2006.06848.pdf)
