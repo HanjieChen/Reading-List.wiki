@@ -1,4 +1,5 @@
 ## Shortcut Learning
+- [Hypothesis Only Baselines in Natural Language Inference](https://aclanthology.org/S18-2023.pdf)
 - [Dataset Cartography: Mapping and Diagnosing Datasets with Training Dynamics](https://arxiv.org/pdf/2009.10795.pdf)
   - [EMNLP 2020] Swabha Swayamdipta, Roy Schwartz, Nicholas Lourie, Yizhong Wang, Hannaneh Hajishirzi, Noah A. Smith, Yejin Choi
 - [Shortcutted Commonsense: Data Spuriousness in Deep Learning of Commonsense Reasoning](https://aclanthology.org/2021.emnlp-main.113.pdf)
