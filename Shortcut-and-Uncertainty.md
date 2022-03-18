@@ -1,4 +1,6 @@
 ## Shortcut Learning
+- [Towards Debiasing Fact Verification Models](https://aclanthology.org/D19-1341.pdf)
+- [Annotation Artifacts in Natural Language Inference Data](https://aclanthology.org/N18-2017.pdf)
 - [Hypothesis Only Baselines in Natural Language Inference](https://aclanthology.org/S18-2023.pdf)
 - [Dataset Cartography: Mapping and Diagnosing Datasets with Training Dynamics](https://arxiv.org/pdf/2009.10795.pdf)
   - [EMNLP 2020] Swabha Swayamdipta, Roy Schwartz, Nicholas Lourie, Yizhong Wang, Hannaneh Hajishirzi, Noah A. Smith, Yejin Choi
