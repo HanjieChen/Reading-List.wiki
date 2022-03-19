@@ -1,4 +1,5 @@
 ## Shortcut Learning
+- [Towards Domain-Generalizable Paraphrase Identification by Avoiding the Shortcut Learning](https://aclanthology.org/2021.ranlp-1.148.pdf)
 - [Towards Debiasing Fact Verification Models](https://aclanthology.org/D19-1341.pdf)
 - [Annotation Artifacts in Natural Language Inference Data](https://aclanthology.org/N18-2017.pdf)
 - [Hypothesis Only Baselines in Natural Language Inference](https://aclanthology.org/S18-2023.pdf)
