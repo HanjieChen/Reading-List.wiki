@@ -1,4 +1,6 @@
 ## Shortcut Learning
+- [“Will You Find These Shortcuts?” A Protocol for Evaluating the Faithfulness of Input Salience Methods for Text Classification](https://arxiv.org/pdf/2111.07367.pdf)
+- [Introspective Distillation for Robust Question Answering](https://proceedings.neurips.cc/paper/2021/file/878d5691c824ee2aaf770f7d36c151d6-Paper.pdf)
 - [Towards Domain-Generalizable Paraphrase Identification by Avoiding the Shortcut Learning](https://aclanthology.org/2021.ranlp-1.148.pdf)
 - [Towards Debiasing Fact Verification Models](https://aclanthology.org/D19-1341.pdf)
 - [Annotation Artifacts in Natural Language Inference Data](https://aclanthology.org/N18-2017.pdf)
