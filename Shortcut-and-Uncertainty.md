@@ -1,4 +1,5 @@
 ## Shortcut Learning
+- [Generating Data to Mitigate Spurious Correlations in Natural Language Inference Datasets](https://arxiv.org/pdf/2203.12942.pdf)
 - [“Will You Find These Shortcuts?” A Protocol for Evaluating the Faithfulness of Input Salience Methods for Text Classification](https://arxiv.org/pdf/2111.07367.pdf)
 - [Introspective Distillation for Robust Question Answering](https://proceedings.neurips.cc/paper/2021/file/878d5691c824ee2aaf770f7d36c151d6-Paper.pdf)
 - [Towards Domain-Generalizable Paraphrase Identification by Avoiding the Shortcut Learning](https://aclanthology.org/2021.ranlp-1.148.pdf)
