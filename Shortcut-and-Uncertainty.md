@@ -1,4 +1,5 @@
 ## Shortcut Learning
+- [Towards Debiasing NLU Models from Unknown Biases](https://arxiv.org/pdf/2009.12303.pdf)
 - [POST HOC EXPLANATIONS MAY BE INEFFECTIVE FOR DETECTING UNKNOWN SPURIOUS CORRELATION](https://openreview.net/pdf?id=xNOVfCCvDpM)
 - [Generating Data to Mitigate Spurious Correlations in Natural Language Inference Datasets](https://arxiv.org/pdf/2203.12942.pdf)
 - [“Will You Find These Shortcuts?” A Protocol for Evaluating the Faithfulness of Input Salience Methods for Text Classification](https://arxiv.org/pdf/2111.07367.pdf)
