@@ -1,4 +1,5 @@
 ## Shortcut Learning
+- [FINDING AND FIXING SPURIOUS PATTERNS WITH EXPLANATIONS](https://arxiv.org/pdf/2106.02112.pdf)
 - [Predictive Biases in Natural Language Processing Models: A Conceptual Framework and Overview](https://aclanthology.org/2020.acl-main.468v2.pdf)
 - [Towards Debiasing NLU Models from Unknown Biases](https://arxiv.org/pdf/2009.12303.pdf)
 - [POST HOC EXPLANATIONS MAY BE INEFFECTIVE FOR DETECTING UNKNOWN SPURIOUS CORRELATION](https://openreview.net/pdf?id=xNOVfCCvDpM)
