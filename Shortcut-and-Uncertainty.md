@@ -1,4 +1,5 @@
 ## Shortcut Learning
+- [Counterfactual Invariance to Spurious Correlations: Why and How to Pass Stress Tests](https://openreview.net/pdf?id=BdKxQp0iBi8)
 - [Uninformative Input Features and Counterfactual Invariance: Two Perspectives on Spurious Correlations in Natural Language](https://arxiv.org/pdf/2204.04487.pdf)
 - [FINDING AND FIXING SPURIOUS PATTERNS WITH EXPLANATIONS](https://arxiv.org/pdf/2106.02112.pdf)
 - [Predictive Biases in Natural Language Processing Models: A Conceptual Framework and Overview](https://aclanthology.org/2020.acl-main.468v2.pdf)
