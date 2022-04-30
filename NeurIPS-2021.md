@@ -1,3 +1,5 @@
+- [Refining Language Models with Compositional Explanations](https://proceedings.neurips.cc/paper/2021/file/4b26dc4663ccf960c8538d595d0a1d3a-Paper.pdf)
+- [Gradient-based Editing of Memory Examples for Online Task-free Continual Learning (https://proceedings.neurips.cc/paper/2021/file/f45a1078feb35de77d26b3f7a52ef502-Paper.pdf)
 - [An Empirical Investigation of Domain Generalization with Empirical Risk Minimizers](https://openreview.net/pdf?id=Z8mLxlpSyrJ)
 - [Uncertainty Calibration for Ensemble-Based Debiasing Methods](https://openreview.net/pdf?id=4azYdmhHCG)
 - [Quantifying and Improving Transferability in Domain Generalization](https://openreview.net/pdf?id=SQqKl8I6xD8)
