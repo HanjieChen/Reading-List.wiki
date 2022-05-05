@@ -103,6 +103,7 @@
 - [Reliable Post hoc Explanations: Modeling Uncertainty in Explainability](https://proceedings.neurips.cc/paper/2021/file/4e246a381baf2ce038b3b0f82c7d6fb4-Paper.pdf)
 - [Diverse, Global and Amortised Counterfactual Explanations for Uncertainty Estimates](https://arxiv.org/pdf/2112.02646.pdf)
 - [Effects of Uncertainty on the Quality of Feature Importance Explanations](https://umangsbhatt.github.io/reports/AAAI_XAI_QB.pdf)
+- [Uncertainty as a Form of Transparency: Measuring, Communicating, and Using Uncertainty](https://dl.acm.org/doi/pdf/10.1145/3461702.3462571)
 
 ## Explanation and Interpretability
 - [Improving Deep Learning Interpretability by Saliency Guided Training](https://papers.nips.cc/paper/2021/file/e0cd3f16f9e883ca91c2a4c24f47b3d9-Paper.pdf)
