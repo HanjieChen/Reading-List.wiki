@@ -100,6 +100,7 @@
 - [Explaining by Removing: A Unified Framework for Model Explanation](https://jmlr.org/papers/volume22/20-1316/20-1316.pdf)
 - [Reliable Post hoc Explanations: Modeling Uncertainty in Explainability](https://arxiv.org/pdf/2008.05030.pdf)
 - [Can Explanations Be Useful for Calibrating Black Box Models?](https://arxiv.org/pdf/2110.07586.pdf)
+- [Reliable Post hoc Explanations: Modeling Uncertainty in Explainability](https://proceedings.neurips.cc/paper/2021/file/4e246a381baf2ce038b3b0f82c7d6fb4-Paper.pdf)
 
 ## Explanation and Interpretability
 - [Improving Deep Learning Interpretability by Saliency Guided Training](https://papers.nips.cc/paper/2021/file/e0cd3f16f9e883ca91c2a4c24f47b3d9-Paper.pdf)
