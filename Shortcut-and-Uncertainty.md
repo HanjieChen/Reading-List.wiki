@@ -106,6 +106,8 @@
 - [Uncertainty as a Form of Transparency: Measuring, Communicating, and Using Uncertainty](https://dl.acm.org/doi/pdf/10.1145/3461702.3462571)
 - [Path Integrals for the Attribution of Model Uncertainties](https://arxiv.org/pdf/2107.08756.pdf)
 - [Contrastive Explanations for Model Interpretability](https://arxiv.org/pdf/2103.01378.pdf)
+- [Generating Interpretable Counterfactual Explanations By Implicit Minimisation of Epistemic and Aleatoric Uncertainties](https://arxiv.org/pdf/2103.08951.pdf)
+
 
 ## Explanation and Interpretability
 - [Improving Deep Learning Interpretability by Saliency Guided Training](https://papers.nips.cc/paper/2021/file/e0cd3f16f9e883ca91c2a4c24f47b3d9-Paper.pdf)
