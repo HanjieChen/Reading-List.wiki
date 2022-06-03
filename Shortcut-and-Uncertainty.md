@@ -1,4 +1,5 @@
 ## Shortcut Learning
+- [Generating Data to Mitigate Spurious Correlations in Natural Language Inference Datasets](https://arxiv.org/pdf/2203.12942.pdf)
 - [Counterfactual Invariance to Spurious Correlations: Why and How to Pass Stress Tests](https://openreview.net/pdf?id=BdKxQp0iBi8)
 - [Uninformative Input Features and Counterfactual Invariance: Two Perspectives on Spurious Correlations in Natural Language](https://arxiv.org/pdf/2204.04487.pdf)
 - [FINDING AND FIXING SPURIOUS PATTERNS WITH EXPLANATIONS](https://arxiv.org/pdf/2106.02112.pdf)
