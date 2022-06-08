@@ -1,4 +1,5 @@
 ## Shortcut Learning
+- [Identifying Spurious Correlations for Robust Text Classification](https://aclanthology.org/2020.findings-emnlp.308.pdf)
 - [Evaluating Models’ Local Decision Boundaries via Contrast Sets](https://arxiv.org/pdf/2004.02709.pdf)
 - [Combining Feature and Instance Attribution to Detect Artifacts](https://arxiv.org/pdf/2107.00323.pdf)
 - [Generating Data to Mitigate Spurious Correlations in Natural Language Inference Datasets](https://arxiv.org/pdf/2203.12942.pdf)
