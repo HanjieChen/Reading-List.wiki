@@ -1,4 +1,5 @@
 ## Shortcut Learning
+- [Patch Shortcuts: Interpretable Proxy Models Efficiently Find Black-Box Vulnerabilities](https://openaccess.thecvf.com/content/CVPR2021W/SAIAD/papers/Rosenzweig_Patch_Shortcuts_Interpretable_Proxy_Models_Efficiently_Find_Black-Box_Vulnerabilities_CVPRW_2021_paper.pdf)
 - [Informativeness and Invariance: Two Perspectives on Spurious Correlations in Natural Language](https://arxiv.org/pdf/2204.04487.pdf)
 - [Identifying Spurious Correlations for Robust Text Classification](https://aclanthology.org/2020.findings-emnlp.308.pdf)
 - [Evaluating Models’ Local Decision Boundaries via Contrast Sets](https://arxiv.org/pdf/2004.02709.pdf)
