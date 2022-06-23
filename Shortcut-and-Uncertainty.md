@@ -113,6 +113,7 @@
 - [Path Integrals for the Attribution of Model Uncertainties](https://arxiv.org/pdf/2107.08756.pdf)
 - [Contrastive Explanations for Model Interpretability](https://arxiv.org/pdf/2103.01378.pdf)
 - [Generating Interpretable Counterfactual Explanations By Implicit Minimisation of Epistemic and Aleatoric Uncertainties](https://arxiv.org/pdf/2103.08951.pdf)
+- [Attribution of Predictive Uncertainties in Classification Models](https://openreview.net/pdf?id=S2VIEPLicec)
 
 
 ## Explanation and Interpretability
