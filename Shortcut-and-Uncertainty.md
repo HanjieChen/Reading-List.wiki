@@ -115,6 +115,7 @@
 - [Contrastive Explanations for Model Interpretability](https://arxiv.org/pdf/2103.01378.pdf)
 - [Generating Interpretable Counterfactual Explanations By Implicit Minimisation of Epistemic and Aleatoric Uncertainties](https://arxiv.org/pdf/2103.08951.pdf)
 - [Attribution of Predictive Uncertainties in Classification Models](https://openreview.net/pdf?id=S2VIEPLicec)
+- [Reliable Post hoc Explanations: Modeling Uncertainty in Explainability](https://arxiv.org/pdf/2008.05030.pdf)
 
 
 ## Explanation and Interpretability
