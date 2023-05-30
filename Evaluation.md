@@ -1,4 +1,4 @@
-## Human-in-the-loop
+## Explanation/Rationale Evaluation
 - [A Rationale-Centric Framework for Human-in-the-loop Machine Learning](https://arxiv.org/pdf/2203.12918.pdf)
 
 ## Neural Text Detection
