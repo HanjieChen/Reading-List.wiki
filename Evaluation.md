@@ -1,4 +1,7 @@
 ## Explanation/Rationale Evaluation
+- [RECEVAL: Evaluating Reasoning Chains via Correctness and Informativeness](https://arxiv.org/pdf/2304.10703.pdf)
+- [Are Machine Rationales (Not) Useful to Humans? Measuring and Improving Human Utility of Free-Text Rationales](https://arxiv.org/abs/2305.07095)
+- [REV: Information-Theoretic Evaluation of Free-Text Rationales](https://arxiv.org/pdf/2210.04982.pdf)
 - [A Rationale-Centric Framework for Human-in-the-loop Machine Learning](https://arxiv.org/pdf/2203.12918.pdf)
 
 ## Neural Text Detection
