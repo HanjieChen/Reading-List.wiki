@@ -1,2 +1,0 @@
-## Data and Evaluation
-- [WIKIWHY: ANSWERING AND EXPLAINING CAUSE-AND-EFFECT QUESTIONS](https://arxiv.org/pdf/2210.12152.pdf)
