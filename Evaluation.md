@@ -1,4 +1,6 @@
 ## Explanation/Rationale Evaluation
+- [Large Language Models are not Fair Evaluators](https://arxiv.org/abs/2305.17926)
+- [Do Language Models Know When They're Hallucinating References?](https://arxiv.org/abs/2305.18248)
 - [RECEVAL: Evaluating Reasoning Chains via Correctness and Informativeness](https://arxiv.org/pdf/2304.10703.pdf)
 - [Are Machine Rationales (Not) Useful to Humans? Measuring and Improving Human Utility of Free-Text Rationales](https://arxiv.org/abs/2305.07095)
 - [REV: Information-Theoretic Evaluation of Free-Text Rationales](https://arxiv.org/pdf/2210.04982.pdf)
