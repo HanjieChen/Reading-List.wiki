@@ -1,4 +1,5 @@
 ## Explanation/Rationale Evaluation
+- [SEAHORSE: A Multilingual, Multifaceted Dataset for Summarization Evaluation](https://arxiv.org/pdf/2305.13194.pdf)
 - [Large Language Models are not Fair Evaluators](https://arxiv.org/abs/2305.17926)
 - [Do Language Models Know When They're Hallucinating References?](https://arxiv.org/abs/2305.18248)
 - [RECEVAL: Evaluating Reasoning Chains via Correctness and Informativeness](https://arxiv.org/pdf/2304.10703.pdf)
