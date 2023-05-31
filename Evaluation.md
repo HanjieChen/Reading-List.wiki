@@ -1,4 +1,5 @@
 ## Explanation/Rationale Evaluation
+- [Interpreting Interpretability: Understanding Data Scientists' Use of Interpretability Tools for Machine Learning](http://www-personal.umich.edu/~harmank/Papers/CHI2020_Interpretability.pdf)
 - [SEAHORSE: A Multilingual, Multifaceted Dataset for Summarization Evaluation](https://arxiv.org/pdf/2305.13194.pdf)
 - [Large Language Models are not Fair Evaluators](https://arxiv.org/abs/2305.17926)
 - [Do Language Models Know When They're Hallucinating References?](https://arxiv.org/abs/2305.18248)
