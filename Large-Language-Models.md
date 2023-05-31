@@ -1,3 +1,4 @@
+- [SwiftSage: A Generative Agent with Fast and Slow Thinking for Complex Interactive Tasks](https://arxiv.org/pdf/2305.17390.pdf)
 - [Satisfiability-Aided Language Models Using Declarative Prompting](https://arxiv.org/abs/2305.09656)
 - [The Power of Scale for Parameter-Efficient Prompt Tuning](https://arxiv.org/pdf/2104.08691.pdf)
 - [Teaching Large Language Models to Self-Debug](https://arxiv.org/pdf/2304.05128.pdf)
