@@ -11,7 +11,7 @@
 - [REPLUG: Retrieval-Augmented Black-Box Language Models](https://arxiv.org/pdf/2301.12652.pdf)
 - [RECITATION-AUGMENTED LANGUAGE MODELS](https://arxiv.org/pdf/2210.01296.pdf)
 
-## LLM for Medicine
+## Medicine
 - [Learning to Ask Like a Physician](https://arxiv.org/pdf/2206.02696.pdf)
 - [Large Language Models Encode Clinical Knowledge](https://arxiv.org/pdf/2212.13138.pdf)
 - [Towards Expert-Level Medical Question Answering with Large Language Models](https://arxiv.org/pdf/2305.09617.pdf)
