@@ -1,4 +1,5 @@
 ## Explanation/Rationale Evaluation
+- [In Search of Verifiability: Explanations Rarely Enable Complementary Performance in AI-Advised Decision Making](https://arxiv.org/pdf/2305.07722.pdf)
 - [A Critical Evaluation of Evaluations for Long-form Question Answering](https://arxiv.org/abs/2305.18201)
 - [Interpreting Interpretability: Understanding Data Scientists' Use of Interpretability Tools for Machine Learning](http://www-personal.umich.edu/~harmank/Papers/CHI2020_Interpretability.pdf)
 - [SEAHORSE: A Multilingual, Multifaceted Dataset for Summarization Evaluation](https://arxiv.org/pdf/2305.13194.pdf)
