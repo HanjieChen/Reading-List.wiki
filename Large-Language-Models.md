@@ -1,4 +1,4 @@
-- [Impossible Distillation: from Low-Quality Model to High-Quality Dataset & Model for Summarization and Paraphrasing](https://arxiv.org/pdf/2305.16635.pdf)
+- [Symbolic Knowledge Distillation: from General Language Models to Commonsense Models](https://aclanthology.org/2022.naacl-main.341.pdf)
 - [Impossible Distillation: from Low-Quality Model to High-Quality Dataset & Model for Summarization and Paraphrasing](https://arxiv.org/pdf/2305.16635.pdf)
 - [SwiftSage: A Generative Agent with Fast and Slow Thinking for Complex Interactive Tasks](https://arxiv.org/pdf/2305.17390.pdf)
 - [Satisfiability-Aided Language Models Using Declarative Prompting](https://arxiv.org/abs/2305.09656)
