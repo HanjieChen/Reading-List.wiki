@@ -13,6 +13,7 @@
 - [RECITATION-AUGMENTED LANGUAGE MODELS](https://arxiv.org/pdf/2210.01296.pdf)
 
 ## Medicine
+- [What Disease Does This Patient Have? A Large-Scale Open Domain Question Answering Dataset from Medical Exams](https://www.mdpi.com/2076-3417/11/14/6421)
 - [Learning to Ask Like a Physician](https://arxiv.org/pdf/2206.02696.pdf)
 - [Large Language Models Encode Clinical Knowledge](https://arxiv.org/pdf/2212.13138.pdf)
 - [Towards Expert-Level Medical Question Answering with Large Language Models](https://arxiv.org/pdf/2305.09617.pdf)
