@@ -13,6 +13,7 @@
 - [RECITATION-AUGMENTED LANGUAGE MODELS](https://arxiv.org/pdf/2210.01296.pdf)
 
 ## Medicine and Clinic
+- [Guidelines and Evaluation of Clinical Explainable AI in Medical Image Analysis](https://arxiv.org/pdf/2202.10553.pdf)
 - [Health system-scale language models are all-purpose prediction engines](https://www.nature.com/articles/s41586-023-06160-y)
 - [What Disease Does This Patient Have? A Large-Scale Open Domain Question Answering Dataset from Medical Exams](https://www.mdpi.com/2076-3417/11/14/6421)
 - [Learning to Ask Like a Physician](https://arxiv.org/pdf/2206.02696.pdf)
