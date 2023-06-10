@@ -1,4 +1,5 @@
 ## Shortcut Learning
+- [Spurious Features Everywhere - Large-Scale Detection of Harmful Spurious Features in ImageNet](https://arxiv.org/pdf/2212.04871.pdf)
 - [Removing Spurious Features can Hurt Accuracy and Affect Groups Disproportionately](https://arxiv.org/pdf/2012.04104.pdf)
 - [Shortcut Learning of Large Language Models in Natural Language Understanding: A Survey](https://arxiv.org/abs/2208.11857)
 - [Patch Shortcuts: Interpretable Proxy Models Efficiently Find Black-Box Vulnerabilities](https://openaccess.thecvf.com/content/CVPR2021W/SAIAD/papers/Rosenzweig_Patch_Shortcuts_Interpretable_Proxy_Models_Efficiently_Find_Black-Box_Vulnerabilities_CVPRW_2021_paper.pdf)
