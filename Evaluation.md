@@ -1,4 +1,5 @@
 ## Explanation/Rationale Evaluation
+- [INSTRUCTSCORE: Towards Explainable Text Generation Evaluation with Automatic Feedback](https://arxiv.org/pdf/2305.14282.pdf)
 - [ROSCOE: A SUITE OF METRICS FOR SCORING STEP-BY-STEP REASONING](https://openreview.net/pdf?id=xYlJRpzZtsY)
 - [LENS: A Learnable Evaluation Metric for Text Simplification](https://arxiv.org/pdf/2212.09739.pdf)
 - [In Search of Verifiability: Explanations Rarely Enable Complementary Performance in AI-Advised Decision Making](https://arxiv.org/pdf/2305.07722.pdf)
