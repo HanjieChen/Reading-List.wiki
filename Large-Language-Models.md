@@ -13,6 +13,10 @@
 - [RECITATION-AUGMENTED LANGUAGE MODELS](https://arxiv.org/pdf/2210.01296.pdf)
 
 ## Medicine and Clinic
+- [Can LLMs like GPT-4 outperform traditional AI tools in dementia diagnosis? Maybe, but not today](https://arxiv.org/pdf/2306.01499.pdf)
+- [Faithful AI in Healthcare and Medicine](https://www.medrxiv.org/content/10.1101/2023.04.18.23288752v2.full.pdf)
+- [Can large language models reason about medical questions?](https://arxiv.org/pdf/2207.08143.pdf)
+- [How Does ChatGPT Perform on the United States Medical Licensing Examination? The Implications of Large Language Models for Medical Education and Knowledge Assessment](https://mededu.jmir.org/2023/1/e45312/PDF)
 - [Performance of ChatGPT on USMLE: Potential for AI-assisted medical education using large language models](https://journals.plos.org/digitalhealth/article?id=10.1371/journal.pdig.0000198&fbclid=IwAR3U9R0A5QwAVMACFfgA79EFYWu32uFE8upittW5ZEb9qaNSZyWXpxdnJU4)
 - [ClinicalGPT: Large Language Models Finetuned with Diverse Medical Data and Comprehensive Evaluation](https://arxiv.org/pdf/2306.09968.pdf)
 - [Clinical Camel: An Open-Source Expert-Level Medical Language Model with Dialogue-Based Knowledge Encoding](https://arxiv.org/pdf/2305.12031.pdf)
