@@ -14,6 +14,7 @@
 - [RECITATION-AUGMENTED LANGUAGE MODELS](https://arxiv.org/pdf/2210.01296.pdf)
 
 ## Medicine and Clinic
+- [Do We Still Need Clinical Language Models?](https://arxiv.org/pdf/2302.08091.pdf)
 - [Can LLMs like GPT-4 outperform traditional AI tools in dementia diagnosis? Maybe, but not today](https://arxiv.org/pdf/2306.01499.pdf)
 - [Faithful AI in Healthcare and Medicine](https://www.medrxiv.org/content/10.1101/2023.04.18.23288752v2.full.pdf)
 - [Can large language models reason about medical questions?](https://arxiv.org/pdf/2207.08143.pdf)
