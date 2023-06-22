@@ -1,3 +1,4 @@
+- [MULTITASK PROMPTED TRAINING ENABLES ZERO-SHOT TASK GENERALIZATION](https://arxiv.org/pdf/2110.08207.pdf)
 - [Scaling Instruction-Finetuned Language Models](https://arxiv.org/pdf/2210.11416.pdf)
 - [When Not to Trust Language Models: Investigating Effectiveness of Parametric and Non-Parametric Memories](https://arxiv.org/pdf/2212.10511.pdf)
 - [Symbolic Knowledge Distillation: from General Language Models to Commonsense Models](https://aclanthology.org/2022.naacl-main.341.pdf)
