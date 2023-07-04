@@ -1,4 +1,5 @@
 ## Explanation/Rationale Evaluation
+- [FACTSCORE: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation](https://arxiv.org/pdf/2305.14251.pdf)
 - [Challenges in Explanation Quality Evaluation](https://arxiv.org/pdf/2210.07126.pdf)
 - [INSTRUCTSCORE: Towards Explainable Text Generation Evaluation with Automatic Feedback](https://arxiv.org/pdf/2305.14282.pdf)
 - [ROSCOE: A SUITE OF METRICS FOR SCORING STEP-BY-STEP REASONING](https://openreview.net/pdf?id=xYlJRpzZtsY)
