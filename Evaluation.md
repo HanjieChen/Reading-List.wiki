@@ -1,4 +1,5 @@
 ## Explanation/Rationale Evaluation
+- [Using Natural Language Explanations to Rescale Human Judgments](https://arxiv.org/pdf/2305.14770.pdf)
 - [FACTSCORE: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation](https://arxiv.org/pdf/2305.14251.pdf)
 - [Challenges in Explanation Quality Evaluation](https://arxiv.org/pdf/2210.07126.pdf)
 - [INSTRUCTSCORE: Towards Explainable Text Generation Evaluation with Automatic Feedback](https://arxiv.org/pdf/2305.14282.pdf)
