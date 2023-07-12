@@ -1,4 +1,6 @@
 ## Explanation/Rationale Evaluation
+- [Operationalizing Specifications, In Addition to Test Sets for Evaluating Constrained Generative Models](https://arxiv.org/pdf/2212.00006.pdf)
+- [SALTED: A Framework for SAlient Long-tail Translation Error Detection](https://aclanthology.org/2022.findings-emnlp.379.pdf)
 - [Using Natural Language Explanations to Rescale Human Judgments](https://arxiv.org/pdf/2305.14770.pdf)
 - [FACTSCORE: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation](https://arxiv.org/pdf/2305.14251.pdf)
 - [Challenges in Explanation Quality Evaluation](https://arxiv.org/pdf/2210.07126.pdf)
