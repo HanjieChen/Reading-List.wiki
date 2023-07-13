@@ -1,4 +1,8 @@
 ## Explanation/Rationale Evaluation
+- [Data Portraits: Recording Foundation Model Training Data](https://arxiv.org/pdf/2303.03919.pdf)
+- [SALTED: A Framework for SAlient Long-tail Translation Error Detection](https://aclanthology.org/2022.findings-emnlp.379.pdf)
+- [Operationalizing Specifications, In Addition to Test Sets for Evaluating Constrained Generative Models](https://arxiv.org/pdf/2212.00006.pdf)
+- [SALTED: A Framework for SAlient Long-tail Translation Error Detection](https://aclanthology.org/2022.findings-emnlp.379.pdf)
 - [Are Human Explanations Always Helpful? Towards Objective Evaluation of Human Natural Language Explanations](https://arxiv.org/pdf/2305.03117.pdf)
 - [On the Blind Spots of Model-Based Evaluation Metrics for Text Generation](https://arxiv.org/pdf/2212.10020.pdf)
 - [Towards a Unified Multi-Dimensional Evaluator for Text Generation](https://arxiv.org/pdf/2210.07197.pdf)
