@@ -1,4 +1,5 @@
 ## Explanation/Rationale Evaluation
+- [Multi2Claim: Generating Scientific Claims from Multi-Choice Questions for Scientific Fact-Checking](https://aclanthology.org/2023.eacl-main.194.pdf)
 - [ThoughtSource: A central hub for large language model reasoning data](https://arxiv.org/pdf/2301.11596.pdf)
 - [Faithful Chain-of-Thought Reasoning](https://arxiv.org/pdf/2301.13379.pdf)
 - [Data Portraits: Recording Foundation Model Training Data](https://arxiv.org/pdf/2303.03919.pdf)
