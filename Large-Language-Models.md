@@ -17,6 +17,7 @@
 - [RECITATION-AUGMENTED LANGUAGE MODELS](https://arxiv.org/pdf/2210.01296.pdf)
 
 ## Medicine and Clinic
+- [Opportunities and Challenges for ChatGPT and Large Language Models in Biomedicine and Health](https://arxiv.org/pdf/2306.10070.pdf)
 - [ClinicalT5: A Generative Language Model for Clinical Text](https://aclanthology.org/2022.findings-emnlp.398.pdf)
 - [Do We Still Need Clinical Language Models?](https://arxiv.org/pdf/2302.08091.pdf)
 - [Can LLMs like GPT-4 outperform traditional AI tools in dementia diagnosis? Maybe, but not today](https://arxiv.org/pdf/2306.01499.pdf)
