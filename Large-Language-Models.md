@@ -17,6 +17,7 @@
 - [RECITATION-AUGMENTED LANGUAGE MODELS](https://arxiv.org/pdf/2210.01296.pdf)
 
 ## Medicine and Clinic
+- [Mol-Instructions: A Large-Scale Biomolecular Instruction Dataset for Large Language Models](https://arxiv.org/pdf/2306.08018.pdf)
 - [Opportunities and Challenges for ChatGPT and Large Language Models in Biomedicine and Health](https://arxiv.org/pdf/2306.10070.pdf)
 - [ClinicalT5: A Generative Language Model for Clinical Text](https://aclanthology.org/2022.findings-emnlp.398.pdf)
 - [Do We Still Need Clinical Language Models?](https://arxiv.org/pdf/2302.08091.pdf)
