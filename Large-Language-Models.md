@@ -17,6 +17,7 @@
 - [RECITATION-AUGMENTED LANGUAGE MODELS](https://arxiv.org/pdf/2210.01296.pdf)
 
 ## Medicine and Clinic
+- [PMC-LLaMA: Further Finetuning LLaMA on Medical Papers](https://arxiv.org/pdf/2304.14454.pdf)
 - [Faithful AI in Medicine: A Systematic Review with Large Language Models and Beyond](https://www.medrxiv.org/content/10.1101/2023.04.18.23288752v3.full.pdf)
 - [Mol-Instructions: A Large-Scale Biomolecular Instruction Dataset for Large Language Models](https://arxiv.org/pdf/2306.08018.pdf)
 - [Opportunities and Challenges for ChatGPT and Large Language Models in Biomedicine and Health](https://arxiv.org/pdf/2306.10070.pdf)
