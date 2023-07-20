@@ -1,4 +1,5 @@
 ## Explanation/Rationale Evaluation
+- [ThoughtSource: A central hub for large language model reasoning data](https://arxiv.org/pdf/2301.11596.pdf)
 - [Faithful Chain-of-Thought Reasoning](https://arxiv.org/pdf/2301.13379.pdf)
 - [Data Portraits: Recording Foundation Model Training Data](https://arxiv.org/pdf/2303.03919.pdf)
 - [Operationalizing Specifications, In Addition to Test Sets for Evaluating Constrained Generative Models](https://arxiv.org/pdf/2212.00006.pdf)
