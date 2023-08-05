@@ -48,3 +48,27 @@
 - [Symbols as a Lingua Franca for Bridging Human-AI Chasm for Explainable and Advisable AI Systems](https://www.aaai.org/AAAI22Papers/SMT-00153-KambhampatiS.pdf)
 - [The Computational Gauntlet of Human-Like Learning](https://www.aaai.org/AAAI22Papers/SMT-00442-LangleyP.pdf)
 
+# NeurIPS 2021
+- [Refining Language Models with Compositional Explanations](https://proceedings.neurips.cc/paper/2021/file/4b26dc4663ccf960c8538d595d0a1d3a-Paper.pdf)
+- [Gradient-based Editing of Memory Examples for Online Task-free Continual Learning](https://proceedings.neurips.cc/paper/2021/file/f45a1078feb35de77d26b3f7a52ef502-Paper.pdf)
+- [An Empirical Investigation of Domain Generalization with Empirical Risk Minimizers](https://openreview.net/pdf?id=Z8mLxlpSyrJ)
+- [Uncertainty Calibration for Ensemble-Based Debiasing Methods](https://openreview.net/pdf?id=4azYdmhHCG)
+- [Quantifying and Improving Transferability in Domain Generalization](https://openreview.net/pdf?id=SQqKl8I6xD8)
+- [On Calibration and Out-of-domain Generalization](https://openreview.net/pdf?id=XWYJ25-yTRS)
+- [Are Transformers More Robust Than CNNs?](https://openreview.net/pdf?id=hbHkvGBZB9)
+- [Reliable and Trustworthy Machine Learning for Health Using Dataset Shift Detection](https://openreview.net/pdf?id=hNMOSUxE8o6)
+- [A Unified Approach to Fair Online Learning via Blackwell Approachability](https://openreview.net/pdf?id=vMWHOumNj5)
+- [The Utility of Explainable AI in Ad Hoc Human-Machine Teaming](https://openreview.net/pdf?id=w6U6g5Bvug)
+- [Iterative Teacher-Aware Learning](https://openreview.net/pdf?id=aLkuboH1SQX)
+- [Interactive Label Cleaning with Example-based Explanations](https://proceedings.neurips.cc/paper/2021/file/6c349155b122aa8ad5c877007e05f24f-Paper.pdf)
+- [Counterfactual Invariance to Spurious Correlations: Why and How to Pass Stress Tests](https://openreview.net/pdf?id=BdKxQp0iBi8)
+- [Understanding the Under-Coverage Bias in Uncertainty Estimation](https://openreview.net/pdf?id=te8iyHjbPQd)
+- [Invariance Principle Meets Information Bottleneck for Out-of-Distribution Generalization](https://openreview.net/pdf?id=jlchsFOLfeF)
+- [A Framework to Learn with Interpretation](https://openreview.net/pdf?id=k_w-RCJ9kMw)
+- [How Does a Neural Network’s Architecture Impact Its Robustness to Noisy Labels?](https://openreview.net/pdf?id=Ir-WwGboFN-)
+- [What training reveals about neural network complexity](https://openreview.net/pdf?id=nTfnB6CvPJ)
+- [Do Input Gradients Highlight Discriminative Features?](https://openreview.net/pdf?id=pR3dPOHrbfy)
+- [Domain Adaptation with Invariant Representation Learning: What Transformations to Learn?](https://openreview.net/pdf?id=zdmF437BCB)
+- [Retiring Adult:New Datasets for Fair Machine Learning](https://openreview.net/pdf?id=bYi_2708mKK)
+
+
