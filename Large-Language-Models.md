@@ -18,6 +18,7 @@
 - [RECITATION-AUGMENTED LANGUAGE MODELS](https://arxiv.org/pdf/2210.01296.pdf)
 
 ## Medicine and Clinic
+- [Performance of ChatGPT on USMLE: Potential for AI-assisted medical education using large language models](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9931230/#pdig.0000198.s001)
 - [The shaky foundations of large language models and foundation models for electronic health records](https://www.nature.com/articles/s41746-023-00879-8)
 - [CAN LARGE LANGUAGE MODELS REASON ABOUT MEDICAL QUESTIONS?](https://arxiv.org/pdf/2207.08143.pdf)
 - [MedAlpaca -- An Open-Source Collection of Medical Conversational AI Models and Training Data](https://arxiv.org/pdf/2304.08247.pdf)
