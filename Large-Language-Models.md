@@ -18,6 +18,9 @@
 - [RECITATION-AUGMENTED LANGUAGE MODELS](https://arxiv.org/pdf/2210.01296.pdf)
 
 ## Medicine and Clinic
+- [How Chatbots and Large Language Model Artificial Intelligence Systems Will Reshape Modern Medicine Fountain of Creativity or Pandora’s Box?](https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2804310)
+- [ChatGPT in medicine: an overview of its applications, advantages, limitations, future prospects, and ethical considerations](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10192861/pdf/frai-06-1169595.pdf)
+- [How Does ChatGPT Perform on the United States Medical Licensing Examination? The Implications of Large Language Models for Medical Education and Knowledge Assessment](https://mededu.jmir.org/2023/1/e45312/PDF)
 - [Assessing the Utility of ChatGPT Throughout the Entire Clinical Workflow](https://www.medrxiv.org/content/10.1101/2023.02.21.23285886v1.full.pdf)
 - [Performance of ChatGPT on USMLE: Potential for AI-assisted medical education using large language models](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9931230/#pdig.0000198.s001)
 - [The shaky foundations of large language models and foundation models for electronic health records](https://www.nature.com/articles/s41746-023-00879-8)
