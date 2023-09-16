@@ -28,7 +28,8 @@
 - [REV: Information-Theoretic Evaluation of Free-Text Rationales](https://arxiv.org/pdf/2210.04982.pdf)
 - [A Rationale-Centric Framework for Human-in-the-loop Machine Learning](https://arxiv.org/pdf/2203.12918.pdf)
 
-## Bias/Fairness
+## Bias/Fairness/Factuality
+- [ExpertQA: Expert-Curated Questions and Attributed Answers](https://arxiv.org/pdf/2309.07852.pdf)
 - [Marked Personas: Using Natural Language Prompts to Measure Stereotypes in Language Models](https://arxiv.org/pdf/2305.18189.pdf)
 
 ## Neural Text Detection
