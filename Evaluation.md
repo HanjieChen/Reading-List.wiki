@@ -1,4 +1,5 @@
-## Explanation/Rationale Evaluation
+## Explanation Evaluation
+- [Four Principles of Explainable Artificial Intelligence](https://nvlpubs.nist.gov/nistpubs/ir/2021/NIST.IR.8312.pdf)
 - [Towards Faithful Model Explanation in NLP: A Survey](https://arxiv.org/pdf/2209.11326.pdf)
 - [Multi2Claim: Generating Scientific Claims from Multi-Choice Questions for Scientific Fact-Checking](https://aclanthology.org/2023.eacl-main.194.pdf)
 - [ThoughtSource: A central hub for large language model reasoning data](https://arxiv.org/pdf/2301.11596.pdf)
