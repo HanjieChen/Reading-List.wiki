@@ -1,4 +1,5 @@
 ## Explanation Evaluation
+- [Evaluating the Impact of Human Explanation Strategies on Human-AI Visual Decision-Making](https://dl.acm.org/doi/pdf/10.1145/3579481)
 - [Four Principles of Explainable Artificial Intelligence](https://nvlpubs.nist.gov/nistpubs/ir/2021/NIST.IR.8312.pdf)
 - [Towards Faithful Model Explanation in NLP: A Survey](https://arxiv.org/pdf/2209.11326.pdf)
 - [Multi2Claim: Generating Scientific Claims from Multi-Choice Questions for Scientific Fact-Checking](https://aclanthology.org/2023.eacl-main.194.pdf)
