@@ -1,4 +1,5 @@
 ## Healthcare
+- [Large language models in medicine](https://www.nature.com/articles/s41591-023-02448-8)
 - [Augmenting Black-box LLMs with Medical Textbooks for Clinical Question Answering](https://arxiv.org/pdf/2309.02233.pdf)
 - [How Chatbots and Large Language Model Artificial Intelligence Systems Will Reshape Modern Medicine Fountain of Creativity or Pandora’s Box?](https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2804310)
 - [ChatGPT in medicine: an overview of its applications, advantages, limitations, future prospects, and ethical considerations](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10192861/pdf/frai-06-1169595.pdf)
