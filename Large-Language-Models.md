@@ -18,6 +18,7 @@
 - [RECITATION-AUGMENTED LANGUAGE MODELS](https://arxiv.org/pdf/2210.01296.pdf)
 
 ## Challenges and Open Questions
+- [When Large Language Models Meet Personalization: Perspectives of Challenges and Opportunities](https://browse.arxiv.org/pdf/2307.16376.pdf)
 - [CERTIFYING LLM SAFETY AGAINST ADVERSARIAL PROMPTING](https://arxiv.org/pdf/2309.02705.pdf)
 - [When Not to Trust Language Models: Investigating Effectiveness of Parametric and Non-Parametric Memories](https://arxiv.org/pdf/2212.10511.pdf)
 - [Language Models Don't Always Say What They Think: Unfaithful Explanations in Chain-of-Thought Prompting](https://www.semanticscholar.org/reader/7dc928f41e15f65f1267bd87b0fcfcc7e715cb56)
