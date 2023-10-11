@@ -1,4 +1,5 @@
 ## Healthcare
+- [A Survey of Large Language Models for Healthcare: from Data, Technology, and Applications to Accountability and Ethics](https://arxiv.org/pdf/2310.05694.pdf)
 - [Large language models in medicine](https://www.nature.com/articles/s41591-023-02448-8)
 - [Augmenting Black-box LLMs with Medical Textbooks for Clinical Question Answering](https://arxiv.org/pdf/2309.02233.pdf)
 - [How Chatbots and Large Language Model Artificial Intelligence Systems Will Reshape Modern Medicine Fountain of Creativity or Pandora’s Box?](https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2804310)
