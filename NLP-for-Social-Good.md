@@ -1,4 +1,5 @@
 ## Healthcare
+- [Large Language Models Answer Medical Questions Accurately, but Can’t Match Clinicians’ Knowledge](https://jamanetwork.com/journals/jama/article-abstract/2808297)
 - [A Survey of Large Language Models for Healthcare: from Data, Technology, and Applications to Accountability and Ethics](https://arxiv.org/pdf/2310.05694.pdf)
 - [Large language models in medicine](https://www.nature.com/articles/s41591-023-02448-8)
 - [Augmenting Black-box LLMs with Medical Textbooks for Clinical Question Answering](https://arxiv.org/pdf/2309.02233.pdf)
