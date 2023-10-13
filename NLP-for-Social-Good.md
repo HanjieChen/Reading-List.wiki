@@ -1,4 +1,5 @@
 ## Healthcare
+- [HuatuoGPT, towards Taming Language Model to Be a Doctor](https://arxiv.org/pdf/2305.15075.pdf)
 - [The Promise and Pitfalls of AI in the Complex World of Diagnosis, Treatment, and Disease Management](https://jamanetwork.com/journals/jama/fullarticle/2810236)
 - [Large Language Models Answer Medical Questions Accurately, but Can’t Match Clinicians’ Knowledge](https://jamanetwork.com/journals/jama/article-abstract/2808297)
 - [A Survey of Large Language Models for Healthcare: from Data, Technology, and Applications to Accountability and Ethics](https://arxiv.org/pdf/2310.05694.pdf)
