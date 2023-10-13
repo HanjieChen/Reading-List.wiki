@@ -1,3 +1,7 @@
+## Concept-based
+- [Multi-dimensional concept discovery (MCD): A unifying framework with completeness guarantees](https://arxiv.org/pdf/2301.11911.pdf)
+- [Post-hoc Concept Bottleneck Models](https://arxiv.org/pdf/2205.15480.pdf)
+
 ## Human and Interpretation
 - [Evaluating Saliency Methods for Neural Language Models](https://arxiv.org/pdf/2104.05824.pdf)
 - [Explanation-Based Human Debugging of NLP Models: A Survey](https://arxiv.org/pdf/2104.15135.pdf)
