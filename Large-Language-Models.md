@@ -30,5 +30,6 @@
 - [MemoryBank: Enhancing Large Language Models with Long-Term Memory](https://arxiv.org/pdf/2305.10250.pdf)
 
 ## Explanations
+- [Can Large Language Models Explain Themselves? A Study of LLM-Generated Self-Explanations](https://arxiv.org/pdf/2310.11207.pdf)
 - [Explaining Machine Learning Models with Interactive Natural Language Conversations Using TalkToModel](https://arxiv.org/pdf/2207.04154.pdf)
 - [Rethinking Explainability as a Dialogue: A Practitioner’s Perspective](https://arxiv.org/pdf/2202.01875.pdf)
