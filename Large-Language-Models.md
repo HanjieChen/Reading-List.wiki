@@ -34,3 +34,7 @@
 - [Can Large Language Models Explain Themselves? A Study of LLM-Generated Self-Explanations](https://arxiv.org/pdf/2310.11207.pdf)
 - [Explaining Machine Learning Models with Interactive Natural Language Conversations Using TalkToModel](https://arxiv.org/pdf/2207.04154.pdf)
 - [Rethinking Explainability as a Dialogue: A Practitioner’s Perspective](https://arxiv.org/pdf/2202.01875.pdf)
+
+## Psychology and Personality
+- [Do LLMs Possess a Personality? Making the MBTI Test an Amazing Evaluation for Large Language Models](https://arxiv.org/abs/2307.16180)
+- [[How well can an AI chatbot infer personality? Examining psychometric properties of machine-inferred personality scores](https://psycnet.apa.org/doiLanding?doi=10.1037%2Fapl0001082)
