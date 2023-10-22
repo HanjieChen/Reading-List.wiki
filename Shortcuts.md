@@ -1,4 +1,5 @@
 ## Shortcut Learning
+- [AGRO: ADVERSARIAL DISCOVERY OF ERROR-PRONE GROUPS FOR ROBUST OPTIMIZATION](https://openreview.net/pdf?id=IrzkT99fDJH)
 - [Explainer Divergence Scores (EDS): Some Post-Hoc Explanations May be Effective for Detecting Unknown Spurious Correlations](https://arxiv.org/pdf/2211.07650.pdf)
 - [Spurious Features Everywhere - Large-Scale Detection of Harmful Spurious Features in ImageNet](https://arxiv.org/pdf/2212.04871.pdf)
 - [Removing Spurious Features can Hurt Accuracy and Affect Groups Disproportionately](https://arxiv.org/pdf/2012.04104.pdf)
