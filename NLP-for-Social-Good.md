@@ -1,4 +1,5 @@
 ## Healthcare
+- [Better to Ask in English: Cross-Lingual Evaluation of Large Language Models for Healthcare Queries](https://arxiv.org/abs/2310.13132)
 - [Large language models propagate race-based medicine](https://www.nature.com/articles/s41746-023-00939-z)
 - [MedAlign: A Clinician-Generated Dataset for Instruction Following with Electronic Medical Records](https://arxiv.org/pdf/2308.14089.pdf)
 - [HuatuoGPT, towards Taming Language Model to Be a Doctor](https://arxiv.org/pdf/2305.15075.pdf)
