@@ -1,4 +1,5 @@
 ## Explanation Evaluation
+- [Connecting Algorithmic Research and Usage Contexts: A Perspective of Contextualized Evaluation for Explainable AI](https://arxiv.org/pdf/2206.10847.pdf)
 - [NLG Evaluation Metrics Beyond Correlation Analysis: An Empirical Metric Preference Checklist](https://arxiv.org/pdf/2305.08566.pdf)
 - [Holistic Evaluation of Language Models](https://arxiv.org/pdf/2211.09110.pdf)
 - [EVALUATING LARGE LANGUAGE MODELS AT EVALUATING INSTRUCTION FOLLOWING](https://arxiv.org/pdf/2310.07641.pdf)
