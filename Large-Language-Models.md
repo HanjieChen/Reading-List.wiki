@@ -39,3 +39,5 @@
 ## Psychology and Personality
 - [Do LLMs Possess a Personality? Making the MBTI Test an Amazing Evaluation for Large Language Models](https://arxiv.org/abs/2307.16180)
 - [How well can an AI chatbot infer personality? Examining psychometric properties of machine-inferred personality scores](https://psycnet.apa.org/doiLanding?doi=10.1037%2Fapl0001082)
+- [Do Large Language Models Show Decision Heuristics Similar to Humans? A Case Study Using GPT-3.5](https://arxiv.org/pdf/2305.04400.pdf)
+- [Using Artificial Populations to Study Psychological Phenomena in Neural Models](https://arxiv.org/pdf/2308.08032.pdf)
