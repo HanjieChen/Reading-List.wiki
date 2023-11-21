@@ -1,4 +1,5 @@
 ## Healthcare
+- [A study of generative large language model for medical research and healthcare](https://www.nature.com/articles/s41746-023-00958-w)
 - [LongBoX: Evaluating Transformers on Long-Sequence Clinical Tasks](https://arxiv.org/pdf/2311.09564.pdf)
 - [Better to Ask in English: Cross-Lingual Evaluation of Large Language Models for Healthcare Queries](https://arxiv.org/abs/2310.13132)
 - [Large language models propagate race-based medicine](https://www.nature.com/articles/s41746-023-00939-z)
