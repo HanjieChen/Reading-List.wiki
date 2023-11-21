@@ -127,6 +127,12 @@ Utilize human-annotated concepts to guide model training.
 - [Cost-Effective Interactive Attention Learning with Neural Attention Processes](https://proceedings.icml.cc/static/paper_files/icml/2020/579-Paper.pdf)
 Interactive learning framework with human annotators.
 - [FASTSHAP: REAL-TIME SHAPLEY VALUE ESTIMATION](https://arxiv.org/pdf/2107.07436.pdf)
+- [Improving Deep Learning Interpretability by Saliency Guided Training](https://papers.nips.cc/paper/2021/file/e0cd3f16f9e883ca91c2a4c24f47b3d9-Paper.pdf)
+- [Machine Learning Explainability for External Stakeholders](https://arxiv.org/pdf/2007.05408.pdf)
+- [SELFEXPLAIN: A Self-Explaining Architecture for Neural Text Classifiers](https://arxiv.org/pdf/2103.12279.pdf) (Concept-level)
+- [Contrastive Explanations for Model Interpretability](https://arxiv.org/pdf/2103.01378.pdf)
+- [Annotators with Attitudes: How Annotator Beliefs And Identities Bias Toxic Language Detectionl Interpretability](https://arxiv.org/pdf/2111.07997.pdf)
+- [Information-Theoretic Measures of Dataset Difficulty](https://arxiv.org/pdf/2110.08420.pdf)
 
 ## Meta-learning for Few-Shot Text Classification
 - [FEW-SHOT TEXT CLASSIFICATION WITH DISTRIBUTIONAL SIGNATURES](https://arxiv.org/pdf/1908.06039.pdf)
