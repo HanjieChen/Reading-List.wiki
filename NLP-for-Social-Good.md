@@ -1,4 +1,5 @@
 ## Healthcare
+- [Foundation Metrics: Quantifying Effectiveness of Healthcare Conversations powered by Generative AI](https://arxiv.org/pdf/2309.12444.pdf)
 - [Can Generalist Foundation Models Outcompete Special-Purpose Tuning? Case Study in Medicine](https://arxiv.org/pdf/2311.16452.pdf)
 - [A study of generative large language model for medical research and healthcare](https://www.nature.com/articles/s41746-023-00958-w)
 - [LongBoX: Evaluating Transformers on Long-Sequence Clinical Tasks](https://arxiv.org/pdf/2311.09564.pdf)
