@@ -1,3 +1,4 @@
+- [Use of GPT-4 to Analyze Medical Records of Patients With Extensive Investigations and Delayed Diagnosis](https://pubmed.ncbi.nlm.nih.gov/37578798/)
 - [Chatbot vs Medical Student Performance on Free-Response Clinical Reasoning Examinations](https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2806980)
 - [Accuracy of a Generative Artificial Intelligence Model in a Complex Diagnostic Challenge](https://jamanetwork.com/journals/jama/fullarticle/2806457)
 - [MedAgents: Large Language Models as Collaborators for Zero-shot Medical Reasoning](https://arxiv.org/abs/2311.10537.pdf)
