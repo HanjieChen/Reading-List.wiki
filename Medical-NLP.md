@@ -1,3 +1,4 @@
+- [Accuracy of a Generative Artificial Intelligence Model in a Complex Diagnostic Challenge](https://jamanetwork.com/journals/jama/fullarticle/2806457)
 - [MedAgents: Large Language Models as Collaborators for Zero-shot Medical Reasoning](https://arxiv.org/abs/2311.10537.pdf)
 - [MEDITRON-70B: Scaling Medical Pretraining for Large Language Models](https://arxiv.org/pdf/2311.16079.pdf)
 - [Foundation Metrics: Quantifying Effectiveness of Healthcare Conversations powered by Generative AI](https://arxiv.org/pdf/2309.12444.pdf)
