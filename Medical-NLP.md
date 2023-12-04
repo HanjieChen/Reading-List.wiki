@@ -1,3 +1,4 @@
+- [Publicly Available Clinical BERT Embeddings](https://arxiv.org/abs/1904.03323)
 - [Identification of Semantically Similar Sentences in Clinical Notes: Iterative Intermediate Training Using Multi-Task Learning](https://medinform.jmir.org/2020/11/e22508/PDF)
 - [Use of GPT-4 to Analyze Medical Records of Patients With Extensive Investigations and Delayed Diagnosis](https://pubmed.ncbi.nlm.nih.gov/37578798/)
 - [Chatbot vs Medical Student Performance on Free-Response Clinical Reasoning Examinations](https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2806980)
