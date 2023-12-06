@@ -26,6 +26,9 @@
 - [Language Models Don't Always Say What They Think: Unfaithful Explanations in Chain-of-Thought Prompting](https://www.semanticscholar.org/reader/7dc928f41e15f65f1267bd87b0fcfcc7e715cb56)
 - [Are Emergent Abilities of Large Language Models a Mirage?](https://arxiv.org/pdf/2304.15004.pdf)
 
+## Evaluation
+- [A survey on evaluation of large language models](https://arxiv.org/abs/2307.03109)](https://arxiv.org/pdf/2307.03109.pdf)
+
 ## Long-Range and Long-Term Settings
 - [MemoChat: Tuning LLMs to Use Memos for Consistent Long-Range Open-Domain Conversation](https://arxiv.org/pdf/2308.08239.pdf)
 - [Recursively Summarizing Enables Long-Term Dialogue Memory in Large Language Models](https://arxiv.org/pdf/2308.15022.pdf)
