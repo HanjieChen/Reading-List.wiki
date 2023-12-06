@@ -1,8 +1,5 @@
 ## Explanation Evaluation
 - [Connecting Algorithmic Research and Usage Contexts: A Perspective of Contextualized Evaluation for Explainable AI](https://arxiv.org/pdf/2206.10847.pdf)
-- [NLG Evaluation Metrics Beyond Correlation Analysis: An Empirical Metric Preference Checklist](https://arxiv.org/pdf/2305.08566.pdf)
-- [Holistic Evaluation of Language Models](https://arxiv.org/pdf/2211.09110.pdf)
-- [EVALUATING LARGE LANGUAGE MODELS AT EVALUATING INSTRUCTION FOLLOWING](https://arxiv.org/pdf/2310.07641.pdf)
 - [Evaluating the Impact of Human Explanation Strategies on Human-AI Visual Decision-Making](https://dl.acm.org/doi/pdf/10.1145/3579481)
 - [Four Principles of Explainable Artificial Intelligence](https://nvlpubs.nist.gov/nistpubs/ir/2021/NIST.IR.8312.pdf)
 - [Towards Faithful Model Explanation in NLP: A Survey](https://arxiv.org/pdf/2209.11326.pdf)
