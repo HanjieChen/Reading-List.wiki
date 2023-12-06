@@ -27,7 +27,10 @@
 - [Are Emergent Abilities of Large Language Models a Mirage?](https://arxiv.org/pdf/2304.15004.pdf)
 
 ## Evaluation
-- [A survey on evaluation of large language models](https://arxiv.org/abs/2307.03109)](https://arxiv.org/pdf/2307.03109.pdf)
+- [NLG Evaluation Metrics Beyond Correlation Analysis: An Empirical Metric Preference Checklist](https://arxiv.org/pdf/2305.08566.pdf)
+- [Holistic Evaluation of Language Models](https://arxiv.org/pdf/2211.09110.pdf)
+- [EVALUATING LARGE LANGUAGE MODELS AT EVALUATING INSTRUCTION FOLLOWING](https://arxiv.org/pdf/2310.07641.pdf)
+- [A survey on evaluation of large language models](https://arxiv.org/pdf/2307.03109.pdf)
 
 ## Long-Range and Long-Term Settings
 - [MemoChat: Tuning LLMs to Use Memos for Consistent Long-Range Open-Domain Conversation](https://arxiv.org/pdf/2308.08239.pdf)
