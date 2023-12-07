@@ -14,7 +14,6 @@
 - [Operationalizing Specifications, In Addition to Test Sets for Evaluating Constrained Generative Models](https://arxiv.org/pdf/2212.00006.pdf)
 - [SALTED: A Framework for SAlient Long-tail Translation Error Detection](https://aclanthology.org/2022.findings-emnlp.379.pdf)
 - [Using Natural Language Explanations to Rescale Human Judgments](https://arxiv.org/pdf/2305.14770.pdf)
-- [FACTSCORE: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation](https://arxiv.org/pdf/2305.14251.pdf)
 - [Challenges in Explanation Quality Evaluation](https://arxiv.org/pdf/2210.07126.pdf)
 - [INSTRUCTSCORE: Towards Explainable Text Generation Evaluation with Automatic Feedback](https://arxiv.org/pdf/2305.14282.pdf)
 - [ROSCOE: A SUITE OF METRICS FOR SCORING STEP-BY-STEP REASONING](https://openreview.net/pdf?id=xYlJRpzZtsY)
@@ -31,6 +30,7 @@
 - [A Rationale-Centric Framework for Human-in-the-loop Machine Learning](https://arxiv.org/pdf/2203.12918.pdf)
 
 ## Bias/Fairness/Factuality
+- [FACTSCORE: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation](https://arxiv.org/pdf/2305.14251.pdf)
 - [ExpertQA: Expert-Curated Questions and Attributed Answers](https://arxiv.org/pdf/2309.07852.pdf)
 - [Marked Personas: Using Natural Language Prompts to Measure Stereotypes in Language Models](https://arxiv.org/pdf/2305.18189.pdf)
 
