@@ -1,3 +1,4 @@
+- [Assessing the potential of GPT-4 to perpetuate racial and gender biases in health care: a model evaluation study](https://www.thelancet.com/action/showPdf?pii=S2589-7500%2823%2900225-X)
 - [Publicly Available Clinical BERT Embeddings](https://arxiv.org/abs/1904.03323)
 - [Identification of Semantically Similar Sentences in Clinical Notes: Iterative Intermediate Training Using Multi-Task Learning](https://medinform.jmir.org/2020/11/e22508/PDF)
 - [Use of GPT-4 to Analyze Medical Records of Patients With Extensive Investigations and Delayed Diagnosis](https://pubmed.ncbi.nlm.nih.gov/37578798/)
