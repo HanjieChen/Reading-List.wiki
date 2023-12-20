@@ -18,6 +18,9 @@
 - [REPLUG: Retrieval-Augmented Black-Box Language Models](https://arxiv.org/pdf/2301.12652.pdf)
 - [RECITATION-AUGMENTED LANGUAGE MODELS](https://arxiv.org/pdf/2210.01296.pdf)
 
+## Agents
+- [AGENTBENCH: EVALUATING LLMS AS AGENTS](https://arxiv.org/pdf/2308.03688.pdf)
+
 ## Challenges and Open Questions
 - [Are Emergent Abilities of Large Language Models a Mirage?](https://openreview.net/pdf?id=ITw9edRDlD)
 - [Decoder-Only or Encoder-Decoder? Interpreting Language Model as a Regularized Encoder-Decoder](https://arxiv.org/pdf/2304.04052.pdf)
