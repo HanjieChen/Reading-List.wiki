@@ -19,6 +19,9 @@
 - [RECITATION-AUGMENTED LANGUAGE MODELS](https://arxiv.org/pdf/2210.01296.pdf)
 
 ## Agents
+- [AgentGPT](https://github.com/reworkd/AgentGPT)
+- [BabyAGI](https://github.com/yoheinakajima/babyagi)
+- [Auto-GPT: An Autonomous GPT-4 Experiment](https://github.com/antony0596/auto-gpt)
 - [AGENTBENCH: EVALUATING LLMS AS AGENTS](https://arxiv.org/pdf/2308.03688.pdf)
 
 ## Challenges and Open Questions
