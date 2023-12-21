@@ -19,6 +19,9 @@
 - [RECITATION-AUGMENTED LANGUAGE MODELS](https://arxiv.org/pdf/2210.01296.pdf)
 
 ## Agents
+- [Ghost in the Minecraft: Generally Capable Agents for Open-World Environments via Large Language Models with Text-based Knowledge and Memory](https://arxiv.org/pdf/2305.17144.pdf)
+- [Voyager: An Open-Ended Embodied Agent with Large Language Models](https://arxiv.org/pdf/2305.16291.pdf)
+- [Generative Agents: Interactive Simulacra of Human Behavior](https://arxiv.org/pdf/2304.03442.pdf)
 - [AgentGPT](https://github.com/reworkd/AgentGPT)
 - [BabyAGI](https://github.com/yoheinakajima/babyagi)
 - [Auto-GPT: An Autonomous GPT-4 Experiment](https://github.com/antony0596/auto-gpt)
