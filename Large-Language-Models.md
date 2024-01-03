@@ -28,6 +28,7 @@
 - [AGENTBENCH: EVALUATING LLMS AS AGENTS](https://arxiv.org/pdf/2308.03688.pdf)
 
 ## Challenges and Open Questions
+- [Deceiving Semantic Shortcuts on Reasoning Chains: How Far Can Models Go without Hallucination?](https://arxiv.org/pdf/2311.09702.pdf)
 - [Are Emergent Abilities of Large Language Models a Mirage?](https://openreview.net/pdf?id=ITw9edRDlD)
 - [Decoder-Only or Encoder-Decoder? Interpreting Language Model as a Regularized Encoder-Decoder](https://arxiv.org/pdf/2304.04052.pdf)
 - [When Large Language Models Meet Personalization: Perspectives of Challenges and Opportunities](https://browse.arxiv.org/pdf/2307.16376.pdf)
