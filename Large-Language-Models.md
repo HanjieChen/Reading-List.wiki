@@ -28,6 +28,7 @@
 - [AGENTBENCH: EVALUATING LLMS AS AGENTS](https://arxiv.org/pdf/2308.03688.pdf)
 
 ## Challenges and Open Questions
+- [WHEN DOES IN-CONTEXT LEARNING FALL SHORT AND WHY? A STUDY ON Specification-Heavy TASKS](https://openreview.net/pdf?id=Cw6lk56w6z)
 - [Deceiving Semantic Shortcuts on Reasoning Chains: How Far Can Models Go without Hallucination?](https://arxiv.org/pdf/2311.09702.pdf)
 - [Are Emergent Abilities of Large Language Models a Mirage?](https://openreview.net/pdf?id=ITw9edRDlD)
 - [Decoder-Only or Encoder-Decoder? Interpreting Language Model as a Regularized Encoder-Decoder](https://arxiv.org/pdf/2304.04052.pdf)
