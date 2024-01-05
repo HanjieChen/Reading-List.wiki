@@ -1,3 +1,4 @@
+- [MEDEVAL: A Multi-Level, Multi-Task, and Multi-Domain Medical Benchmark for Language Model Evaluation](https://arxiv.org/pdf/2310.14088.pdf)
 - [Diagnostic Accuracy of a Large Language Model in Pediatric Case Studies](https://jamanetwork.com/journals/jamapediatrics/article-abstract/2813283)
 - [Clinicians could be fooled by biased AI, despite explanations](https://news.engin.umich.edu/2023/12/clinicians-could-be-fooled-by-biased-ai-despite-explanations/)
 - [Designing Guiding Principles for NLP for Healthcare: A Case Study of Maternal Health](https://arxiv.org/pdf/2312.11803.pdf)
