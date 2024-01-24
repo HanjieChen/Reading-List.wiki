@@ -52,6 +52,7 @@
 - [Equal Long-term Benefit Rate: Adapting Static Fairness Notions to Sequential Decision Making](https://arxiv.org/pdf/2309.03426.pdf)
 
 ## Trustworthiness
+- [Towards Automated Circuit Discovery for Mechanistic Interpretability](https://arxiv.org/pdf/2304.14997.pdf)
 - [TRUSTLLM: TRUSTWORTHINESS IN LARGE LANGUAGE MODELS](https://arxiv.org/pdf/2401.05561.pdf)
 - [Can Large Language Models Explain Themselves? A Study of LLM-Generated Self-Explanations](https://arxiv.org/pdf/2310.11207.pdf)
 - [Explaining Machine Learning Models with Interactive Natural Language Conversations Using TalkToModel](https://arxiv.org/pdf/2207.04154.pdf)
