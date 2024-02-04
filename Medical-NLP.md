@@ -1,3 +1,4 @@
+- [Health-LLM: Personalized Retrieval-Augmented Disease Prediction Model](https://arxiv.org/pdf/2402.00746.pdf)
 - [Hidden Flaws Behind Expert-Level Accuracy of GPT-4 Vision in Medicine](https://arxiv.org/pdf/2401.08396.pdf)
 - [Towards Conversational Diagnostic AI](https://arxiv.org/pdf/2401.05654.pdf)
 - [CAN LARGE LANGUAGE MODELS REASON ABOUT MEDICAL QUESTIONS?](https://arxiv.org/pdf/2207.08143.pdf)
