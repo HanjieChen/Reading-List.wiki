@@ -1,4 +1,5 @@
 ## Advancements
+- [Mechanism Design for Large Language Models](https://arxiv.org/pdf/2310.10826.pdf)
 - [(INTHE)WILDCHAT: 570K CHATGPT INTERACTION LOGS IN THE WILD](https://wenting-zhao.github.io/papers/wildchat.pdf)
 - [Check Your Facts and Try Again: Improving Large Language Models with External Knowledge and Automated Feedback](https://arxiv.org/pdf/2302.12813.pdf)
 - [Factuality Enhanced Language Models for Open-Ended Text Generation](https://arxiv.org/pdf/2206.04624.pdf)
