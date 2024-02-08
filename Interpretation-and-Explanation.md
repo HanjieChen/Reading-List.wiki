@@ -1,4 +1,5 @@
 ## Human Perspective
+- [The Impact of Imperfect XAI on Human-AI Decision-Making](https://arxiv.org/pdf/2307.13566.pdf)
 - [Explanations Can Reduce Overreliance on AI Systems During Decision-Making](https://dl.acm.org/doi/abs/10.1145/3579605?casa_token=0CLnc86DtJIAAAAA:RDIatlljRvW4BNevlw-99gNQfD0BU_snpiLiF5Vgrmy9pIaT1n3PpH2F6hHcFkXMJ-N7Djyg80ZRPg)
 - [Interpreting Interpretability: Understanding Data Scientists' Use of Interpretability Tools for Machine Learning](https://dl.acm.org/doi/abs/10.1145/3313831.3376219)
 - [Designerly Understanding: Information Needs for Model Transparency to Support Design Ideation for AI-Powered User Experience](https://dl.acm.org/doi/abs/10.1145/3544548.3580652)
