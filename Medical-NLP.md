@@ -1,3 +1,4 @@
+- [ChatDoctor: A Medical Chat Model Fine-Tuned on a Large Language Model Meta-AI (LLaMA) Using Medical Domain Knowledge](https://arxiv.org/pdf/2303.14070.pdf)
 - [Health-LLM: Personalized Retrieval-Augmented Disease Prediction Model](https://arxiv.org/pdf/2402.00746.pdf)
 - [Hidden Flaws Behind Expert-Level Accuracy of GPT-4 Vision in Medicine](https://arxiv.org/pdf/2401.08396.pdf)
 - [Towards Conversational Diagnostic AI](https://arxiv.org/pdf/2401.05654.pdf)
