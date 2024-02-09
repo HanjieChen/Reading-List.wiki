@@ -1,7 +1,6 @@
 - [Health-LLM: Personalized Retrieval-Augmented Disease Prediction Model](https://arxiv.org/pdf/2402.00746.pdf)
 - [Hidden Flaws Behind Expert-Level Accuracy of GPT-4 Vision in Medicine](https://arxiv.org/pdf/2401.08396.pdf)
 - [Towards Conversational Diagnostic AI](https://arxiv.org/pdf/2401.05654.pdf)
-- [CAN LARGE LANGUAGE MODELS REASON ABOUT MEDICAL QUESTIONS?](https://arxiv.org/pdf/2207.08143.pdf)
 - [MEDEVAL: A Multi-Level, Multi-Task, and Multi-Domain Medical Benchmark for Language Model Evaluation](https://arxiv.org/pdf/2310.14088.pdf)
 - [Diagnostic Accuracy of a Large Language Model in Pediatric Case Studies](https://jamanetwork.com/journals/jamapediatrics/article-abstract/2813283)
 - [Clinicians could be fooled by biased AI, despite explanations](https://news.engin.umich.edu/2023/12/clinicians-could-be-fooled-by-biased-ai-despite-explanations/)
