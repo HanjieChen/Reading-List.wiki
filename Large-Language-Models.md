@@ -53,6 +53,7 @@
 - [Equal Long-term Benefit Rate: Adapting Static Fairness Notions to Sequential Decision Making](https://arxiv.org/pdf/2309.03426.pdf)
 
 ## Trustworthiness
+- [Can LLMs Produce Faithful Explanations For Fact-checking? Towards Faithful Explainable Fact-Checking via Multi-Agent Debate](https://arxiv.org/pdf/2402.07401.pdf)
 - [Benchmarking LLMs via Uncertainty Quantification](https://arxiv.org/pdf/2401.12794.pdf)
 - [Towards Consistent Natural-Language Explanations via Explanation-Consistency Finetuning](https://arxiv.org/pdf/2401.13986.pdf)
 - [Towards Automated Circuit Discovery for Mechanistic Interpretability](https://arxiv.org/pdf/2304.14997.pdf)
