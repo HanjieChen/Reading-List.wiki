@@ -34,7 +34,7 @@
 - [ExpertQA: Expert-Curated Questions and Attributed Answers](https://arxiv.org/pdf/2309.07852.pdf)
 - [Marked Personas: Using Natural Language Prompts to Measure Stereotypes in Language Models](https://arxiv.org/pdf/2305.18189.pdf)
 
-## Neural Text Detection
+## NLG Evaluation
+- [G-Eval: NLG Evaluation using Gpt-4 with Better Human Alignment](https://aclanthology.org/2023.emnlp-main.153.pdf)
 - [On the Possibilities of AI-Generated Text Detection](https://arxiv.org/pdf/2304.04736.pdf)
 - [MAUVE: Measuring the Gap Between Neural Text and Human Text using Divergence Frontiers](https://proceedings.neurips.cc/paper/2021/file/260c2432a0eecc28ce03c10dadc078a4-Paper.pdf)
-  - [NeurIPS 2021] Krishna Pillutla, Swabha Swayamdipta, Rowan Zellers, John Thickstun, Sean Welleck, Yejin Choi, Zaid Harchaoui
