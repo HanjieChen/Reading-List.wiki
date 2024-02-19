@@ -1,4 +1,3 @@
-- [Can LLMs Produce Faithful Explanations For Fact-checking? Towards Faithful Explainable Fact-Checking via Multi-Agent Debate](https://arxiv.org/pdf/2402.07401.pdf)
 - [CliniQG4QA: Generating Diverse Questions for Domain Adaptation of Clinical Question Answering](https://arxiv.org/pdf/2010.16021.pdf)
 - [ALPACARE:INSTRUCTION-TUNED LARGE LANGUAGE MODELS FOR MEDICAL APPLICATION](https://arxiv.org/pdf/2310.14558.pdf)
 - [ChatDoctor: A Medical Chat Model Fine-Tuned on a Large Language Model Meta-AI (LLaMA) Using Medical Domain Knowledge](https://arxiv.org/pdf/2303.14070.pdf)
