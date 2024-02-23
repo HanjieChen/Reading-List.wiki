@@ -1,4 +1,5 @@
 ## Advancements
+- [Pinpoint, Not Criticize: Refining Large Language Models via Fine-Grained Actionable Feedback](https://arxiv.org/pdf/2311.09336.pdf)
 - [Mechanism Design for Large Language Models](https://arxiv.org/pdf/2310.10826.pdf)
 - [(INTHE)WILDCHAT: 570K CHATGPT INTERACTION LOGS IN THE WILD](https://wenting-zhao.github.io/papers/wildchat.pdf)
 - [Check Your Facts and Try Again: Improving Large Language Models with External Knowledge and Automated Feedback](https://arxiv.org/pdf/2302.12813.pdf)
@@ -53,6 +54,7 @@
 - [Equal Long-term Benefit Rate: Adapting Static Fairness Notions to Sequential Decision Making](https://arxiv.org/pdf/2309.03426.pdf)
 
 ## Trustworthiness
+- [Perils of Self-Feedback: Self-Bias Amplifies in Large Language Models](https://arxiv.org/pdf/2402.11436.pdf)
 - [Can LLMs Produce Faithful Explanations For Fact-checking? Towards Faithful Explainable Fact-Checking via Multi-Agent Debate](https://arxiv.org/pdf/2402.07401.pdf)
 - [Benchmarking LLMs via Uncertainty Quantification](https://arxiv.org/pdf/2401.12794.pdf)
 - [Towards Consistent Natural-Language Explanations via Explanation-Consistency Finetuning](https://arxiv.org/pdf/2401.13986.pdf)
