@@ -1,4 +1,5 @@
 ## Advancements
+- [Training language models to follow instructions with human feedback](https://arxiv.org/pdf/2203.02155.pdf)
 - [Pinpoint, Not Criticize: Refining Large Language Models via Fine-Grained Actionable Feedback](https://arxiv.org/pdf/2311.09336.pdf)
 - [Mechanism Design for Large Language Models](https://arxiv.org/pdf/2310.10826.pdf)
 - [(INTHE)WILDCHAT: 570K CHATGPT INTERACTION LOGS IN THE WILD](https://wenting-zhao.github.io/papers/wildchat.pdf)
