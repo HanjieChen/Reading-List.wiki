@@ -55,6 +55,7 @@
 - [Equal Long-term Benefit Rate: Adapting Static Fairness Notions to Sequential Decision Making](https://arxiv.org/pdf/2309.03426.pdf)
 
 ## Trustworthiness
+- [What Does it Mean for a Language Model to Preserve Privacy?](https://dl.acm.org/doi/pdf/10.1145/3531146.3534642)
 - [Perils of Self-Feedback: Self-Bias Amplifies in Large Language Models](https://arxiv.org/pdf/2402.11436.pdf)
 - [Can LLMs Produce Faithful Explanations For Fact-checking? Towards Faithful Explainable Fact-Checking via Multi-Agent Debate](https://arxiv.org/pdf/2402.07401.pdf)
 - [Benchmarking LLMs via Uncertainty Quantification](https://arxiv.org/pdf/2401.12794.pdf)
