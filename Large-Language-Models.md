@@ -32,6 +32,7 @@
 - [AGENTBENCH: EVALUATING LLMS AS AGENTS](https://arxiv.org/pdf/2308.03688.pdf)
 
 ## Challenges and Open Questions
+- [Scalable Extraction of Training Data from (Production) Language Models](https://arxiv.org/pdf/2311.17035.pdf)
 - [WHEN DOES IN-CONTEXT LEARNING FALL SHORT AND WHY? A STUDY ON Specification-Heavy TASKS](https://arxiv.org/pdf/2311.08993.pdf)
 - [Deceiving Semantic Shortcuts on Reasoning Chains: How Far Can Models Go without Hallucination?](https://arxiv.org/pdf/2311.09702.pdf)
 - [Are Emergent Abilities of Large Language Models a Mirage?](https://openreview.net/pdf?id=ITw9edRDlD)
