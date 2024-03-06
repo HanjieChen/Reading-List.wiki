@@ -1,4 +1,5 @@
 ## Explanation Evaluation
+- [Don’t Take It Literally: An Edit-Invariant Sequence Loss for Text Generation](https://aclanthology.org/2022.naacl-main.150.pdf)
 - [BLEURT: Learning Robust Metrics for Text Generation](https://aclanthology.org/2020.acl-main.704.pdf)
 - [Compression, Transduction, and Creation: A Unified Framework for Evaluating Natural Language Generation](https://aclanthology.org/2021.emnlp-main.599.pdf)
 - [Connecting Algorithmic Research and Usage Contexts: A Perspective of Contextualized Evaluation for Explainable AI](https://arxiv.org/pdf/2206.10847.pdf)
