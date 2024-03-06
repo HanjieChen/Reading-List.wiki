@@ -1,4 +1,5 @@
 ## Explanation Evaluation
+- [BLEURT: Learning Robust Metrics for Text Generation](https://aclanthology.org/2020.acl-main.704.pdf)
 - [Compression, Transduction, and Creation: A Unified Framework for Evaluating Natural Language Generation](https://aclanthology.org/2021.emnlp-main.599.pdf)
 - [Connecting Algorithmic Research and Usage Contexts: A Perspective of Contextualized Evaluation for Explainable AI](https://arxiv.org/pdf/2206.10847.pdf)
 - [Evaluating the Impact of Human Explanation Strategies on Human-AI Visual Decision-Making](https://dl.acm.org/doi/pdf/10.1145/3579481)
