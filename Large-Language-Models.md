@@ -44,6 +44,7 @@
 - [Are Emergent Abilities of Large Language Models a Mirage?](https://arxiv.org/pdf/2304.15004.pdf)
 
 ## Evaluation
+- [tinyBenchmarks: evaluating LLMs with fewer examples](https://arxiv.org/pdf/2402.14992.pdf)
 - [NLG Evaluation Metrics Beyond Correlation Analysis: An Empirical Metric Preference Checklist](https://arxiv.org/pdf/2305.08566.pdf)
 - [Holistic Evaluation of Language Models](https://arxiv.org/pdf/2211.09110.pdf)
 - [EVALUATING LARGE LANGUAGE MODELS AT EVALUATING INSTRUCTION FOLLOWING](https://arxiv.org/pdf/2310.07641.pdf)
