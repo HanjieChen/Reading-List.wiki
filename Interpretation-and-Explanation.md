@@ -1,5 +1,5 @@
 ## Mechanistic Interpretability
-
+- [MECHANISTICALLY ANALYZING THE EFFECTS OF FINETUNING ON PROCEDURALLY DEFINED TASKS](https://arxiv.org/pdf/2311.12786.pdf)
 
 ## Human Perspective
 - [A Rationale-Centric Framework for Human-in-the-loop Machine Learning](https://arxiv.org/pdf/2203.12918.pdf)
