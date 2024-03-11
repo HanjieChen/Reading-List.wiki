@@ -1,5 +1,7 @@
 ## Mechanistic Interpretability
 - [MECHANISTICALLY ANALYZING THE EFFECTS OF FINETUNING ON PROCEDURALLY DEFINED TASKS](https://arxiv.org/pdf/2311.12786.pdf)
+- [Towards Automated Circuit Discovery for Mechanistic Interpretability](https://arxiv.org/pdf/2304.14997.pdf)
+- [The Clock and the Pizza: Two Stories in Mechanistic Explanation of Neural Networks](https://openreview.net/pdf?id=S5wmbQc1We)
 
 ## Human Perspective
 - [A Rationale-Centric Framework for Human-in-the-loop Machine Learning](https://arxiv.org/pdf/2203.12918.pdf)
