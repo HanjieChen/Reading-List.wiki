@@ -1,4 +1,5 @@
 ## Advancements
+- [Sequoia: Scalable, Robust, and Hardware-aware Speculative Decoding](https://arxiv.org/pdf/2402.12374.pdf)
 - [Pretraining Language Models with Human Preferences](https://arxiv.org/pdf/2302.08582.pdf)
 - [Training language models to follow instructions with human feedback](https://arxiv.org/pdf/2203.02155.pdf)
 - [Pinpoint, Not Criticize: Refining Large Language Models via Fine-Grained Actionable Feedback](https://arxiv.org/pdf/2311.09336.pdf)
