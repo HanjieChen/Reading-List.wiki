@@ -1,1 +1,1 @@
-### Check out the Reading List --->
+### Reading List --->
