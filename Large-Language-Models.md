@@ -1,4 +1,5 @@
 ## Advancements
+- [LM-Infinite: Zero-Shot Extreme Length Generalization for Large Language Models](https://arxiv.org/pdf/2308.16137.pdf)
 - [Sequoia: Scalable, Robust, and Hardware-aware Speculative Decoding](https://arxiv.org/pdf/2402.12374.pdf)
 - [Pretraining Language Models with Human Preferences](https://arxiv.org/pdf/2302.08582.pdf)
 - [Training language models to follow instructions with human feedback](https://arxiv.org/pdf/2203.02155.pdf)
