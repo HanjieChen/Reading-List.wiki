@@ -1,0 +1,9 @@
+*  [LONG RANGE ARENA: A BENCHMARK FOR EFFICIENT TRANSFORMERS](https://arxiv.org/pdf/2011.04006.pdf)
+*  [HiPPO: Recurrent Memory with Optimal Polynomial Projections](https://arxiv.org/pdf/2008.07669.pdf)
+*  [Combining Recurrent, Convolutional, and Continuous-time Models with Structured Learned Linear State-Space Layers](https://proceedings.neurips.cc/paper/2021/hash/05546b0e38ab9175cd905eebcc6ebb76-Abstract.html)
+*  [Efficiently Modeling Long Sequences with Structured State Spaces](https://arxiv.org/pdf/2111.00396.pdf) - S4
+*  [The Annotated S4](https://srush.github.io/annotated-s4/) - Practice S4 from Sasha
+*  [SIMPLIFIED STATE SPACE LAYERS FOR SEQUENCE MODELING](https://arxiv.org/pdf/2208.04933.pdf) 
+* [Hungry Hungry Hippos: Towards Language Modeling with State Space Models](https://arxiv.org/pdf/2212.14052.pdf) - SSM Architechture 
+* [Mamba: Linear-Time Sequence Modeling with Selective State Spaces](https://arxiv.org/ftp/arxiv/papers/2312/2312.00752.pdf)
+* [MambaByte: Token-free Selective State Space Model](https://arxiv.org/pdf/2401.13660.pdf)
