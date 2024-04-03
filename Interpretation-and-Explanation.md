@@ -1,4 +1,6 @@
 ## Mechanistic Interpretability
+- [Interpretability at Scale: Identifying Causal Mechanisms in Alpaca](https://arxiv.org/pdf/2305.08809.pdf)
+- [Sparse Feature Circuits: Discovering and Editing Interpretable Causal Graphs in Language Models](https://arxiv.org/pdf/2403.19647.pdf)
 - [A Mechanistic Understanding of Alignment Algorithms: A Case Study on DPO and Toxicity](https://arxiv.org/pdf/2401.01967.pdf)
 - [MECHANISTICALLY ANALYZING THE EFFECTS OF FINETUNING ON PROCEDURALLY DEFINED TASKS](https://arxiv.org/pdf/2311.12786.pdf)
 - [Towards Automated Circuit Discovery for Mechanistic Interpretability](https://arxiv.org/pdf/2304.14997.pdf)
