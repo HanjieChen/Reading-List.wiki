@@ -1,4 +1,5 @@
 ## Mechanistic Interpretability
+- [Opening the Black Box of Large Language Models: Two Views on Holistic Interpretability](https://arxiv.org/pdf/2402.10688.pdf)
 - [Interpretability at Scale: Identifying Causal Mechanisms in Alpaca](https://arxiv.org/pdf/2305.08809.pdf)
 - [Sparse Feature Circuits: Discovering and Editing Interpretable Causal Graphs in Language Models](https://arxiv.org/pdf/2403.19647.pdf)
 - [A Mechanistic Understanding of Alignment Algorithms: A Case Study on DPO and Toxicity](https://arxiv.org/pdf/2401.01967.pdf)
