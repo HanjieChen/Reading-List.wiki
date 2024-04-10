@@ -77,6 +77,7 @@
 - [INTERFAIR: Debiasing with Natural Language Feedback for Fair Interpretable Predictions](https://arxiv.org/pdf/2210.07440.pdf)
 
 ## Psychology and Personalization
+- [Personality Traits in Large Language Models](https://arxiv.org/pdf/2307.00184.pdf)
 - [Dialect prejudice predicts AI decisions about people’s character, employability, and criminality](https://arxiv.org/pdf/2403.00742.pdf)
 - [Do LLMs Possess a Personality? Making the MBTI Test an Amazing Evaluation for Large Language Models](https://arxiv.org/abs/2307.16180)
 - [How well can an AI chatbot infer personality? Examining psychometric properties of machine-inferred personality scores](https://psycnet.apa.org/doiLanding?doi=10.1037%2Fapl0001082)
