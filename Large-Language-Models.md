@@ -36,6 +36,8 @@
 - [AGENTBENCH: EVALUATING LLMS AS AGENTS](https://arxiv.org/pdf/2308.03688.pdf)
 
 ## Challenges and Open Questions
+- [Large Language Models are not Fair Evaluators](https://arxiv.org/abs/2305.17926)
+- [Do Language Models Know When They're Hallucinating References?](https://arxiv.org/abs/2305.18248)
 - [Scalable Extraction of Training Data from (Production) Language Models](https://arxiv.org/pdf/2311.17035.pdf)
 - [WHEN DOES IN-CONTEXT LEARNING FALL SHORT AND WHY? A STUDY ON Specification-Heavy TASKS](https://arxiv.org/pdf/2311.08993.pdf)
 - [Deceiving Semantic Shortcuts on Reasoning Chains: How Far Can Models Go without Hallucination?](https://arxiv.org/pdf/2311.09702.pdf)
