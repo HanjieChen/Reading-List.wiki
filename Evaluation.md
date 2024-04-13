@@ -10,7 +10,6 @@
 - [INSTRUCTSCORE: Towards Explainable Text Generation Evaluation with Automatic Feedback](https://arxiv.org/pdf/2305.14282.pdf)
 - [ROSCOE: A SUITE OF METRICS FOR SCORING STEP-BY-STEP REASONING](https://openreview.net/pdf?id=xYlJRpzZtsY)
 - [In Search of Verifiability: Explanations Rarely Enable Complementary Performance in AI-Advised Decision Making](https://arxiv.org/pdf/2305.07722.pdf)
-- [A Critical Evaluation of Evaluations for Long-form Question Answering](https://arxiv.org/abs/2305.18201)
 - [Interpreting Interpretability: Understanding Data Scientists' Use of Interpretability Tools for Machine Learning](http://www-personal.umich.edu/~harmank/Papers/CHI2020_Interpretability.pdf)
 - [RECEVAL: Evaluating Reasoning Chains via Correctness and Informativeness](https://arxiv.org/pdf/2304.10703.pdf)
 - [Are Machine Rationales (Not) Useful to Humans? Measuring and Improving Human Utility of Free-Text Rationales](https://arxiv.org/abs/2305.07095)
@@ -23,6 +22,7 @@
 - [Marked Personas: Using Natural Language Prompts to Measure Stereotypes in Language Models](https://arxiv.org/pdf/2305.18189.pdf)
 
 ## NLG Evaluation
+- [A Critical Evaluation of Evaluations for Long-form Question Answering](https://arxiv.org/abs/2305.18201)
 - [LENS: A Learnable Evaluation Metric for Text Simplification](https://arxiv.org/pdf/2212.09739.pdf)
 - [SEAHORSE: A Multilingual, Multifaceted Dataset for Summarization Evaluation](https://arxiv.org/pdf/2305.13194.pdf)
 - [On the Blind Spots of Model-Based Evaluation Metrics for Text Generation](https://arxiv.org/pdf/2212.10020.pdf)
