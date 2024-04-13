@@ -50,6 +50,9 @@
 - [Are Emergent Abilities of Large Language Models a Mirage?](https://arxiv.org/pdf/2304.15004.pdf)
 
 ## Evaluation
+- [ThoughtSource: A central hub for large language model reasoning data](https://arxiv.org/pdf/2301.11596.pdf)
+- [Faithful Chain-of-Thought Reasoning](https://arxiv.org/pdf/2301.13379.pdf)
+- [Data Portraits: Recording Foundation Model Training Data](https://arxiv.org/pdf/2303.03919.pdf)
 - [tinyBenchmarks: evaluating LLMs with fewer examples](https://arxiv.org/pdf/2402.14992.pdf)
 - [NLG Evaluation Metrics Beyond Correlation Analysis: An Empirical Metric Preference Checklist](https://arxiv.org/pdf/2305.08566.pdf)
 - [Holistic Evaluation of Language Models](https://arxiv.org/pdf/2211.09110.pdf)
