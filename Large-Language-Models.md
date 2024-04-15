@@ -1,4 +1,5 @@
 ## Advancements
+- [Hypothesis Generation with Large Language Models](https://arxiv.org/pdf/2404.04326v1.pdf)
 - [ReFT: Representation Finetuning for Language Models](https://arxiv.org/pdf/2404.03592.pdf)
 - [LM-Infinite: Zero-Shot Extreme Length Generalization for Large Language Models](https://arxiv.org/pdf/2308.16137.pdf)
 - [Sequoia: Scalable, Robust, and Hardware-aware Speculative Decoding](https://arxiv.org/pdf/2402.12374.pdf)
@@ -80,6 +81,9 @@
 - [Explaining Machine Learning Models with Interactive Natural Language Conversations Using TalkToModel](https://arxiv.org/pdf/2207.04154.pdf)
 - [Rethinking Explainability as a Dialogue: A Practitioner’s Perspective](https://arxiv.org/pdf/2202.01875.pdf)
 - [INTERFAIR: Debiasing with Natural Language Feedback for Fair Interpretable Predictions](https://arxiv.org/pdf/2210.07440.pdf)
+
+## Safety/Privacy
+- [Instructional Fingerprinting of Large Language Models](https://arxiv.org/pdf/2401.12255.pdf)
 
 ## Psychology and Personalization
 - [Personality Traits in Large Language Models](https://arxiv.org/pdf/2307.00184.pdf)
