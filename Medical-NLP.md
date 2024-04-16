@@ -1,3 +1,4 @@
+- [DOCLENS: Multi-aspect Fine-grained Evaluation for Medical Text Generation](https://arxiv.org/pdf/2311.09581.pdf)
 - [Clinical Reasoning of a Generative Artificial Intelligence Model Compared With Physicians](https://jamanetwork.com/journals/jamainternalmedicine/article-abstract/2817046)
 - [Use of GPT-4 to Diagnose Complex Clinical Cases](https://ai.nejm.org/doi/pdf/10.1056/AIp2300031)
 - [A Data-Centric Approach To Generate Faithful and High Quality Patient Summaries with Large Language Models](https://arxiv.org/pdf/2402.15422.pdf)
