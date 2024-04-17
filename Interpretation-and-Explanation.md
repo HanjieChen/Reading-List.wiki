@@ -1,7 +1,7 @@
 ## Mechanistic Interpretability
 - [Universal Neurons in GPT2 Language Models](https://arxiv.org/pdf/2401.12181.pdf)
 - [Interpretability in the Wild: A Circuit for Indirect Object Identification in GPT-2 Small](https://arxiv.org/pdf/2211.00593.pdf)
-- [A Toy Model of Universality: Reverse Engineering how Networks Learn Group Operations] (https://proceedings.mlr.press/v202/chughtai23a/chughtai23a.pdf)
+- [A Toy Model of Universality: Reverse Engineering how Networks Learn Group Operations](https://proceedings.mlr.press/v202/chughtai23a/chughtai23a.pdf)
 - [Grokking modular arithmetic](https://arxiv.org/pdf/2301.02679.pdf)
 - [Opening the Black Box of Large Language Models: Two Views on Holistic Interpretability](https://arxiv.org/pdf/2402.10688.pdf)
 - [Interpretability at Scale: Identifying Causal Mechanisms in Alpaca](https://arxiv.org/pdf/2305.08809.pdf)
