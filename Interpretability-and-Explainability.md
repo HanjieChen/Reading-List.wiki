@@ -25,6 +25,9 @@
 - [Explanation-Based Human Debugging of NLP Models: A Survey](https://arxiv.org/pdf/2104.15135.pdf)
 - [ASK YOUR HUMANS: USING HUMAN INSTRUCTIONS TO IMPROVE GENERALIZATION IN REINFORCEMENT LEARNING](https://arxiv.org/pdf/2011.00517.pdf)
 
+## Evaluation
+- [FIND: A Function Description Benchmark for Evaluating Interpretability Methods](https://proceedings.neurips.cc/paper_files/paper/2023/hash/ef0164c1112f56246224af540857348f-Abstract-Datasets_and_Benchmarks.html)
+
 ## Concept-based
 - [Multi-dimensional concept discovery (MCD): A unifying framework with completeness guarantees](https://arxiv.org/pdf/2301.11911.pdf)
 - [Post-hoc Concept Bottleneck Models](https://arxiv.org/pdf/2205.15480.pdf)
