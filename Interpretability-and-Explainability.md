@@ -2,6 +2,7 @@
 - [SPARSE AUTOENCODERS FIND HIGHLY INTERPRETABLE FEATURES IN LANGUAGE MODELS](https://arxiv.org/pdf/2309.08600.pdf)
 
 ## Mechanistic Interpretability
+- [Fine-Tuning Enhances Existing Mechanisms: A Case Study on Entity Tracking](https://arxiv.org/abs/2402.14811)
 - [Universal Neurons in GPT2 Language Models](https://arxiv.org/pdf/2401.12181.pdf)
 - [Interpretability in the Wild: A Circuit for Indirect Object Identification in GPT-2 Small](https://arxiv.org/pdf/2211.00593.pdf)
 - [A Toy Model of Universality: Reverse Engineering how Networks Learn Group Operations](https://proceedings.mlr.press/v202/chughtai23a/chughtai23a.pdf)
