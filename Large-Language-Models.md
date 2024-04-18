@@ -38,6 +38,7 @@
 - [AGENTBENCH: EVALUATING LLMS AS AGENTS](https://arxiv.org/pdf/2308.03688.pdf)
 
 ## Challenges and Open Questions
+- [Modern language models refute Chomsky’s approach to language](https://lingbuzz.net/lingbuzz/007180/current.pdf)
 - [Large Language Models are not Fair Evaluators](https://arxiv.org/abs/2305.17926)
 - [Do Language Models Know When They're Hallucinating References?](https://arxiv.org/abs/2305.18248)
 - [Scalable Extraction of Training Data from (Production) Language Models](https://arxiv.org/pdf/2311.17035.pdf)
