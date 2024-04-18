@@ -85,6 +85,7 @@
 - [INTERFAIR: Debiasing with Natural Language Feedback for Fair Interpretable Predictions](https://arxiv.org/pdf/2210.07440.pdf)
 
 ## Knowledge Editing
+- [Black-Box Access is Insufficient for Rigorous AI Audits](https://arxiv.org/abs/2401.14446)
 - [Sparse Feature Circuits: Discovering and Editing Interpretable Causal Graphs in Language Models](https://arxiv.org/pdf/2403.19647.pdf)
 - [Locating and Editing Factual Associations in Mamba](https://arxiv.org/abs/2404.03646)
 
