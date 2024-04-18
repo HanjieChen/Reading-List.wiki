@@ -1,3 +1,6 @@
+## Interpretable Model
+- [SPARSE AUTOENCODERS FIND HIGHLY INTERPRETABLE FEATURES IN LANGUAGE MODELS](https://arxiv.org/pdf/2309.08600.pdf)
+
 ## Mechanistic Interpretability
 - [Universal Neurons in GPT2 Language Models](https://arxiv.org/pdf/2401.12181.pdf)
 - [Interpretability in the Wild: A Circuit for Indirect Object Identification in GPT-2 Small](https://arxiv.org/pdf/2211.00593.pdf)
