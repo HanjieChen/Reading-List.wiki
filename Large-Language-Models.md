@@ -85,6 +85,7 @@
 - [INTERFAIR: Debiasing with Natural Language Feedback for Fair Interpretable Predictions](https://arxiv.org/pdf/2210.07440.pdf)
 
 ## Knowledge Editing
+- [Unified concept editing in diffusion models](https://openaccess.thecvf.com/content/WACV2024/papers/Gandikota_Unified_Concept_Editing_in_Diffusion_Models_WACV_2024_paper.pdf)
 - [Black-Box Access is Insufficient for Rigorous AI Audits](https://arxiv.org/abs/2401.14446)
 - [Sparse Feature Circuits: Discovering and Editing Interpretable Causal Graphs in Language Models](https://arxiv.org/pdf/2403.19647.pdf)
 - [Locating and Editing Factual Associations in Mamba](https://arxiv.org/abs/2404.03646)
