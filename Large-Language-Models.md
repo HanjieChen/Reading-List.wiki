@@ -84,7 +84,8 @@
 - [Rethinking Explainability as a Dialogue: A Practitioner’s Perspective](https://arxiv.org/pdf/2202.01875.pdf)
 - [INTERFAIR: Debiasing with Natural Language Feedback for Fair Interpretable Predictions](https://arxiv.org/pdf/2210.07440.pdf)
 
-## Knowledge Editing
+## Editing
+- [Locating and Editing Factual Associations in GPT](https://proceedings.neurips.cc/paper_files/paper/2022/hash/6f1d43d5a82a37e89b0665b33bf3a182-Abstract-Conference.html)
 - [Unified concept editing in diffusion models](https://openaccess.thecvf.com/content/WACV2024/papers/Gandikota_Unified_Concept_Editing_in_Diffusion_Models_WACV_2024_paper.pdf)
 - [Black-Box Access is Insufficient for Rigorous AI Audits](https://arxiv.org/abs/2401.14446)
 - [Sparse Feature Circuits: Discovering and Editing Interpretable Causal Graphs in Language Models](https://arxiv.org/pdf/2403.19647.pdf)
