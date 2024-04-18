@@ -26,6 +26,7 @@
 - [ASK YOUR HUMANS: USING HUMAN INSTRUCTIONS TO IMPROVE GENERALIZATION IN REINFORCEMENT LEARNING](https://arxiv.org/pdf/2011.00517.pdf)
 
 ## Evaluation
+- [Testing methods of neural systems understanding](https://www.sciencedirect.com/science/article/pii/S1389041723000906)
 - [FIND: A Function Description Benchmark for Evaluating Interpretability Methods](https://proceedings.neurips.cc/paper_files/paper/2023/hash/ef0164c1112f56246224af540857348f-Abstract-Datasets_and_Benchmarks.html)
 
 ## Concept-based
