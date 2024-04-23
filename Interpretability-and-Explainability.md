@@ -1,6 +1,3 @@
-## Interpretable Model
-- [SPARSE AUTOENCODERS FIND HIGHLY INTERPRETABLE FEATURES IN LANGUAGE MODELS](https://arxiv.org/pdf/2309.08600.pdf)
-
 ## Mechanistic Interpretability
 - [WHAT DOES THE KNOWLEDGE NEURON THESIS HAVE TO DO WITH KNOWLEDGE?](https://openreview.net/pdf?id=2HJRwwbV3G)
 - [A Mechanistic Interpretation of Arithmetic Reasoning in Language Models using Causal Mediation Analysis](https://belinkov.com/assets/pdf/emnlp2023-math.pdf)
@@ -16,6 +13,9 @@
 - [MECHANISTICALLY ANALYZING THE EFFECTS OF FINETUNING ON PROCEDURALLY DEFINED TASKS](https://arxiv.org/pdf/2311.12786.pdf)
 - [Towards Automated Circuit Discovery for Mechanistic Interpretability](https://arxiv.org/pdf/2304.14997.pdf)
 - [The Clock and the Pizza: Two Stories in Mechanistic Explanation of Neural Networks](https://openreview.net/pdf?id=S5wmbQc1We)
+
+## Interpretable Model
+- [SPARSE AUTOENCODERS FIND HIGHLY INTERPRETABLE FEATURES IN LANGUAGE MODELS](https://arxiv.org/pdf/2309.08600.pdf)
 
 ## Human Perspective
 - [A Rationale-Centric Framework for Human-in-the-loop Machine Learning](https://arxiv.org/pdf/2203.12918.pdf)
