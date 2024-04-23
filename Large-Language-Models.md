@@ -1,17 +1,8 @@
 ## Advancements
 - [Prompting with Pseudo-Code Instructions](https://aclanthology.org/2023.emnlp-main.939.pdf)
 - [Hypothesis Generation with Large Language Models](https://arxiv.org/pdf/2404.04326v1.pdf)
-- [ReFT: Representation Finetuning for Language Models](https://arxiv.org/pdf/2404.03592.pdf)
-- [LM-Infinite: Zero-Shot Extreme Length Generalization for Large Language Models](https://arxiv.org/pdf/2308.16137.pdf)
-- [Sequoia: Scalable, Robust, and Hardware-aware Speculative Decoding](https://arxiv.org/pdf/2402.12374.pdf)
-- [Pretraining Language Models with Human Preferences](https://arxiv.org/pdf/2302.08582.pdf)
-- [Training language models to follow instructions with human feedback](https://arxiv.org/pdf/2203.02155.pdf)
-- [Pinpoint, Not Criticize: Refining Large Language Models via Fine-Grained Actionable Feedback](https://arxiv.org/pdf/2311.09336.pdf)
 - [Mechanism Design for Large Language Models](https://arxiv.org/pdf/2310.10826.pdf)
 - [(INTHE)WILDCHAT: 570K CHATGPT INTERACTION LOGS IN THE WILD](https://wenting-zhao.github.io/papers/wildchat.pdf)
-- [Check Your Facts and Try Again: Improving Large Language Models with External Knowledge and Automated Feedback](https://arxiv.org/pdf/2302.12813.pdf)
-- [Factuality Enhanced Language Models for Open-Ended Text Generation](https://arxiv.org/pdf/2206.04624.pdf)
-- [Improving Factuality and Reasoning in Language Models through Multiagent Debate](https://arxiv.org/pdf/2305.14325.pdf)
 - [Llama 2: Open Foundation and Fine-Tuned Chat Models](https://arxiv.org/pdf/2307.09288.pdf)
 - [A Comprehensive Survey on Pretrained Foundation Models: A History from BERT to ChatGPT](https://arxiv.org/pdf/2302.09419.pdf)
 - [MULTITASK PROMPTED TRAINING ENABLES ZERO-SHOT TASK GENERALIZATION](https://arxiv.org/pdf/2110.08207.pdf)
@@ -21,12 +12,21 @@
 - [SwiftSage: A Generative Agent with Fast and Slow Thinking for Complex Interactive Tasks](https://arxiv.org/pdf/2305.17390.pdf)
 - [Satisfiability-Aided Language Models Using Declarative Prompting](https://arxiv.org/abs/2305.09656)
 - [The Power of Scale for Parameter-Efficient Prompt Tuning](https://arxiv.org/pdf/2104.08691.pdf)
-- [Teaching Large Language Models to Self-Debug](https://arxiv.org/pdf/2304.05128.pdf)
 - [SELF-CONSISTENCY IMPROVES CHAIN OF THOUGHT REASONING IN LANGUAGE MODELS](https://arxiv.org/pdf/2203.11171.pdf)
 - [Harnessing the Power of LLMs in Practice: A Survey on ChatGPT and Beyond](https://arxiv.org/pdf/2304.13712.pdf)
 - [REPLUG: Retrieval-Augmented Black-Box Language Models](https://arxiv.org/pdf/2301.12652.pdf)
 - [RECITATION-AUGMENTED LANGUAGE MODELS](https://arxiv.org/pdf/2210.01296.pdf)
 - [Rethinking the Role of Demonstrations: What Makes In-Context Learning Work?](https://aclanthology.org/2022.emnlp-main.759.pdf)
+
+## RLHF
+- [Pretraining Language Models with Human Preferences](https://arxiv.org/pdf/2302.08582.pdf)
+- [Training language models to follow instructions with human feedback](https://arxiv.org/pdf/2203.02155.pdf)
+- [Pinpoint, Not Criticize: Refining Large Language Models via Fine-Grained Actionable Feedback](https://arxiv.org/pdf/2311.09336.pdf)
+
+## Efficiency
+- [ReFT: Representation Finetuning for Language Models](https://arxiv.org/pdf/2404.03592.pdf)
+- [LM-Infinite: Zero-Shot Extreme Length Generalization for Large Language Models](https://arxiv.org/pdf/2308.16137.pdf)
+- [Sequoia: Scalable, Robust, and Hardware-aware Speculative Decoding](https://arxiv.org/pdf/2402.12374.pdf)
 
 ## Agents
 - [Ghost in the Minecraft: Generally Capable Agents for Open-World Environments via Large Language Models with Text-based Knowledge and Memory](https://arxiv.org/pdf/2305.17144.pdf)
@@ -69,6 +69,10 @@
 - [Equal Long-term Benefit Rate: Adapting Static Fairness Notions to Sequential Decision Making](https://arxiv.org/pdf/2309.03426.pdf)
 
 ## Trustworthiness
+- [Teaching Large Language Models to Self-Debug](https://arxiv.org/pdf/2304.05128.pdf)
+- [Check Your Facts and Try Again: Improving Large Language Models with External Knowledge and Automated Feedback](https://arxiv.org/pdf/2302.12813.pdf)
+- [Factuality Enhanced Language Models for Open-Ended Text Generation](https://arxiv.org/pdf/2206.04624.pdf)
+- [Improving Factuality and Reasoning in Language Models through Multiagent Debate](https://arxiv.org/pdf/2305.14325.pdf)
 - [MiniCheck: Efficient Fact-Checking of LLMs on Grounding Documents](https://arxiv.org/abs/2404.10774)
 - [REPRESENTATION ENGINEERING: A TOP-DOWN APPROACH TO AI TRANSPARENCY](https://arxiv.org/pdf/2310.01405.pdf)
 - [Faithfulness vs. Plausibility: On the (Un)Reliability of Explanations from Large Language Models](https://arxiv.org/pdf/2402.04614.pdf)
