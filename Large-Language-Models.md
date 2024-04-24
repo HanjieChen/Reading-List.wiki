@@ -1,4 +1,5 @@
 ## Misc
+- [Teaching Large Language Models to Self-Debug](https://arxiv.org/pdf/2304.05128.pdf)
 - [Prompting with Pseudo-Code Instructions](https://aclanthology.org/2023.emnlp-main.939.pdf)
 - [Hypothesis Generation with Large Language Models](https://arxiv.org/pdf/2404.04326v1.pdf)
 - [Mechanism Design for Large Language Models](https://arxiv.org/pdf/2310.10826.pdf)
@@ -71,7 +72,6 @@
 ## Trustworthiness
 - [Enabling Large Language Models to Generate Text with Citations](https://aclanthology.org/2023.emnlp-main.398.pdf)
 - [Towards Reliable Misinformation Mitigation: Generalization, Uncertainty, and GPT-4](https://aclanthology.org/2023.emnlp-main.395.pdf)
-- [Teaching Large Language Models to Self-Debug](https://arxiv.org/pdf/2304.05128.pdf)
 - [Check Your Facts and Try Again: Improving Large Language Models with External Knowledge and Automated Feedback](https://arxiv.org/pdf/2302.12813.pdf)
 - [Factuality Enhanced Language Models for Open-Ended Text Generation](https://arxiv.org/pdf/2206.04624.pdf)
 - [Improving Factuality and Reasoning in Language Models through Multiagent Debate](https://arxiv.org/pdf/2305.14325.pdf)
