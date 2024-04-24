@@ -1,4 +1,4 @@
-## Advancements
+## Misc
 - [Prompting with Pseudo-Code Instructions](https://aclanthology.org/2023.emnlp-main.939.pdf)
 - [Hypothesis Generation with Large Language Models](https://arxiv.org/pdf/2404.04326v1.pdf)
 - [Mechanism Design for Large Language Models](https://arxiv.org/pdf/2310.10826.pdf)
