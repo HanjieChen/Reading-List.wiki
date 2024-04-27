@@ -22,6 +22,7 @@
 - [Marked Personas: Using Natural Language Prompts to Measure Stereotypes in Language Models](https://arxiv.org/pdf/2305.18189.pdf)
 
 ## NLG Evaluation
+- [CHATEVAL: TOWARDS BETTER LLM-BASED EVALUATORS THROUGH MULTI-AGENT DEBATE](https://arxiv.org/pdf/2308.07201)
 - [A Critical Evaluation of Evaluations for Long-form Question Answering](https://arxiv.org/abs/2305.18201)
 - [LENS: A Learnable Evaluation Metric for Text Simplification](https://arxiv.org/pdf/2212.09739.pdf)
 - [SEAHORSE: A Multilingual, Multifaceted Dataset for Summarization Evaluation](https://arxiv.org/pdf/2305.13194.pdf)
