@@ -1,3 +1,4 @@
+- [Benchmarking LLMs via Uncertainty Quantification](https://arxiv.org/pdf/2401.12794)
 - [GETTING A CLUE: A METHOD FOR EXPLAINING UNCERTAINTY ESTIMATES?](https://arxiv.org/pdf/2006.06848.pdf)
 - [BAYES-TREX: a Bayesian Sampling Approach to Model Transparency by Example](https://arxiv.org/pdf/2002.10248.pdf)
 - [Scene Uncertainty and the Wellington Posterior of Deterministic Image Classifiers](https://arxiv.org/pdf/2106.13870.pdf)
