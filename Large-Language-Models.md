@@ -104,6 +104,7 @@
 - [Instructional Fingerprinting of Large Language Models](https://arxiv.org/pdf/2401.12255.pdf)
 
 ## Psychology and Personalization
+- [WHO IS CHATGPT? BENCHMARKING LLMS’ PSYCHOLOGICAL PORTRAYAL USING PSYCHOBENCH](https://arxiv.org/pdf/2310.01386)
 - [From Persona to Personalization: A Survey on Role-Playing Language Agents](https://arxiv.org/pdf/2404.18231)
 - [Personality Traits in Large Language Models](https://arxiv.org/pdf/2307.00184.pdf)
 - [Dialect prejudice predicts AI decisions about people’s character, employability, and criminality](https://arxiv.org/pdf/2403.00742.pdf)
