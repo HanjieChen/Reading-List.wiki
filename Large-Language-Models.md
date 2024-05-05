@@ -57,6 +57,7 @@
 - [Are Emergent Abilities of Large Language Models a Mirage?](https://arxiv.org/pdf/2304.15004.pdf)
 
 ## Evaluation
+- [Digital Socrates: Evaluating LLMs through Explanation Critiques](https://arxiv.org/pdf/2311.09613)
 - [ThoughtSource: A central hub for large language model reasoning data](https://arxiv.org/pdf/2301.11596.pdf)
 - [Faithful Chain-of-Thought Reasoning](https://arxiv.org/pdf/2301.13379.pdf)
 - [Data Portraits: Recording Foundation Model Training Data](https://arxiv.org/pdf/2303.03919.pdf)
