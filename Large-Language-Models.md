@@ -58,6 +58,7 @@
 - [Are Emergent Abilities of Large Language Models a Mirage?](https://arxiv.org/pdf/2304.15004.pdf)
 
 ## Evaluation
+- [PROMETHEUS 2: An Open Source Language Model Specialized in Evaluating Other Language Models](https://arxiv.org/pdf/2405.01535)
 - [Digital Socrates: Evaluating LLMs through Explanation Critiques](https://arxiv.org/pdf/2311.09613)
 - [ThoughtSource: A central hub for large language model reasoning data](https://arxiv.org/pdf/2301.11596.pdf)
 - [Faithful Chain-of-Thought Reasoning](https://arxiv.org/pdf/2301.13379.pdf)
@@ -75,6 +76,7 @@
 - [Equal Long-term Benefit Rate: Adapting Static Fairness Notions to Sequential Decision Making](https://arxiv.org/pdf/2309.03426.pdf)
 
 ## Trustworthiness
+- [QUANTIFYING LANGUAGE MODELS’ SENSITIVITY TO SPURIOUS FEATURES IN PROMPT DESIGN or: How I learned to start worrying about prompt formatting](https://openreview.net/pdf?id=RIu5lyNXjT)
 - [Enabling Large Language Models to Generate Text with Citations](https://aclanthology.org/2023.emnlp-main.398.pdf)
 - [Towards Reliable Misinformation Mitigation: Generalization, Uncertainty, and GPT-4](https://aclanthology.org/2023.emnlp-main.395.pdf)
 - [Check Your Facts and Try Again: Improving Large Language Models with External Knowledge and Automated Feedback](https://arxiv.org/pdf/2302.12813.pdf)
