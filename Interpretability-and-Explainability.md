@@ -1,4 +1,5 @@
 ## Mechanistic Interpretability
+- [Patchscopes: A Unifying Framework for Inspecting Hidden Representations of Language Models](https://arxiv.org/abs/2401.06102)
 - [SelfIE: Self-Interpretation of Large Language Model Embeddings](https://arxiv.org/pdf/2403.10949)
 - [A Primer on the Inner Workings of Transformer-based Language Models](https://arxiv.org/pdf/2405.00208)
 - [Retrieval Head Mechanistically Explains Long-Context Factuality](https://arxiv.org/abs/2404.15574)
