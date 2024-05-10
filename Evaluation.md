@@ -40,3 +40,6 @@
 - [G-Eval: NLG Evaluation using Gpt-4 with Better Human Alignment](https://aclanthology.org/2023.emnlp-main.153.pdf)
 - [On the Possibilities of AI-Generated Text Detection](https://arxiv.org/pdf/2304.04736.pdf)
 - [MAUVE: Measuring the Gap Between Neural Text and Human Text using Divergence Frontiers](https://proceedings.neurips.cc/paper/2021/file/260c2432a0eecc28ce03c10dadc078a4-Paper.pdf)
+
+## Dataset
+- [Socratic Question Generation: A Novel Dataset, Models, and Evaluation](https://aclanthology.org/2023.eacl-main.12.pdf)
