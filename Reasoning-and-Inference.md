@@ -1,1 +1,2 @@
+- [Quiet-STaR: Language Models Can Teach Themselves to Think Before Speaking](https://arxiv.org/abs/2403.09629)
 - [Enhancing Systematic Decompositional Natural Language Inference Using Informal Logic](https://arxiv.org/pdf/2402.14798.pdf)
