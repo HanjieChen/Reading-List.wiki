@@ -1,4 +1,4 @@
-# State Space Models (SSMs)
+## State Space Models (SSMs)
 *  [LONG RANGE ARENA: A BENCHMARK FOR EFFICIENT TRANSFORMERS](https://arxiv.org/pdf/2011.04006.pdf)
 *  [HiPPO: Recurrent Memory with Optimal Polynomial Projections](https://arxiv.org/pdf/2008.07669.pdf)
 *  [Combining Recurrent, Convolutional, and Continuous-time Models with Structured Learned Linear State-Space Layers](https://proceedings.neurips.cc/paper/2021/hash/05546b0e38ab9175cd905eebcc6ebb76-Abstract.html)
@@ -9,7 +9,7 @@
 * [Mamba: Linear-Time Sequence Modeling with Selective State Spaces](https://arxiv.org/ftp/arxiv/papers/2312/2312.00752.pdf)
 * [MambaByte: Token-free Selective State Space Model](https://arxiv.org/pdf/2401.13660.pdf)
 
-# Backpack Language Model
+## Backpack Language Model
 *  [Backpack Language Models](https://arxiv.org/abs/2305.16765) - ACL 2023 outstanding paper
 *  [Character-level Chinese Backpack Language Models](https://arxiv.org/pdf/2310.12751.pdf)
 *  [Model Editing with Canonical Examples](https://arxiv.org/abs/2402.06155)
