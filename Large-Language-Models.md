@@ -1,4 +1,5 @@
 ## Misc
+- [Large Language Models Can Self-Improve](https://aclanthology.org/2023.emnlp-main.67.pdf)
 - [Social Skill Training with Large Language Models](https://arxiv.org/pdf/2404.04204)
 - [Teaching Large Language Models to Self-Debug](https://arxiv.org/pdf/2304.05128.pdf)
 - [Prompting with Pseudo-Code Instructions](https://aclanthology.org/2023.emnlp-main.939.pdf)
