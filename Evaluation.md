@@ -43,3 +43,6 @@
 
 ## Dataset
 - [Socratic Question Generation: A Novel Dataset, Models, and Evaluation](https://aclanthology.org/2023.eacl-main.12.pdf)
+
+## Meta-Evaluation
+- [Evaluating Evaluation Metrics: A Framework for Analyzing NLG Evaluation Metrics using Measurement Theory](https://aclanthology.org/2023.emnlp-main.676.pdf)
