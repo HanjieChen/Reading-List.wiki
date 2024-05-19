@@ -1,4 +1,5 @@
 ## Mechanistic Interpretability
+- [Toy Models of Superposition](https://arxiv.org/pdf/2209.10652)
 - [Transcoders enable fine-grained interpretable circuit analysis for language models](https://www.lesswrong.com/posts/YmkjnWtZGLbHRbzrP/)
 - [Patchscopes: A Unifying Framework for Inspecting Hidden Representations of Language Models](https://arxiv.org/abs/2401.06102)
 - [SelfIE: Self-Interpretation of Large Language Model Embeddings](https://arxiv.org/pdf/2403.10949)
