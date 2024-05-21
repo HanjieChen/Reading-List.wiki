@@ -30,6 +30,7 @@
 - [What Disease Does This Patient Have? A Large-Scale Open Domain Question Answering Dataset from Medical Exams](https://www.mdpi.com/2076-3417/11/14/6421)
 
 ## Evaluation
+- [Beyond Accuracy: Investigating Error Types in GPT-4 Responses to USMLE Questions](https://arxiv.org/pdf/2404.13307)
 - [DOCLENS: Multi-aspect Fine-grained Evaluation for Medical Text Generation](https://arxiv.org/pdf/2311.09581.pdf)
 - [Hidden Flaws Behind Expert-Level Accuracy of GPT-4 Vision in Medicine](https://arxiv.org/pdf/2401.08396.pdf)
 - [MEDEVAL: A Multi-Level, Multi-Task, and Multi-Domain Medical Benchmark for Language Model Evaluation](https://arxiv.org/pdf/2310.14088.pdf)
