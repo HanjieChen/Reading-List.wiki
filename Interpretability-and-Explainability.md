@@ -1,4 +1,5 @@
 ## Mechanistic Interpretability
+- [DecoderLens: Layerwise Interpretation of Encoder-Decoder Transformers](https://arxiv.org/pdf/2310.03686)
 - [Toy Models of Superposition](https://arxiv.org/pdf/2209.10652)
 - [Transcoders enable fine-grained interpretable circuit analysis for language models](https://www.lesswrong.com/posts/YmkjnWtZGLbHRbzrP/)
 - [Patchscopes: A Unifying Framework for Inspecting Hidden Representations of Language Models](https://arxiv.org/abs/2401.06102)
