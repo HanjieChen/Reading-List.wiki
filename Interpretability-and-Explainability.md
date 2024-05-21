@@ -1,4 +1,5 @@
 ## Mechanistic Interpretability
+- [Eliciting Latent Predictions from Transformers with the Tuned Lens](https://arxiv.org/pdf/2303.08112)
 - [Future Lens: Anticipating Subsequent Tokens from a Single Hidden State](https://arxiv.org/pdf/2311.04897)
 - [DecoderLens: Layerwise Interpretation of Encoder-Decoder Transformers](https://arxiv.org/pdf/2310.03686)
 - [Toy Models of Superposition](https://arxiv.org/pdf/2209.10652)
