@@ -30,6 +30,8 @@
 - [What Disease Does This Patient Have? A Large-Scale Open Domain Question Answering Dataset from Medical Exams](https://www.mdpi.com/2076-3417/11/14/6421)
 
 ## Evaluation
+- [Decomposing Vision-based LLM Predictions for Auto-Evaluation with GPT-4](https://arxiv.org/pdf/2403.05680)
+- [Leveraging Professional Radiologists’ Expertise to Enhance LLMs’ Evaluation for Radiology Reports](https://arxiv.org/pdf/2401.16578)
 - [Beyond Accuracy: Investigating Error Types in GPT-4 Responses to USMLE Questions](https://arxiv.org/pdf/2404.13307)
 - [DOCLENS: Multi-aspect Fine-grained Evaluation for Medical Text Generation](https://arxiv.org/pdf/2311.09581.pdf)
 - [Hidden Flaws Behind Expert-Level Accuracy of GPT-4 Vision in Medicine](https://arxiv.org/pdf/2401.08396.pdf)
