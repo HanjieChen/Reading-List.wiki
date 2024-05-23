@@ -78,6 +78,7 @@
 - [Equal Long-term Benefit Rate: Adapting Static Fairness Notions to Sequential Decision Making](https://arxiv.org/pdf/2309.03426.pdf)
 
 ## Trustworthiness
+- [DOLA: DECODING BY CONTRASTING LAYERS IMPROVES FACTUALITY IN LARGE LANGUAGE MODELS](https://openreview.net/pdf?id=Th6NyL07na)
 - [Measuring Implicit Bias in Explicitly Unbiased Large Language Models](https://arxiv.org/pdf/2402.04105)
 - [QUANTIFYING LANGUAGE MODELS’ SENSITIVITY TO SPURIOUS FEATURES IN PROMPT DESIGN or: How I learned to start worrying about prompt formatting](https://openreview.net/pdf?id=RIu5lyNXjT)
 - [Enabling Large Language Models to Generate Text with Citations](https://aclanthology.org/2023.emnlp-main.398.pdf)
