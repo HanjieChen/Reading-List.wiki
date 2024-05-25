@@ -1,4 +1,5 @@
 ## Misc
+- [SELF-REFINE: Iterative Refinement with Self-Feedback](https://openreview.net/pdf?id=S37hOerQLB)
 - [Camels in a Changing Climate: Enhancing LM Adaptation with TÜLU 2](https://arxiv.org/pdf/2311.10702)
 - [Large Language Models Can Self-Improve](https://aclanthology.org/2023.emnlp-main.67.pdf)
 - [Social Skill Training with Large Language Models](https://arxiv.org/pdf/2404.04204)
