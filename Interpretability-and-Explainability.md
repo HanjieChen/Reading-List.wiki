@@ -26,6 +26,13 @@
 ## Interpretable Model
 - [SPARSE AUTOENCODERS FIND HIGHLY INTERPRETABLE FEATURES IN LANGUAGE MODELS](https://arxiv.org/pdf/2309.08600.pdf)
 
+## Prompting-based
+- [Towards LLM-guided Causal Explainability for Black-box Text Classifiers](https://arxiv.org/pdf/2309.13340)
+- [Are self-explanations from Large Language Models faithful?](https://arxiv.org/pdf/2401.07927)
+- [Make Your Decision Convincing! A Unified Two-Stage Framework: Self-Attribution and Decision-Making](https://aclanthology.org/2023.findings-emnlp.78.pdf)
+- [Post Hoc Explanations of Language Models Can Improve Language Models](https://arxiv.org/pdf/2305.11426)
+- [Retrieving Evidence from EHRs with LLMs: Possibilities and Challenges](https://arxiv.org/pdf/2309.04550)
+
 ## Human Perspective
 - [A Rationale-Centric Framework for Human-in-the-loop Machine Learning](https://arxiv.org/pdf/2203.12918.pdf)
 - [The Impact of Imperfect XAI on Human-AI Decision-Making](https://arxiv.org/pdf/2307.13566.pdf)
