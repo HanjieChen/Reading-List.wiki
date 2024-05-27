@@ -1,4 +1,5 @@
 ## Model
+- [Small Language Models Learn Enhanced Reasoning Skills from Medical Textbooks](https://arxiv.org/pdf/2404.00376)
 - [ALPACARE:INSTRUCTION-TUNED LARGE LANGUAGE MODELS FOR MEDICAL APPLICATION](https://arxiv.org/pdf/2310.14558.pdf)
 - [ChatDoctor: A Medical Chat Model Fine-Tuned on a Large Language Model Meta-AI (LLaMA) Using Medical Domain Knowledge](https://arxiv.org/pdf/2303.14070.pdf)
 - [Health-LLM: Personalized Retrieval-Augmented Disease Prediction Model](https://arxiv.org/pdf/2402.00746.pdf)
@@ -30,6 +31,7 @@
 - [What Disease Does This Patient Have? A Large-Scale Open Domain Question Answering Dataset from Medical Exams](https://www.mdpi.com/2076-3417/11/14/6421)
 
 ## Evaluation
+- [Benchmarking Retrieval-Augmented Generation for Medicine](https://arxiv.org/pdf/2402.13178)
 - [Decomposing Vision-based LLM Predictions for Auto-Evaluation with GPT-4](https://arxiv.org/pdf/2403.05680)
 - [Leveraging Professional Radiologists’ Expertise to Enhance LLMs’ Evaluation for Radiology Reports](https://arxiv.org/pdf/2401.16578)
 - [Beyond Accuracy: Investigating Error Types in GPT-4 Responses to USMLE Questions](https://arxiv.org/pdf/2404.13307)
