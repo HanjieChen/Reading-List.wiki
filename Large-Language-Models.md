@@ -24,6 +24,7 @@
 - [Rethinking the Role of Demonstrations: What Makes In-Context Learning Work?](https://aclanthology.org/2022.emnlp-main.759.pdf)
 
 ## RLHF
+- [SimPO: Simple Preference Optimization with a Reference-Free Reward](https://arxiv.org/pdf/2405.14734)
 - [Towards Optimizing Human-Centric Objectives in AI-Assisted Decision-Making With Offline Reinforcement Learning](https://arxiv.org/pdf/2403.05911)
 - [The PRISM Alignment Project: What Participatory, Representative and Individualised Human Feedback Reveals About the Subjective and Multicultural Alignment of Large Language Models](https://arxiv.org/pdf/2404.16019)
 - [Pretraining Language Models with Human Preferences](https://arxiv.org/pdf/2302.08582.pdf)
