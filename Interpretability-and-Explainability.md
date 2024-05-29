@@ -1,4 +1,5 @@
 ## Mechanistic Interpretability
+- [Locating and Editing Factual Associations in GPT](https://proceedings.neurips.cc/paper_files/paper/2022/file/6f1d43d5a82a37e89b0665b33bf3a182-Paper-Conference.pdf)
 - [Eliciting Latent Predictions from Transformers with the Tuned Lens](https://arxiv.org/pdf/2303.08112)
 - [Future Lens: Anticipating Subsequent Tokens from a Single Hidden State](https://arxiv.org/pdf/2311.04897)
 - [DecoderLens: Layerwise Interpretation of Encoder-Decoder Transformers](https://arxiv.org/pdf/2310.03686)
