@@ -30,6 +30,7 @@
 - [Pretraining Language Models with Human Preferences](https://arxiv.org/pdf/2302.08582.pdf)
 - [Training language models to follow instructions with human feedback](https://arxiv.org/pdf/2203.02155.pdf)
 - [Pinpoint, Not Criticize: Refining Large Language Models via Fine-Grained Actionable Feedback](https://arxiv.org/pdf/2311.09336.pdf)
+- [A Long Way to Go: Investigating Length Correlations in RLHF](https://arxiv.org/pdf/2310.03716)
 
 ## Efficiency
 - [ReFT: Representation Finetuning for Language Models](https://arxiv.org/pdf/2404.03592.pdf)
