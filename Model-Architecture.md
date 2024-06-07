@@ -13,3 +13,9 @@
 *  [Backpack Language Models](https://arxiv.org/abs/2305.16765) - ACL 2023 outstanding paper
 *  [Character-level Chinese Backpack Language Models](https://arxiv.org/pdf/2310.12751.pdf)
 *  [Model Editing with Canonical Examples](https://arxiv.org/abs/2402.06155)
+
+## RWKV
+* [RWKV: Reinventing RNNs for the Transformer Era](https://arxiv.org/pdf/2305.13048)
+
+## Mixture of Expert
+* [Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer](https://arxiv.org/abs/1701.06538)
