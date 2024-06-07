@@ -18,14 +18,18 @@
 - [Grokking modular arithmetic](https://arxiv.org/pdf/2301.02679.pdf)
 - [Opening the Black Box of Large Language Models: Two Views on Holistic Interpretability](https://arxiv.org/pdf/2402.10688.pdf)
 - [Interpretability at Scale: Identifying Causal Mechanisms in Alpaca](https://arxiv.org/pdf/2305.08809.pdf)
-- [Sparse Feature Circuits: Discovering and Editing Interpretable Causal Graphs in Language Models](https://arxiv.org/pdf/2403.19647.pdf)
 - [A Mechanistic Understanding of Alignment Algorithms: A Case Study on DPO and Toxicity](https://arxiv.org/pdf/2401.01967.pdf)
 - [MECHANISTICALLY ANALYZING THE EFFECTS OF FINETUNING ON PROCEDURALLY DEFINED TASKS](https://arxiv.org/pdf/2311.12786.pdf)
 - [Towards Automated Circuit Discovery for Mechanistic Interpretability](https://arxiv.org/pdf/2304.14997.pdf)
 - [The Clock and the Pizza: Two Stories in Mechanistic Explanation of Neural Networks](https://openreview.net/pdf?id=S5wmbQc1We)
 
-## Interpretable Model
+## Sparse Autoencoders
+- [Efficient sparse coding algorithms](https://proceedings.neurips.cc/paper_files/paper/2006/file/2d71b2ae158c7c5912cc0bbde2bb9d95-Paper.pdf)
+- [Transformer visualization via dictionary learning: contextualized embedding as a linear superposition of transformer factors](https://arxiv.org/abs/2103.15949)
 - [SPARSE AUTOENCODERS FIND HIGHLY INTERPRETABLE FEATURES IN LANGUAGE MODELS](https://arxiv.org/pdf/2309.08600.pdf)
+- [Sparse Feature Circuits: Discovering and Editing Interpretable Causal Graphs in Language Models](https://arxiv.org/pdf/2403.19647.pdf)
+- [Automatically Identifying Local and Global Circuits with Linear Computation Graphs](https://arxiv.org/pdf/2405.13868)
+- [Scaling and evaluating sparse autoencoders](https://cdn.openai.com/papers/sparse-autoencoders.pdf) from OpenAI
 
 ## Prompting-based
 - [Towards LLM-guided Causal Explainability for Black-box Text Classifiers](https://arxiv.org/pdf/2309.13340)
@@ -33,6 +37,7 @@
 - [Make Your Decision Convincing! A Unified Two-Stage Framework: Self-Attribution and Decision-Making](https://aclanthology.org/2023.findings-emnlp.78.pdf)
 - [Post Hoc Explanations of Language Models Can Improve Language Models](https://arxiv.org/pdf/2305.11426)
 - [Retrieving Evidence from EHRs with LLMs: Possibilities and Challenges](https://arxiv.org/pdf/2309.04550)
+
 
 ## Human Perspective
 - [A Rationale-Centric Framework for Human-in-the-loop Machine Learning](https://arxiv.org/pdf/2203.12918.pdf)
