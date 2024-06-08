@@ -1,4 +1,5 @@
 ## Model
+- [Retrieving Evidence from EHRs with LLMs: Possibilities and Challenges](https://arxiv.org/pdf/2309.04550)
 - [Small Language Models Learn Enhanced Reasoning Skills from Medical Textbooks](https://arxiv.org/pdf/2404.00376)
 - [ALPACARE:INSTRUCTION-TUNED LARGE LANGUAGE MODELS FOR MEDICAL APPLICATION](https://arxiv.org/pdf/2310.14558.pdf)
 - [ChatDoctor: A Medical Chat Model Fine-Tuned on a Large Language Model Meta-AI (LLaMA) Using Medical Domain Knowledge](https://arxiv.org/pdf/2303.14070.pdf)
