@@ -1,4 +1,5 @@
 ## Mechanistic Interpretability
+- [FINDING NEURONS IN A HAYSTACK: CASE STUDIES WITH SPARSE PROBING](https://arxiv.org/pdf/2305.01610)
 - [Tracr: Compiled Transformers as a Laboratory for Interpretability](https://proceedings.neurips.cc/paper_files/paper/2023/file/771155abaae744e08576f1f3b4b7ac0d-Paper-Conference.pdf)
 - [Locating and Editing Factual Associations in GPT](https://proceedings.neurips.cc/paper_files/paper/2022/file/6f1d43d5a82a37e89b0665b33bf3a182-Paper-Conference.pdf)
 - [Eliciting Latent Predictions from Transformers with the Tuned Lens](https://arxiv.org/pdf/2303.08112)
