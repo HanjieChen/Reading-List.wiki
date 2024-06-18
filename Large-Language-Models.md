@@ -23,30 +23,8 @@
 - [RECITATION-AUGMENTED LANGUAGE MODELS](https://arxiv.org/pdf/2210.01296.pdf)
 - [Rethinking the Role of Demonstrations: What Makes In-Context Learning Work?](https://aclanthology.org/2022.emnlp-main.759.pdf)
 
-## RLHF
-- [SimPO: Simple Preference Optimization with a Reference-Free Reward](https://arxiv.org/pdf/2405.14734)
-- [Towards Optimizing Human-Centric Objectives in AI-Assisted Decision-Making With Offline Reinforcement Learning](https://arxiv.org/pdf/2403.05911)
-- [The PRISM Alignment Project: What Participatory, Representative and Individualised Human Feedback Reveals About the Subjective and Multicultural Alignment of Large Language Models](https://arxiv.org/pdf/2404.16019)
-- [Pretraining Language Models with Human Preferences](https://arxiv.org/pdf/2302.08582.pdf)
-- [Training language models to follow instructions with human feedback](https://arxiv.org/pdf/2203.02155.pdf)
-- [Pinpoint, Not Criticize: Refining Large Language Models via Fine-Grained Actionable Feedback](https://arxiv.org/pdf/2311.09336.pdf)
-- [A Long Way to Go: Investigating Length Correlations in RLHF](https://arxiv.org/pdf/2310.03716)
-
-## Efficiency
-- [ReFT: Representation Finetuning for Language Models](https://arxiv.org/pdf/2404.03592.pdf)
-- [LM-Infinite: Zero-Shot Extreme Length Generalization for Large Language Models](https://arxiv.org/pdf/2308.16137.pdf)
-- [Sequoia: Scalable, Robust, and Hardware-aware Speculative Decoding](https://arxiv.org/pdf/2402.12374.pdf)
-
-## Agents
-- [Ghost in the Minecraft: Generally Capable Agents for Open-World Environments via Large Language Models with Text-based Knowledge and Memory](https://arxiv.org/pdf/2305.17144.pdf)
-- [Voyager: An Open-Ended Embodied Agent with Large Language Models](https://arxiv.org/pdf/2305.16291.pdf)
-- [Generative Agents: Interactive Simulacra of Human Behavior](https://arxiv.org/pdf/2304.03442.pdf)
-- [AgentGPT](https://github.com/reworkd/AgentGPT)
-- [BabyAGI](https://github.com/yoheinakajima/babyagi)
-- [Auto-GPT: An Autonomous GPT-4 Experiment](https://github.com/antony0596/auto-gpt)
-- [AGENTBENCH: EVALUATING LLMS AS AGENTS](https://arxiv.org/pdf/2308.03688.pdf)
-
 ## Challenges and Open Questions
+- [Be like a Goldfish, Don’t Memorize! Mitigating Memorization in Generative LLMs](https://arxiv.org/pdf/2406.10209)
 - [How Do Large Language Models Acquire Factual Knowledge During Pretraining?](https://arxiv.org/pdf/2406.11813)
 - [Large Language Models are Inconsistent and Biased Evaluators](https://arxiv.org/pdf/2405.01724)
 - [Model Collapse Demystified: The Case of Regression](https://arxiv.org/pdf/2402.07712)
@@ -76,6 +54,29 @@
 - [Holistic Evaluation of Language Models](https://arxiv.org/pdf/2211.09110.pdf)
 - [EVALUATING LARGE LANGUAGE MODELS AT EVALUATING INSTRUCTION FOLLOWING](https://arxiv.org/pdf/2310.07641.pdf)
 - [A survey on evaluation of large language models](https://arxiv.org/pdf/2307.03109.pdf)
+
+## RLHF
+- [SimPO: Simple Preference Optimization with a Reference-Free Reward](https://arxiv.org/pdf/2405.14734)
+- [Towards Optimizing Human-Centric Objectives in AI-Assisted Decision-Making With Offline Reinforcement Learning](https://arxiv.org/pdf/2403.05911)
+- [The PRISM Alignment Project: What Participatory, Representative and Individualised Human Feedback Reveals About the Subjective and Multicultural Alignment of Large Language Models](https://arxiv.org/pdf/2404.16019)
+- [Pretraining Language Models with Human Preferences](https://arxiv.org/pdf/2302.08582.pdf)
+- [Training language models to follow instructions with human feedback](https://arxiv.org/pdf/2203.02155.pdf)
+- [Pinpoint, Not Criticize: Refining Large Language Models via Fine-Grained Actionable Feedback](https://arxiv.org/pdf/2311.09336.pdf)
+- [A Long Way to Go: Investigating Length Correlations in RLHF](https://arxiv.org/pdf/2310.03716)
+
+## Efficiency
+- [ReFT: Representation Finetuning for Language Models](https://arxiv.org/pdf/2404.03592.pdf)
+- [LM-Infinite: Zero-Shot Extreme Length Generalization for Large Language Models](https://arxiv.org/pdf/2308.16137.pdf)
+- [Sequoia: Scalable, Robust, and Hardware-aware Speculative Decoding](https://arxiv.org/pdf/2402.12374.pdf)
+
+## Agents
+- [Ghost in the Minecraft: Generally Capable Agents for Open-World Environments via Large Language Models with Text-based Knowledge and Memory](https://arxiv.org/pdf/2305.17144.pdf)
+- [Voyager: An Open-Ended Embodied Agent with Large Language Models](https://arxiv.org/pdf/2305.16291.pdf)
+- [Generative Agents: Interactive Simulacra of Human Behavior](https://arxiv.org/pdf/2304.03442.pdf)
+- [AgentGPT](https://github.com/reworkd/AgentGPT)
+- [BabyAGI](https://github.com/yoheinakajima/babyagi)
+- [Auto-GPT: An Autonomous GPT-4 Experiment](https://github.com/antony0596/auto-gpt)
+- [AGENTBENCH: EVALUATING LLMS AS AGENTS](https://arxiv.org/pdf/2308.03688.pdf)
 
 ## Long-horizon
 - [MemoChat: Tuning LLMs to Use Memos for Consistent Long-Range Open-Domain Conversation](https://arxiv.org/pdf/2308.08239.pdf)
