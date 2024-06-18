@@ -47,6 +47,7 @@
 - [AGENTBENCH: EVALUATING LLMS AS AGENTS](https://arxiv.org/pdf/2308.03688.pdf)
 
 ## Challenges and Open Questions
+- [How Do Large Language Models Acquire Factual Knowledge During Pretraining?](https://arxiv.org/pdf/2406.11813)
 - [Large Language Models are Inconsistent and Biased Evaluators](https://arxiv.org/pdf/2405.01724)
 - [Model Collapse Demystified: The Case of Regression](https://arxiv.org/pdf/2402.07712)
 - [Rethinking the Bounds of LLM Reasoning: Are Multi-Agent Discussions the Key?](https://arxiv.org/pdf/2402.18272)
