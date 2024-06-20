@@ -25,6 +25,7 @@
 - [Rethinking the Role of Demonstrations: What Makes In-Context Learning Work?](https://aclanthology.org/2022.emnlp-main.759.pdf)
 
 ## Challenges and Open Questions
+- [Premise Order Matters in Reasoning with Large Language Models](https://arxiv.org/pdf/2402.08939)
 - [Be like a Goldfish, Don’t Memorize! Mitigating Memorization in Generative LLMs](https://arxiv.org/pdf/2406.10209)
 - [How Do Large Language Models Acquire Factual Knowledge During Pretraining?](https://arxiv.org/pdf/2406.11813)
 - [Large Language Models are Inconsistent and Biased Evaluators](https://arxiv.org/pdf/2405.01724)
