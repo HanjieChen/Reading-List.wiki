@@ -33,6 +33,7 @@
 - [What Disease Does This Patient Have? A Large-Scale Open Domain Question Answering Dataset from Medical Exams](https://www.mdpi.com/2076-3417/11/14/6421)
 
 ## Evaluation
+- [Evaluating AI systems under uncertain ground truth: a case study in dermatology](https://arxiv.org/pdf/2307.02191)
 - [Benchmarking Retrieval-Augmented Generation for Medicine](https://arxiv.org/pdf/2402.13178)
 - [Decomposing Vision-based LLM Predictions for Auto-Evaluation with GPT-4](https://arxiv.org/pdf/2403.05680)
 - [Leveraging Professional Radiologists’ Expertise to Enhance LLMs’ Evaluation for Radiology Reports](https://arxiv.org/pdf/2401.16578)
