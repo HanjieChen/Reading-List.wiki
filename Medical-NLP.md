@@ -33,6 +33,7 @@
 - [What Disease Does This Patient Have? A Large-Scale Open Domain Question Answering Dataset from Medical Exams](https://www.mdpi.com/2076-3417/11/14/6421)
 
 ## Evaluation
+- [Capabilities of Gemini Models in Medicine](https://arxiv.org/pdf/2404.18416)
 - [Language Models are Surprisingly Fragile to Drug Names in Biomedical Benchmarks](https://arxiv.org/pdf/2406.12066)
 - [Evaluating AI systems under uncertain ground truth: a case study in dermatology](https://arxiv.org/pdf/2307.02191)
 - [Benchmarking Retrieval-Augmented Generation for Medicine](https://arxiv.org/pdf/2402.13178)
