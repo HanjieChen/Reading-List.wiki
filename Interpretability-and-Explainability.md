@@ -1,4 +1,5 @@
 ## Mechanistic Interpretability
+- [Let’s Think Dot by Dot: Hidden Computation in Transformer Language Models](https://arxiv.org/pdf/2404.15758)
 - [Towards a Mechanistic Interpretation of Multi-Step Reasoning Capabilities of Language Models](https://aclanthology.org/2023.emnlp-main.299.pdf)
 - [From Explicit CoT to Implicit CoT: Learning to Internalize CoT Step by Step](https://arxiv.org/pdf/2405.14838)
 - [How does GPT-2 compute greater-than?: Interpreting mathematical abilities in a pre-trained language model](https://proceedings.neurips.cc/paper_files/paper/2023/file/efbba7719cc5172d175240f24be11280-Paper-Conference.pdf)
