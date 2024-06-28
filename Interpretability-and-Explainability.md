@@ -1,4 +1,8 @@
 ## Mechanistic Interpretability
+- [Towards a Mechanistic Interpretation of Multi-Step Reasoning Capabilities of Language Models](https://aclanthology.org/2023.emnlp-main.299.pdf)
+- [From Explicit CoT to Implicit CoT: Learning to Internalize CoT Step by Step](https://arxiv.org/pdf/2405.14838)
+- [How does GPT-2 compute greater-than?: Interpreting mathematical abilities in a pre-trained language model](https://proceedings.neurips.cc/paper_files/paper/2023/file/efbba7719cc5172d175240f24be11280-Paper-Conference.pdf)
+- [A Mechanistic Interpretation of Arithmetic Reasoning in Language Models using Causal Mediation Analysis](https://aclanthology.org/2023.emnlp-main.435.pdf)
 - [FINDING NEURONS IN A HAYSTACK: CASE STUDIES WITH SPARSE PROBING](https://arxiv.org/pdf/2305.01610)
 - [Tracr: Compiled Transformers as a Laboratory for Interpretability](https://proceedings.neurips.cc/paper_files/paper/2023/file/771155abaae744e08576f1f3b4b7ac0d-Paper-Conference.pdf)
 - [Locating and Editing Factual Associations in GPT](https://proceedings.neurips.cc/paper_files/paper/2022/file/6f1d43d5a82a37e89b0665b33bf3a182-Paper-Conference.pdf)
