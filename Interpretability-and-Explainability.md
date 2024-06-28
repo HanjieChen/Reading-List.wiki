@@ -60,6 +60,7 @@
 - [Post-hoc Concept Bottleneck Models](https://arxiv.org/pdf/2205.15480.pdf)
 
 ## Interpretability, Explainability, Robustness
+- [Causal Abstraction for Faithful Model Interpretation](https://arxiv.org/pdf/2301.04709)
 - [Interpretability and Explainability: A Machine Learning Zoo Mini-tour](https://arxiv.org/pdf/2012.01805.pdf)
 - [ON FAST ADVERSARIAL ROBUSTNESS ADAPTATION IN MODEL-AGNOSTIC META-LEARNING](https://arxiv.org/pdf/2102.10454.pdf)
 - [Robust Encodings: A Framework for Combating Adversarial Typos](https://aclanthology.org/2020.acl-main.245.pdf)
