@@ -1,4 +1,5 @@
 ## Mechanistic Interpretability
+- [A Practical Review of Mechanistic Interpretability for Transformer-Based Language Models](https://arxiv.org/pdf/2407.02646)
 - [Let’s Think Dot by Dot: Hidden Computation in Transformer Language Models](https://arxiv.org/pdf/2404.15758)
 - [Towards a Mechanistic Interpretation of Multi-Step Reasoning Capabilities of Language Models](https://aclanthology.org/2023.emnlp-main.299.pdf)
 - [From Explicit CoT to Implicit CoT: Learning to Internalize CoT Step by Step](https://arxiv.org/pdf/2405.14838)
