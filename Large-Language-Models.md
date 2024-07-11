@@ -1,4 +1,5 @@
 ## Misc
+- [Let’s Think Dot by Dot: Hidden Computation in Transformer Language Models](https://arxiv.org/pdf/2404.15758)
 - [Language Models Implement Simple Word2Vec-style Vector Arithmetic](https://arxiv.org/pdf/2305.16130)
 - [SELF-REFINE: Iterative Refinement with Self-Feedback](https://openreview.net/pdf?id=S37hOerQLB)
 - [Camels in a Changing Climate: Enhancing LM Adaptation with TÜLU 2](https://arxiv.org/pdf/2311.10702)
