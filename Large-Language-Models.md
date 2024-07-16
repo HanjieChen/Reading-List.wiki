@@ -48,6 +48,7 @@
 - [Are Emergent Abilities of Large Language Models a Mirage?](https://arxiv.org/pdf/2304.15004.pdf)
 
 ## Evaluation
+- [A Chain-of-Thought Is as Strong as Its Weakest Link: A Benchmark for Verifiers of Reasoning Chains](https://arxiv.org/pdf/2402.00559)
 - [PROMETHEUS 2: An Open Source Language Model Specialized in Evaluating Other Language Models](https://arxiv.org/pdf/2405.01535)
 - [Digital Socrates: Evaluating LLMs through Explanation Critiques](https://arxiv.org/pdf/2311.09613)
 - [ThoughtSource: A central hub for large language model reasoning data](https://arxiv.org/pdf/2301.11596.pdf)
