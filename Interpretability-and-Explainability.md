@@ -1,4 +1,6 @@
 ## Mechanistic Interpretability
+- [InterpBench: Semi-Synthetic Transformers for Evaluating Mechanistic Interpretability Techniques](https://arxiv.org/pdf/2407.14494)
+- [RAVEL: Evaluating Interpretability Methods on Disentangling Language Model Representations](https://arxiv.org/pdf/2402.17700)
 - [A Practical Review of Mechanistic Interpretability for Transformer-Based Language Models](https://arxiv.org/pdf/2407.02646)
 - [Let’s Think Dot by Dot: Hidden Computation in Transformer Language Models](https://arxiv.org/pdf/2404.15758)
 - [Towards a Mechanistic Interpretation of Multi-Step Reasoning Capabilities of Language Models](https://aclanthology.org/2023.emnlp-main.299.pdf)
