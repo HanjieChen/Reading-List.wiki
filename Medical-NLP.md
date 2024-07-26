@@ -1,4 +1,5 @@
 ## Model
+- [Open (Clinical) LLMs are Sensitive to Instruction Phrasings](https://arxiv.org/pdf/2407.09429v1)
 - [RAM-EHR: Retrieval Augmentation Meets Clinical Predictions on Electronic Health Records](https://arxiv.org/pdf/2403.00815)
 - [Retrieving Evidence from EHRs with LLMs: Possibilities and Challenges](https://arxiv.org/pdf/2309.04550)
 - [Small Language Models Learn Enhanced Reasoning Skills from Medical Textbooks](https://arxiv.org/pdf/2404.00376)
