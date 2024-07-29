@@ -1,3 +1,4 @@
+- [Uncertainty Estimation and Quantification for LLMs: A Simple Supervised Approach](https://arxiv.org/pdf/2404.15993)
 - [Quantifying Uncertainties in Natural Language Processing Tasks](https://ojs.aaai.org/index.php/AAAI/article/view/4719/4597)
 - [Semantic Uncertainty: Linguistic Invariances for Uncertainty Estimation in Natural Language Generation](https://arxiv.org/pdf/2302.09664)
 - [Uncertainty Estimation on Natural Language Processing](https://vtechworks.lib.vt.edu/items/cfa193b6-7396-478c-adc1-b638e5c506b7)
