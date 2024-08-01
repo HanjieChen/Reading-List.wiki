@@ -1,3 +1,4 @@
+- [Uncertainty Estimation and Quantification for LLMs: A Simple Supervised Approach](https://arxiv.org/html/2404.15993v1)
 - [Uncertainty in Natural Language Processing: Sources, Quantification, and Applications](https://arxiv.org/pdf/2306.04459)
 - [Uncertainty Estimation and Quantification for LLMs: A Simple Supervised Approach](https://arxiv.org/pdf/2404.15993)
 - [Quantifying Uncertainties in Natural Language Processing Tasks](https://ojs.aaai.org/index.php/AAAI/article/view/4719/4597)
