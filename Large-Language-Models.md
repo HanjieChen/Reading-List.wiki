@@ -1,5 +1,4 @@
 ## Misc
-- [A Survey on Knowledge Distillation of Large Language Models](https://arxiv.org/pdf/2402.13116)
 - [Let’s Think Dot by Dot: Hidden Computation in Transformer Language Models](https://arxiv.org/pdf/2404.15758)
 - [Language Models Implement Simple Word2Vec-style Vector Arithmetic](https://arxiv.org/pdf/2305.16130)
 - [SELF-REFINE: Iterative Refinement with Self-Feedback](https://openreview.net/pdf?id=S37hOerQLB)
@@ -15,8 +14,6 @@
 - [A Comprehensive Survey on Pretrained Foundation Models: A History from BERT to ChatGPT](https://arxiv.org/pdf/2302.09419.pdf)
 - [MULTITASK PROMPTED TRAINING ENABLES ZERO-SHOT TASK GENERALIZATION](https://arxiv.org/pdf/2110.08207.pdf)
 - [Scaling Instruction-Finetuned Language Models](https://arxiv.org/pdf/2210.11416.pdf)
-- [Symbolic Knowledge Distillation: from General Language Models to Commonsense Models](https://aclanthology.org/2022.naacl-main.341.pdf)
-- [Impossible Distillation: from Low-Quality Model to High-Quality Dataset & Model for Summarization and Paraphrasing](https://arxiv.org/pdf/2305.16635.pdf)
 - [SwiftSage: A Generative Agent with Fast and Slow Thinking for Complex Interactive Tasks](https://arxiv.org/pdf/2305.17390.pdf)
 - [Satisfiability-Aided Language Models Using Declarative Prompting](https://arxiv.org/abs/2305.09656)
 - [The Power of Scale for Parameter-Efficient Prompt Tuning](https://arxiv.org/pdf/2104.08691.pdf)
@@ -115,6 +112,12 @@
 - [Explaining Machine Learning Models with Interactive Natural Language Conversations Using TalkToModel](https://arxiv.org/pdf/2207.04154.pdf)
 - [Rethinking Explainability as a Dialogue: A Practitioner’s Perspective](https://arxiv.org/pdf/2202.01875.pdf)
 - [INTERFAIR: Debiasing with Natural Language Feedback for Fair Interpretable Predictions](https://arxiv.org/pdf/2210.07440.pdf)
+
+## Knowledge Distillation
+- [A Survey on Knowledge Distillation of Large Language Models](https://arxiv.org/pdf/2402.13116)
+- [Symbolic Knowledge Distillation: from General Language Models to Commonsense Models](https://aclanthology.org/2022.naacl-main.341.pdf)
+- [Impossible Distillation: from Low-Quality Model to High-Quality Dataset & Model for Summarization and Paraphrasing](https://arxiv.org/pdf/2305.16635.pdf)
+- [Does Knowledge Distillation Really Work?](https://arxiv.org/pdf/2106.05945)
 
 ## Editing
 - [Locating and Editing Factual Associations in GPT](https://proceedings.neurips.cc/paper_files/paper/2022/hash/6f1d43d5a82a37e89b0665b33bf3a182-Abstract-Conference.html)
