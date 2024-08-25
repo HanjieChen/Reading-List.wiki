@@ -27,6 +27,7 @@
 - [Capabilities of GPT-4 on Medical Challenge Problems](https://arxiv.org/pdf/2303.13375.pdf)
 
 ## Data
+- [Assessing and Enhancing Large Language Models in Rare Disease Question-answering](https://arxiv.org/pdf/2408.08422)
 - [MedExQA: Medical Question Answering Benchmark with Multiple Explanations](https://arxiv.org/pdf/2406.06331)
 - [K-QA: A Real-World Medical Q&A Benchmark](https://arxiv.org/pdf/2401.14493)
 - [MedAlign: A Clinician-Generated Dataset for Instruction Following with Electronic Medical Records](https://arxiv.org/pdf/2308.14089.pdf)
