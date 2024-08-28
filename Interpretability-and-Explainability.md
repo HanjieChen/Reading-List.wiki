@@ -1,4 +1,5 @@
 ## Mechanistic Interpretability
+- [Polysemanticity and Capacity in Neural Networks](https://arxiv.org/pdf/2210.01892)
 - [An Investigation of Neuron Activation as a Unified Lens to Explain Chain-of-Thought Eliciting Arithmetic Reasoning of LLMs](https://arxiv.org/pdf/2406.12288)
 - [CODEBOOK FEATURES: SPARSE AND DISCRETE INTERPRETABILITY FOR NEURAL NETWORKS](https://arxiv.org/pdf/2310.17230)
 - [InterpBench: Semi-Synthetic Transformers for Evaluating Mechanistic Interpretability Techniques](https://arxiv.org/pdf/2407.14494)
