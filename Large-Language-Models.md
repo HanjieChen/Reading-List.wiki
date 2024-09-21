@@ -1,4 +1,5 @@
 ## Misc
+- [Chain of Thought Empowers Transformers to Solve Inherently Serial Problems](https://arxiv.org/pdf/2402.12875)
 - [Let’s Think Dot by Dot: Hidden Computation in Transformer Language Models](https://arxiv.org/pdf/2404.15758)
 - [Language Models Implement Simple Word2Vec-style Vector Arithmetic](https://arxiv.org/pdf/2305.16130)
 - [SELF-REFINE: Iterative Refinement with Self-Feedback](https://openreview.net/pdf?id=S37hOerQLB)
