@@ -115,6 +115,7 @@
 - [Explaining Machine Learning Models with Interactive Natural Language Conversations Using TalkToModel](https://arxiv.org/pdf/2207.04154.pdf)
 - [Rethinking Explainability as a Dialogue: A Practitioner’s Perspective](https://arxiv.org/pdf/2202.01875.pdf)
 - [INTERFAIR: Debiasing with Natural Language Feedback for Fair Interpretable Predictions](https://arxiv.org/pdf/2210.07440.pdf)
+- [Instructional Fingerprinting of Large Language Models](https://arxiv.org/pdf/2401.12255.pdf)
 
 ## Knowledge Distillation
 - [A Survey on Knowledge Distillation of Large Language Models](https://arxiv.org/pdf/2402.13116)
@@ -129,8 +130,8 @@
 - [Sparse Feature Circuits: Discovering and Editing Interpretable Causal Graphs in Language Models](https://arxiv.org/pdf/2403.19647.pdf)
 - [Locating and Editing Factual Associations in Mamba](https://arxiv.org/abs/2404.03646)
 
-## Safety/Privacy
-- [Instructional Fingerprinting of Large Language Models](https://arxiv.org/pdf/2401.12255.pdf)
+## Human-AI Collaboration
+- [DETERMINANTS OF LLM-ASSISTED DECISION-MAKING](https://arxiv.org/pdf/2402.17385)
 
 ## Psychology and Personalization
 - [Bigger is not always better: The importance ofhuman-scale language modeling for psycholinguistics](https://osf.io/preprints/psyarxiv/rfwgd)
