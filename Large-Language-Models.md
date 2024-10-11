@@ -135,7 +135,7 @@
 - [DETERMINANTS OF LLM-ASSISTED DECISION-MAKING](https://arxiv.org/pdf/2402.17385)
 
 ## Psychology and Personalization
-- [Bigger is not always better: The importance ofhuman-scale language modeling for psycholinguistics](https://osf.io/preprints/psyarxiv/rfwgd)
+- [Bigger is not always better: The importance of human-scale language modeling for psycholinguistics](https://osf.io/preprints/psyarxiv/rfwgd)
 - [WHO IS CHATGPT? BENCHMARKING LLMS’ PSYCHOLOGICAL PORTRAYAL USING PSYCHOBENCH](https://arxiv.org/pdf/2310.01386)
 - [From Persona to Personalization: A Survey on Role-Playing Language Agents](https://arxiv.org/pdf/2404.18231)
 - [Personality Traits in Large Language Models](https://arxiv.org/pdf/2307.00184.pdf)
