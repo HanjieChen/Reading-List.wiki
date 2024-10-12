@@ -1,4 +1,5 @@
 ## Mechanistic Interpretability
+- [Unveiling Language Competence Neurons: A Psycholinguistic Approach to Model Interpretability](https://arxiv.org/pdf/2409.15827)
 - [DILA: Dictionary Label Attention for Mechanistic Interpretability in High-dimensional Multi-label Medical Coding Prediction](https://arxiv.org/pdf/2409.10504)
 - [Polysemanticity and Capacity in Neural Networks](https://arxiv.org/pdf/2210.01892)
 - [An Investigation of Neuron Activation as a Unified Lens to Explain Chain-of-Thought Eliciting Arithmetic Reasoning of LLMs](https://arxiv.org/pdf/2406.12288)
