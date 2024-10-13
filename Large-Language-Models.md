@@ -75,6 +75,7 @@
 - [Sequoia: Scalable, Robust, and Hardware-aware Speculative Decoding](https://arxiv.org/pdf/2402.12374.pdf)
 
 ## Agents
+- [BAGEL: Bootstrapping Agents by Guiding Exploration with Language](https://arxiv.org/pdf/2403.08140)
 - [SCIENCEAGENTBENCH: TOWARD RIGOROUS ASSESSMENT OF LANGUAGE AGENTS FOR DATA-DRIVEN SCIENTIFIC DISCOVERY](https://arxiv.org/pdf/2410.05080)
 - [Can large language models explore in-context?](https://arxiv.org/pdf/2403.15371)
 - [STRIDE: A Tool-Assisted LLM Agent Framework for Strategic and Interactive Decision-Making](https://arxiv.org/pdf/2405.16376)
