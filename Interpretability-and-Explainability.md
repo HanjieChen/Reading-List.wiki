@@ -1,4 +1,5 @@
 ## Mechanistic Interpretability
+- [EFFICIENT DICTIONARY LEARNING WITH SWITCH SPARSE AUTOENCODERS](https://arxiv.org/pdf/2410.08201)
 - [Unveiling Language Competence Neurons: A Psycholinguistic Approach to Model Interpretability](https://arxiv.org/pdf/2409.15827)
 - [DILA: Dictionary Label Attention for Mechanistic Interpretability in High-dimensional Multi-label Medical Coding Prediction](https://arxiv.org/pdf/2409.10504)
 - [Polysemanticity and Capacity in Neural Networks](https://arxiv.org/pdf/2210.01892)
