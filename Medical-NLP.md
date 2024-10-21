@@ -40,6 +40,7 @@
 - [What Disease Does This Patient Have? A Large-Scale Open Domain Question Answering Dataset from Medical Exams](https://www.mdpi.com/2076-3417/11/14/6421)
 
 ## Evaluation
+- [Testing and Evaluation of Health Care Applications of Large Language Models A Systematic Review](https://jamanetwork.com/journals/jama/fullarticle/2825147)
 - [A PRELIMINARY STUDY OF O1 IN MEDICINE: ARE WE CLOSER TO AN AI DOCTOR](https://arxiv.org/pdf/2409.15277)
 - [Capabilities of Gemini Models in Medicine](https://arxiv.org/pdf/2404.18416)
 - [Language Models are Surprisingly Fragile to Drug Names in Biomedical Benchmarks](https://arxiv.org/pdf/2406.12066)
