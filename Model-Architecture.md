@@ -1,3 +1,6 @@
+## Efficiency
+- [What Matters in Transformers? Not All Attention is Needed](https://arxiv.org/pdf/2406.15786v6)
+
 ## State Space Models (SSMs)
 *  [LONG RANGE ARENA: A BENCHMARK FOR EFFICIENT TRANSFORMERS](https://arxiv.org/pdf/2011.04006.pdf)
 *  [HiPPO: Recurrent Memory with Optimal Polynomial Projections](https://arxiv.org/pdf/2008.07669.pdf)
