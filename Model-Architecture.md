@@ -1,5 +1,6 @@
 ## Efficiency
 - [What Matters in Transformers? Not All Attention is Needed](https://arxiv.org/pdf/2406.15786v6)
+- [Rethinking the Role of Scale for In-Context Learning: An Interpretability-based Case Study at 66 Billion Scale](https://arxiv.org/pdf/2212.09095)
 
 ## State Space Models (SSMs)
 *  [LONG RANGE ARENA: A BENCHMARK FOR EFFICIENT TRANSFORMERS](https://arxiv.org/pdf/2011.04006.pdf)
