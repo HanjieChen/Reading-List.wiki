@@ -138,6 +138,7 @@
 - [DETERMINANTS OF LLM-ASSISTED DECISION-MAKING](https://arxiv.org/pdf/2402.17385)
 
 ## Psychology and Personalization
+- [SimpleToM: Exposing the Gap between Explicit ToM Inference and Implicit ToM Application in LLMs](https://arxiv.org/pdf/2410.13648)
 - [Bigger is not always better: The importance of human-scale language modeling for psycholinguistics](https://osf.io/preprints/psyarxiv/rfwgd)
 - [WHO IS CHATGPT? BENCHMARKING LLMS’ PSYCHOLOGICAL PORTRAYAL USING PSYCHOBENCH](https://arxiv.org/pdf/2310.01386)
 - [From Persona to Personalization: A Survey on Role-Playing Language Agents](https://arxiv.org/pdf/2404.18231)
