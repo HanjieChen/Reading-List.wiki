@@ -1,4 +1,5 @@
 ## Mechanistic Interpretability
+- [Towards Monosemanticity: Decomposing Language Models With Dictionary Learning](https://transformer-circuits.pub/2023/monosemantic-features/index.html)
 - [EFFICIENT DICTIONARY LEARNING WITH SWITCH SPARSE AUTOENCODERS](https://arxiv.org/pdf/2410.08201)
 - [Unveiling Language Competence Neurons: A Psycholinguistic Approach to Model Interpretability](https://arxiv.org/pdf/2409.15827)
 - [DILA: Dictionary Label Attention for Mechanistic Interpretability in High-dimensional Multi-label Medical Coding Prediction](https://arxiv.org/pdf/2409.10504)
@@ -38,8 +39,6 @@
 - [MECHANISTICALLY ANALYZING THE EFFECTS OF FINETUNING ON PROCEDURALLY DEFINED TASKS](https://arxiv.org/pdf/2311.12786.pdf)
 - [Towards Automated Circuit Discovery for Mechanistic Interpretability](https://arxiv.org/pdf/2304.14997.pdf)
 - [The Clock and the Pizza: Two Stories in Mechanistic Explanation of Neural Networks](https://openreview.net/pdf?id=S5wmbQc1We)
-
-## Sparse Autoencoders
 - [Efficient sparse coding algorithms](https://proceedings.neurips.cc/paper_files/paper/2006/file/2d71b2ae158c7c5912cc0bbde2bb9d95-Paper.pdf)
 - [Transformer visualization via dictionary learning: contextualized embedding as a linear superposition of transformer factors](https://arxiv.org/abs/2103.15949)
 - [SPARSE AUTOENCODERS FIND HIGHLY INTERPRETABLE FEATURES IN LANGUAGE MODELS](https://arxiv.org/pdf/2309.08600.pdf)
