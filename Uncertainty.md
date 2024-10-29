@@ -1,3 +1,4 @@
+- [Uncertainty-Aware Evaluation for Vision-Language Models](https://arxiv.org/pdf/2402.14418)
 - [Enhancing Language Model Factuality via Activation-Based Confidence Calibration and Guided Decoding](https://arxiv.org/pdf/2406.13230)
 - [API Is Enough: Conformal Prediction for Large Language Models Without Logit-Access](https://arxiv.org/pdf/2403.01216v1)
 - [Uncertainty Estimation and Quantification for LLMs: A Simple Supervised Approach](https://arxiv.org/html/2404.15993v1)
