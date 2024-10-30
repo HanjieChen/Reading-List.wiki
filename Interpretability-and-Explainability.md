@@ -1,4 +1,5 @@
 ## Mechanistic Interpretability
+- [Sparse Crosscoders for Cross-Layer Features and Model Diffing](https://transformer-circuits.pub/2024/crosscoders/index.html)
 - [Towards Monosemanticity: Decomposing Language Models With Dictionary Learning](https://transformer-circuits.pub/2023/monosemantic-features/index.html)
 - [EFFICIENT DICTIONARY LEARNING WITH SWITCH SPARSE AUTOENCODERS](https://arxiv.org/pdf/2410.08201)
 - [Unveiling Language Competence Neurons: A Psycholinguistic Approach to Model Interpretability](https://arxiv.org/pdf/2409.15827)
