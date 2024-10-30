@@ -1,3 +1,9 @@
+### Invention
+- [LoFiT: Localized Fine-tuning on LLM Representations](https://arxiv.org/pdf/2406.01563)
+- [ReFT: Representation Finetuning for Language Models](https://arxiv.org/pdf/2404.03592)
+- [Finding Alignments Between Interpretable Causal Variables and Distributed Neural Representations](https://arxiv.org/pdf/2303.02536)
+- [Word Embeddings Are Steers for Language Models](https://arxiv.org/pdf/2305.12798)
+
 ## Efficiency
 - [What Matters in Transformers? Not All Attention is Needed](https://arxiv.org/pdf/2406.15786v6)
 - [Rethinking the Role of Scale for In-Context Learning: An Interpretability-based Case Study at 66 Billion Scale](https://arxiv.org/pdf/2212.09095)
