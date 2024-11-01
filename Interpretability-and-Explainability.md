@@ -1,4 +1,5 @@
 ## Mechanistic Interpretability
+- [Mechanistic Interpretability for AI Safety A Review](https://arxiv.org/pdf/2404.14082)
 - [Automatically Interpreting Millions of Features in Large Language Models](https://arxiv.org/pdf/2410.13928)
 - [Sparse Crosscoders for Cross-Layer Features and Model Diffing](https://transformer-circuits.pub/2024/crosscoders/index.html)
 - [Towards Monosemanticity: Decomposing Language Models With Dictionary Learning](https://transformer-circuits.pub/2023/monosemantic-features/index.html)
