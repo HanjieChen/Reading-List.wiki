@@ -1,4 +1,5 @@
 ## Mechanistic Interpretability
+- [MDECOMPOSING THE DARK MATTER OF SPARSE AUTOENCODERS](https://arxiv.org/pdf/2410.14670)
 - [Mechanistic Interpretability for AI Safety A Review](https://arxiv.org/pdf/2404.14082)
 - [Automatically Interpreting Millions of Features in Large Language Models](https://arxiv.org/pdf/2410.13928)
 - [Sparse Crosscoders for Cross-Layer Features and Model Diffing](https://transformer-circuits.pub/2024/crosscoders/index.html)
