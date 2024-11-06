@@ -1,4 +1,5 @@
 ## Mechanistic Interpretability
+- [THE PERSIAN RUG: SOLVING TOY MODELS OF SUPER- POSITION USING LARGE-SCALE SYMMETRIES](https://arxiv.org/pdf/2410.12101)
 - [MDECOMPOSING THE DARK MATTER OF SPARSE AUTOENCODERS](https://arxiv.org/pdf/2410.14670)
 - [Mechanistic Interpretability for AI Safety A Review](https://arxiv.org/pdf/2404.14082)
 - [Automatically Interpreting Millions of Features in Large Language Models](https://arxiv.org/pdf/2410.13928)
