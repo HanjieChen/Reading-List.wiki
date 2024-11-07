@@ -1,4 +1,5 @@
 ## Mechanistic Interpretability
+- [The Geometry of Concepts: Sparse Autoencoder Feature Structure](https://arxiv.org/pdf/2410.19750)
 - [BILINEAR MLPS ENABLE WEIGHT-BASED MECHANISTIC INTERPRETABILITY](https://arxiv.org/pdf/2410.08417)
 - [THE PERSIAN RUG: SOLVING TOY MODELS OF SUPER- POSITION USING LARGE-SCALE SYMMETRIES](https://arxiv.org/pdf/2410.12101)
 - [MDECOMPOSING THE DARK MATTER OF SPARSE AUTOENCODERS](https://arxiv.org/pdf/2410.14670)
