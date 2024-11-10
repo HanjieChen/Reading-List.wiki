@@ -54,6 +54,7 @@
 - [Scaling and evaluating sparse autoencoders](https://cdn.openai.com/papers/sparse-autoencoders.pdf) from OpenAI
 
 ## Prompting-based
+- [STRUX: An LLM for Decision-Making with Structured Explanations](https://arxiv.org/pdf/2410.12583)
 - [Towards LLM-guided Causal Explainability for Black-box Text Classifiers](https://arxiv.org/pdf/2309.13340)
 - [Are self-explanations from Large Language Models faithful?](https://arxiv.org/pdf/2401.07927)
 - [Make Your Decision Convincing! A Unified Two-Stage Framework: Self-Attribution and Decision-Making](https://aclanthology.org/2023.findings-emnlp.78.pdf)
