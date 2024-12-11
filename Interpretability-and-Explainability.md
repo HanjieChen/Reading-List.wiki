@@ -1,4 +1,5 @@
 ## Mechanistic Interpretability
+- [SAEBench: A Comprehensive Benchmark for Sparse Autoencoders](https://www.neuronpedia.org/sae-bench/info)
 - [BEYOND SINGLE CONCEPT VECTOR: MODELING CONCEPT SUBSPACE IN LLMS WITH GAUSSIAN DISTRIBUTION](https://arxiv.org/pdf/2410.00153)
 - [A PRIMER ON THE INNER WORKINGS OF TRANSFORMER-BASED LANGUAGE MODELS](https://arxiv.org/pdf/2405.00208)
 - [The Geometry of Concepts: Sparse Autoencoder Feature Structure](https://arxiv.org/pdf/2410.19750)
