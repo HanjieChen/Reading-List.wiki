@@ -90,6 +90,10 @@
 - [INTERFAIR: Debiasing with Natural Language Feedback for Fair Interpretable Predictions](https://arxiv.org/pdf/2210.07440.pdf)
 - [Instructional Fingerprinting of Large Language Models](https://arxiv.org/pdf/2401.12255.pdf)
 
+## Test-Time Scaling
+- [Stream of Search (SoS): Learning to Search in Language](https://arxiv.org/pdf/2404.03683)
+- [Chain of Preference Optimization: Improving Chain-of-Thought Reasoning in LLMs](https://arxiv.org/pdf/2406.09136)
+
 ## RLHF
 - [SimPO: Simple Preference Optimization with a Reference-Free Reward](https://arxiv.org/pdf/2405.14734)
 - [Towards Optimizing Human-Centric Objectives in AI-Assisted Decision-Making With Offline Reinforcement Learning](https://arxiv.org/pdf/2403.05911)
@@ -105,6 +109,8 @@
 - [Sequoia: Scalable, Robust, and Hardware-aware Speculative Decoding](https://arxiv.org/pdf/2402.12374.pdf)
 
 ## Agents
+- [AirGapAgent: Protecting Privacy-Conscious Conversational Agents](https://arxiv.org/pdf/2405.05175)
+- [PrivAgent: Agentic-based Red-teaming for LLM Privacy Leakage](https://arxiv.org/pdf/2412.05734)
 - [BAGEL: Bootstrapping Agents by Guiding Exploration with Language](https://arxiv.org/pdf/2403.08140)
 - [SCIENCEAGENTBENCH: TOWARD RIGOROUS ASSESSMENT OF LANGUAGE AGENTS FOR DATA-DRIVEN SCIENTIFIC DISCOVERY](https://arxiv.org/pdf/2410.05080)
 - [Can large language models explore in-context?](https://arxiv.org/pdf/2403.15371)
