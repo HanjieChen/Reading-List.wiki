@@ -95,6 +95,7 @@
 - [Equal Long-term Benefit Rate: Adapting Static Fairness Notions to Sequential Decision Making](https://arxiv.org/pdf/2309.03426.pdf)
 
 ## Trustworthiness
+- [Uncovering Safety Risks of Large Language Models through Concept Activation Vector](https://arxiv.org/pdf/2404.12038)
 - [Taylor Unswift: Secured Weight Release for Large Language Models via Taylor Expansion](https://arxiv.org/pdf/2410.05331)
 - [Logits of API-Protected LLMs Leak Proprietary Information](https://arxiv.org/pdf/2403.09539)
 - [Stealing Part of a Production Language Model](https://arxiv.org/pdf/2403.06634)
