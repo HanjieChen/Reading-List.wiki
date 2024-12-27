@@ -62,6 +62,7 @@
 - [A survey on evaluation of large language models](https://arxiv.org/pdf/2307.03109.pdf)
 
 ## Trustworthiness
+- [Assessing the Brittleness of Safety Alignment via Pruning and Low-Rank Modifications](https://arxiv.org/pdf/2402.05162)
 - [Uncovering Safety Risks of Large Language Models through Concept Activation Vector](https://arxiv.org/pdf/2404.12038)
 - [Taylor Unswift: Secured Weight Release for Large Language Models via Taylor Expansion](https://arxiv.org/pdf/2410.05331)
 - [Logits of API-Protected LLMs Leak Proprietary Information](https://arxiv.org/pdf/2403.09539)
