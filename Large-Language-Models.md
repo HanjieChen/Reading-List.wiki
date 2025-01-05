@@ -137,6 +137,7 @@
 - [Does Knowledge Distillation Really Work?](https://arxiv.org/pdf/2106.05945)
 
 ## Editing
+- [STEERING LANGUAGE MODELS WITH ACTIVATION ENGINEERING](https://arxiv.org/pdf/2308.10248)
 - [Steering Llama 2 via Contrastive Activation Addition](https://arxiv.org/pdf/2312.06681)
 - [Locating and Editing Factual Associations in GPT](https://proceedings.neurips.cc/paper_files/paper/2022/hash/6f1d43d5a82a37e89b0665b33bf3a182-Abstract-Conference.html)
 - [Unified concept editing in diffusion models](https://openaccess.thecvf.com/content/WACV2024/papers/Gandikota_Unified_Concept_Editing_in_Diffusion_Models_WACV_2024_paper.pdf)
