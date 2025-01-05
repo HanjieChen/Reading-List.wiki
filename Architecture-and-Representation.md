@@ -1,4 +1,5 @@
-## Representation Invention
+## Representation Learning
+- [Beyond Single Concept Vector: Modeling Concept Subspace in LLMs with Gaussian Distribution](https://arxiv.org/pdf/2410.00153)
 - [LoFiT: Localized Fine-tuning on LLM Representations](https://arxiv.org/pdf/2406.01563)
 - [ReFT: Representation Finetuning for Language Models](https://arxiv.org/pdf/2404.03592)
 - [Finding Alignments Between Interpretable Causal Variables and Distributed Neural Representations](https://arxiv.org/pdf/2303.02536)
