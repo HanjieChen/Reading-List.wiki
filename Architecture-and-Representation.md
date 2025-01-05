@@ -1,4 +1,5 @@
-## Representation Learning
+## Representation Learning and Analysis
+- [Investigating Gender Bias in Language Models Using Causal Mediation Analysis](https://proceedings.neurips.cc/paper/2020/file/92650b2e92217715fe312e6fa7b90d82-Paper.pdf)
 - [Beyond Single Concept Vector: Modeling Concept Subspace in LLMs with Gaussian Distribution](https://arxiv.org/pdf/2410.00153)
 - [LoFiT: Localized Fine-tuning on LLM Representations](https://arxiv.org/pdf/2406.01563)
 - [ReFT: Representation Finetuning for Language Models](https://arxiv.org/pdf/2404.03592)
