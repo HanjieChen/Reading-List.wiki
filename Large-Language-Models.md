@@ -62,6 +62,7 @@
 - [A survey on evaluation of large language models](https://arxiv.org/pdf/2307.03109.pdf)
 
 ## Trustworthiness
+- [DO I KNOW THIS ENTITY? KNOWLEDGE AWARENESS AND HALLUCINATIONS IN LANGUAGE MODELS](https://arxiv.org/pdf/2411.14257)
 - [Assessing the Brittleness of Safety Alignment via Pruning and Low-Rank Modifications](https://arxiv.org/pdf/2402.05162)
 - [Uncovering Safety Risks of Large Language Models through Concept Activation Vector](https://arxiv.org/pdf/2404.12038)
 - [Taylor Unswift: Secured Weight Release for Large Language Models via Taylor Expansion](https://arxiv.org/pdf/2410.05331)
