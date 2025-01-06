@@ -1,4 +1,5 @@
 ## Mechanistic Interpretability
+- [What Causes Polysemanticity? An Alternative Origin Story of Mixed Selectivity from Incidental Causes](https://arxiv.org/pdf/2312.03096)
 - [A Mechanistic Understanding of Alignment Algorithms: A Case Study on DPO and Toxicity](https://arxiv.org/pdf/2401.01967)
 - [SAEBench: A Comprehensive Benchmark for Sparse Autoencoders](https://www.neuronpedia.org/sae-bench/info)
 - [BEYOND SINGLE CONCEPT VECTOR: MODELING CONCEPT SUBSPACE IN LLMS WITH GAUSSIAN DISTRIBUTION](https://arxiv.org/pdf/2410.00153)
