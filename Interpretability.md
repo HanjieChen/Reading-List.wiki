@@ -82,6 +82,7 @@
 - [FIND: A Function Description Benchmark for Evaluating Interpretability Methods](https://proceedings.neurips.cc/paper_files/paper/2023/hash/ef0164c1112f56246224af540857348f-Abstract-Datasets_and_Benchmarks.html)
 
 ## Concept-based
+- [Explaining Language Model Predictions with High-Impact Concepts](https://aclanthology.org/2024.findings-eacl.67.pdf)
 - [Multi-dimensional concept discovery (MCD): A unifying framework with completeness guarantees](https://arxiv.org/pdf/2301.11911.pdf)
 - [Post-hoc Concept Bottleneck Models](https://arxiv.org/pdf/2205.15480.pdf)
 
