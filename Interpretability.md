@@ -1,3 +1,9 @@
+## Information-Theoretic Analysis
+- [Approaches to Information-Theoretic Analysis of Neural Activity](https://pmc.ncbi.nlm.nih.gov/articles/PMC2709861/pdf/nihms-95469.pdf)
+- [An Information-Theoretic Framework for Deep Learning](https://proceedings.neurips.cc/paper_files/paper/2022/file/15cc8e4a46565dab0c1a1220884bd503-Paper-Conference.pdf)
+- [An Information Theoretic Interpretation to Deep Neural Networks](https://sia.mit.edu/wp-content/uploads/2022/04/2022-xu-huang-zheng-wornell-entropy.pdf)
+- [Information-Theoretic Generalization Bounds for Deep Neural Networks](https://arxiv.org/pdf/2404.03176)
+
 ## Mechanistic Interpretability
 - [What Causes Polysemanticity? An Alternative Origin Story of Mixed Selectivity from Incidental Causes](https://arxiv.org/pdf/2312.03096)
 - [A Mechanistic Understanding of Alignment Algorithms: A Case Study on DPO and Toxicity](https://arxiv.org/pdf/2401.01967)
