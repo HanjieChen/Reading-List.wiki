@@ -1,3 +1,8 @@
+## Rate-Distortion Theory
+- [Learning Diverse and Discriminative Representations via the Principle of Maximal Coding Rate Reduction](https://arxiv.org/abs/2006.08558)
+- [White-Box Transformers via Sparse Rate Reduction](https://arxiv.org/pdf/2306.01129)
+- [Scaling White-Box Transformers for Vision](https://arxiv.org/pdf/2405.20299)
+
 ## Information-Theoretic Analysis
 - [Approaches to Information-Theoretic Analysis of Neural Activity](https://pmc.ncbi.nlm.nih.gov/articles/PMC2709861/pdf/nihms-95469.pdf)
 - [An Information-Theoretic Framework for Deep Learning](https://proceedings.neurips.cc/paper_files/paper/2022/file/15cc8e4a46565dab0c1a1220884bd503-Paper-Conference.pdf)
