@@ -3,6 +3,7 @@
 via Lossy Data Coding and Compression](https://people.eecs.berkeley.edu/~yima/coding/papers/Ma2007-PAMI.pdf)
 - [Learning Diverse and Discriminative Representations via the Principle of Maximal Coding Rate Reduction](https://arxiv.org/abs/2006.08558)
 - [White-Box Transformers via Sparse Rate Reduction](https://arxiv.org/pdf/2306.01129)
+- [Token Statistics Transformer: Linear-Time Attention via Variational Rate Reduction](https://arxiv.org/abs/2412.17810)
 - [Scaling White-Box Transformers for Vision](https://arxiv.org/pdf/2405.20299)
 
 ## Information-Theoretic Analysis
