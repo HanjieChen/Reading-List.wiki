@@ -1,4 +1,5 @@
 ## Advancements
+- [Large Language Diffusion Models](https://arxiv.org/pdf/2502.09992)
 - [Smarter, Better, Faster, Longer: A Modern Bidirectional Encoder for Fast, Memory Efficient, and Long Context Finetuning and Inference](https://arxiv.org/pdf/2412.13663)
 - [ENTP: ENCODER-ONLY NEXT TOKEN PREDICTION](https://arxiv.org/pdf/2410.01600)
 - [Chain of Thought Empowers Transformers to Solve Inherently Serial Problems](https://arxiv.org/pdf/2402.12875)
