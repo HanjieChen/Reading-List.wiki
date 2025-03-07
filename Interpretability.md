@@ -7,6 +7,7 @@ via Lossy Data Coding and Compression](https://people.eecs.berkeley.edu/~yima/co
 - [Scaling White-Box Transformers for Vision](https://arxiv.org/pdf/2405.20299)
 
 ## Information-Theoretic Analysis
+- [L2M: Mutual Information Scaling Law for Long-Context Language Modeling](https://arxiv.org/pdf/2503.04725)
 - [Narrowing Information Bottleneck Theory for Multimodal Image-Text Representations Interpretability](https://arxiv.org/pdf/2502.14889)
 - [Approaches to Information-Theoretic Analysis of Neural Activity](https://pmc.ncbi.nlm.nih.gov/articles/PMC2709861/pdf/nihms-95469.pdf)
 - [An Information-Theoretic Framework for Deep Learning](https://proceedings.neurips.cc/paper_files/paper/2022/file/15cc8e4a46565dab0c1a1220884bd503-Paper-Conference.pdf)
