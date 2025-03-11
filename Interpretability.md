@@ -15,6 +15,7 @@ via Lossy Data Coding and Compression](https://people.eecs.berkeley.edu/~yima/co
 - [Information-Theoretic Generalization Bounds for Deep Neural Networks](https://arxiv.org/pdf/2404.03176)
 
 ## Mechanistic Interpretability
+- [Open Problems in Mechanistic Interpretability](https://arxiv.org/pdf/2501.16496)
 - [What Causes Polysemanticity? An Alternative Origin Story of Mixed Selectivity from Incidental Causes](https://arxiv.org/pdf/2312.03096)
 - [A Mechanistic Understanding of Alignment Algorithms: A Case Study on DPO and Toxicity](https://arxiv.org/pdf/2401.01967)
 - [SAEBench: A Comprehensive Benchmark for Sparse Autoencoders](https://www.neuronpedia.org/sae-bench/info)
