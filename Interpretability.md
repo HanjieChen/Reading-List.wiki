@@ -7,6 +7,7 @@ via Lossy Data Coding and Compression](https://people.eecs.berkeley.edu/~yima/co
 - [Scaling White-Box Transformers for Vision](https://arxiv.org/pdf/2405.20299)
 
 ## Information-Theoretic Analysis
+- [MULTI-VIEW INFORMATION BOTTLENECK WITHOUT VARIATIONAL APPROXIMATION](https://arxiv.org/pdf/2204.10530)
 - [Information Flow Routes: Automatically Interpreting Language Models at Scale](https://aclanthology.org/2024.emnlp-main.965.pdf)
 - [Unveiling the Dynamics of Information Interplay in Supervised Learning](https://arxiv.org/pdf/2406.03999)
 - [L2M: Mutual Information Scaling Law for Long-Context Language Modeling](https://arxiv.org/pdf/2503.04725)
