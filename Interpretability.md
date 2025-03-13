@@ -102,6 +102,8 @@ via Lossy Data Coding and Compression](https://people.eecs.berkeley.edu/~yima/co
 - [FIND: A Function Description Benchmark for Evaluating Interpretability Methods](https://proceedings.neurips.cc/paper_files/paper/2023/hash/ef0164c1112f56246224af540857348f-Abstract-Datasets_and_Benchmarks.html)
 
 ## Concept-based
+- [Measuring the Mixing of Contextual Information in the Transformer](https://arxiv.org/pdf/2203.04212)
+- [Explaining How Transformers Use Context to Build Predictions](https://arxiv.org/pdf/2305.12535)
 - [ConSim: Measuring Concept-Based Explanations' Effectiveness with Automated Simulatability](https://arxiv.org/pdf/2501.05855)
 - [Explaining Language Model Predictions with High-Impact Concepts](https://aclanthology.org/2024.findings-eacl.67.pdf)
 - [Multi-dimensional concept discovery (MCD): A unifying framework with completeness guarantees](https://arxiv.org/pdf/2301.11911.pdf)
