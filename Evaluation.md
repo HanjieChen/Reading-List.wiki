@@ -1,4 +1,5 @@
 ## Explanation/Rationale/Reasoning
+- [Evaluating Mathematical Reasoning Beyond Accuracy](https://arxiv.org/pdf/2404.05692)
 - [GLoRE: Evaluating Logical Reasoning of Large Language Models](https://arxiv.org/pdf/2310.09107)
 - [SOCREVAL: Large Language Models with the Socratic Method for Reference-Free Reasoning Evaluation](https://arxiv.org/pdf/2310.00074)
 - [Connecting Algorithmic Research and Usage Contexts: A Perspective of Contextualized Evaluation for Explainable AI](https://arxiv.org/pdf/2206.10847.pdf)
