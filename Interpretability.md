@@ -1,3 +1,8 @@
+## Algorithmic learning theory
+- [Learning Universal Predictors](https://arxiv.org/pdf/2405.20299)
+- [Language Modeling Is Compression](https://arxiv.org/abs/2309.10668)
+- [Neural Networks and the Chomsky Hierarchy](https://arxiv.org/pdf/2207.02098)
+
 ## Rate-Distortion Theory
 - [Segmentation of Multivariate Mixed Data
 via Lossy Data Coding and Compression](https://people.eecs.berkeley.edu/~yima/coding/papers/Ma2007-PAMI.pdf)
