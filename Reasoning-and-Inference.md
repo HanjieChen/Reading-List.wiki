@@ -1,3 +1,4 @@
+- [Reasoning to Learn from Latent Thoughts](https://arxiv.org/pdf/2503.18866)
 - [Inference-time intervention: Eliciting truthful answers from a language model](https://arxiv.org/pdf/2306.03341)
 - [Why think step by step? Reasoning emerges from the locality of experience](https://arxiv.org/pdf/2304.03843)
 - [Quiet-STaR: Language Models Can Teach Themselves to Think Before Speaking](https://arxiv.org/abs/2403.09629)
