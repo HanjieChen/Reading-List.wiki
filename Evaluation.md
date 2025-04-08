@@ -1,3 +1,6 @@
+## Human Eval
+- [Challenges in Trustworthy Human Evaluation of Chatbots](https://arxiv.org/pdf/2412.04363)
+
 ## Explanation/Rationale/Reasoning
 - [Evaluating Mathematical Reasoning Beyond Accuracy](https://arxiv.org/pdf/2404.05692)
 - [GLoRE: Evaluating Logical Reasoning of Large Language Models](https://arxiv.org/pdf/2310.09107)
