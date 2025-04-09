@@ -1,3 +1,7 @@
+- [How Do Large Language Models Acquire Factual Knowledge During Pretraining?](https://arxiv.org/pdf/2406.11813)
+- [Transformer Feed-Forward Layers Are Key-Value Memories](https://arxiv.org/pdf/2012.14913)
+- [Context versus Prior Knowledge in Language Models](https://arxiv.org/pdf/2404.04633)
+- [Knowledge Entropy Decay during Language Model Pretraining Hinders New Knowledge Acquisition](https://arxiv.org/pdf/2410.01380)
 - [Reasoning to Learn from Latent Thoughts](https://arxiv.org/pdf/2503.18866)
 - [Inference-time intervention: Eliciting truthful answers from a language model](https://arxiv.org/pdf/2306.03341)
 - [Why think step by step? Reasoning emerges from the locality of experience](https://arxiv.org/pdf/2304.03843)
