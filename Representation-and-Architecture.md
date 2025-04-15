@@ -1,4 +1,5 @@
 ## Representation Learning and Analysis
+- [Does Representation Matter? Exploring Intermediate Layers in Large Language Models](https://arxiv.org/pdf/2412.09563)
 - [Large Language Models Share Representations of Latent Grammatical Concepts Across Typologically Diverse Languages](https://arxiv.org/pdf/2501.06346)
 - [FORMATION OF REPRESENTATIONS IN NEURAL NETWORKS](https://openreview.net/pdf?id=Njx1NjHIx4)
 - [Learning Diverse and Discriminative Representations via the Principle of Maximal Coding Rate Reduction](https://arxiv.org/pdf/2006.08558)
