@@ -1,3 +1,4 @@
+- [Parameters vs. Context: Fine-Grained Control of Knowledge Reliance in Language Models](https://arxiv.org/pdf/2503.15888)
 - [How Do Large Language Models Acquire Factual Knowledge During Pretraining?](https://arxiv.org/pdf/2406.11813)
 - [Transformer Feed-Forward Layers Are Key-Value Memories](https://arxiv.org/pdf/2012.14913)
 - [Context versus Prior Knowledge in Language Models](https://arxiv.org/pdf/2404.04633)
