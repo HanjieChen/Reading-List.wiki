@@ -1,3 +1,4 @@
+- [Think Deep, Think Fast: Investigating Efficiency of Verifier-free Inference-time-scaling Methods](https://arxiv.org/pdf/2504.14047)
 - [Parameters vs. Context: Fine-Grained Control of Knowledge Reliance in Language Models](https://arxiv.org/pdf/2503.15888)
 - [How Do Large Language Models Acquire Factual Knowledge During Pretraining?](https://arxiv.org/pdf/2406.11813)
 - [Transformer Feed-Forward Layers Are Key-Value Memories](https://arxiv.org/pdf/2012.14913)
