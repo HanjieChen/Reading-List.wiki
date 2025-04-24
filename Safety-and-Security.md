@@ -1,1 +1,1 @@
-- [Learning Universal Predictors](https://arxiv.org/pdf/2405.20299)
+- [How Alignment and Jailbreak Work: Explain LLM Safety through Intermediate Hidden States](https://arxiv.org/pdf/2406.05644)
