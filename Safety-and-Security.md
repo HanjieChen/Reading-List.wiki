@@ -18,3 +18,4 @@
 - [How Jailbreak Defenses Work and Ensemble? A Mechanistic Investigation](https://arxiv.org/pdf/2502.14486)
 - [A Wolf in Sheep’s Clothing: Generalized Nested Jailbreak Prompts can Fool Large Language Models Easily](https://arxiv.org/pdf/2311.08268)
 - [Hidden You Malicious Goal Into Benign Narratives: Jailbreak Large Language Models through Logic Chain Injection](https://arxiv.org/pdf/2404.04849)
+- [The Jailbreak Tax: How Useful are Your Jailbreak Outputs?](https://arxiv.org/pdf/2504.10694)
