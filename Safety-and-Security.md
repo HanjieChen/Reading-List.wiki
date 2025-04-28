@@ -11,7 +11,7 @@
 - [Safety Alignment Should Be Made More Than Just a Few Tokens Deep](https://arxiv.org/pdf/2406.05946)
 - [Alleviating the Fear of Losing Alignment in LLM Fine-tuning](https://arxiv.org/pdf/2504.09757)
 - [Jailbreaking LLMs’ Safeguard with Universal Magic Words for Text Embedding Models](https://arxiv.org/pdf/2501.18280)
-- [JDELMAN: Dynamic Defense Against Large Language Model Jailbreaking with Model Editing](https://arxiv.org/pdf/2502.11647)
+- [DELMAN: Dynamic Defense Against Large Language Model Jailbreaking with Model Editing](https://arxiv.org/pdf/2502.11647)
 - [Universal and Transferable Adversarial Attacks on Aligned Language Models](https://arxiv.org/pdf/2307.15043)
 - [MULTILINGUAL JAILBREAK CHALLENGES IN LARGE LANGUAGE MODELS](https://arxiv.org/pdf/2310.06474)
 - [Many-shot Jailbreaking](https://www-cdn.anthropic.com/af5633c94ed2beb282f6a53c595eb437e8e7b630/Many_Shot_Jailbreaking__2024_04_02_0936.pdf)
