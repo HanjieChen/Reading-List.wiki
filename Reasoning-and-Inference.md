@@ -1,3 +1,4 @@
+- [REAL Sampling: Boosting Factuality and Diversity of Open-Ended Generation via Asymptotic Entropy](https://arxiv.org/pdf/2406.07735)
 - [Think Deep, Think Fast: Investigating Efficiency of Verifier-free Inference-time-scaling Methods](https://arxiv.org/pdf/2504.14047)
 - [Parameters vs. Context: Fine-Grained Control of Knowledge Reliance in Language Models](https://arxiv.org/pdf/2503.15888)
 - [How Do Large Language Models Acquire Factual Knowledge During Pretraining?](https://arxiv.org/pdf/2406.11813)
