@@ -12,6 +12,7 @@ via Lossy Data Coding and Compression](https://people.eecs.berkeley.edu/~yima/co
 - [Scaling White-Box Transformers for Vision](https://arxiv.org/pdf/2405.20299)
 
 ## Information-Theoretic Analysis
+- [Towards Interpreting Visual Information Processing in Vision-Language Models](https://arxiv.org/pdf/2410.07149)
 - [Layer by Layer: Uncovering Hidden Representations in Language Models](https://arxiv.org/pdf/2502.02013)
 - [Measuring the Mixing of Contextual Information in the Transformer](https://arxiv.org/pdf/2203.04212)
 - [Interpreting and Steering LLMs with Mutual Information-based Explanations on Sparse Autoencoders](https://arxiv.org/pdf/2502.15576)
