@@ -1,3 +1,6 @@
+## Agentic Interpretability
+- [Because we have LLMs, we Can and Should Pursue Agentic Interpretability](https://arxiv.org/pdf/2506.12152)
+
 ## Algorithmic learning theory
 - [Learning Universal Predictors](https://arxiv.org/pdf/2405.20299)
 - [Language Modeling Is Compression](https://arxiv.org/abs/2309.10668)
