@@ -15,6 +15,7 @@ via Lossy Data Coding and Compression](https://people.eecs.berkeley.edu/~yima/co
 - [Scaling White-Box Transformers for Vision](https://arxiv.org/pdf/2405.20299)
 
 ## Information-Theoretic Analysis
+- [How much do language models memorize?](https://arxiv.org/pdf/2505.24832)
 - [ADAPTIVE LANGUAGE MODELING USING THE MAXIMUM ENTROPY PRINCIPLE](https://aclanthology.org/H93-1021.pdf)
 - [Adaptive Statistical Language Modeling: A Maximum Entropy Approach](https://www.researchgate.net/profile/Salim-Roukos/publication/2596889_Adaptive_Statistical_Language_Modeling_A_Maximum_Entropy_Approach/links/54dca00b0cf25b09b9126f98/Adaptive-Statistical-Language-Modeling-A-Maximum-Entropy-Approach.pdf)
 - [Layer by Layer: Uncovering Hidden Representations in Language Models](https://arxiv.org/pdf/2502.02013)
@@ -31,6 +32,7 @@ via Lossy Data Coding and Compression](https://people.eecs.berkeley.edu/~yima/co
 - [Information-Theoretic Generalization Bounds for Deep Neural Networks](https://arxiv.org/pdf/2404.03176)
 
 ## Mechanistic Interpretability
+- [Inference-Time Decomposition of Activations (ITDA): A Scalable Approach to Interpreting Large Language Models](https://arxiv.org/pdf/2505.17769)
 - [Towards Interpreting Visual Information Processing in Vision-Language Models](https://arxiv.org/pdf/2410.07149)
 - [Open Problems in Mechanistic Interpretability](https://arxiv.org/pdf/2501.16496)
 - [What Causes Polysemanticity? An Alternative Origin Story of Mixed Selectivity from Incidental Causes](https://arxiv.org/pdf/2312.03096)
