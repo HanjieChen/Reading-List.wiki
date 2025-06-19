@@ -1,3 +1,4 @@
+- [Reasoning Models Know When They're Right: Probing Hidden States for Self-Verification](https://arxiv.org/pdf/2504.05419v1)
 - [Cognitive Behaviors that Enable Self-Improving Reasoners, or, Four Habits of Highly Effective STaRs](https://arxiv.org/pdf/2503.01307)
 - [SEAL: Steerable Reasoning Calibration of Large Language Models for Free](https://arxiv.org/pdf/2504.07986)
 - [REAL Sampling: Boosting Factuality and Diversity of Open-Ended Generation via Asymptotic Entropy](https://arxiv.org/pdf/2406.07735)
