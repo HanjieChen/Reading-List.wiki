@@ -32,6 +32,7 @@ via Lossy Data Coding and Compression](https://people.eecs.berkeley.edu/~yima/co
 - [Information-Theoretic Generalization Bounds for Deep Neural Networks](https://arxiv.org/pdf/2404.03176)
 
 ## Mechanistic Interpretability
+- [Interpreting and Steering LLMs with Mutual Information-based Explanations on Sparse Autoencoders](https://arxiv.org/pdf/2502.15576)
 - [Inference-Time Decomposition of Activations (ITDA): A Scalable Approach to Interpreting Large Language Models](https://arxiv.org/pdf/2505.17769)
 - [Towards Interpreting Visual Information Processing in Vision-Language Models](https://arxiv.org/pdf/2410.07149)
 - [Open Problems in Mechanistic Interpretability](https://arxiv.org/pdf/2501.16496)
