@@ -1,5 +1,5 @@
-- [ASTRO: Teaching Language Models to Reason by
-Reflecting and Backtracking In-Context](https://arxiv.org/pdf/2507.00417)
+- [Maximizing Confidence Alone Improves Reasoning](https://arxiv.org/pdf/2505.22660)
+- [ASTRO: Teaching Language Models to Reason by Reflecting and Backtracking In-Context](https://arxiv.org/pdf/2507.00417)
 - [Beyond the 80/20 Rule: High-Entropy Minority Tokens Drive Effective Reinforcement Learning for LLM Reasoning](https://arxiv.org/pdf/2506.01939)
 - [Demystifying Reasoning Dynamics with Mutual Information: Thinking Tokens are Information Peaks in LLM Reasoning](https://arxiv.org/pdf/2506.02867)
 - [Reasoning Models Know When They're Right: Probing Hidden States for Self-Verification](https://arxiv.org/pdf/2504.05419v1)
