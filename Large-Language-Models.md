@@ -1,4 +1,5 @@
 ## Advancements
+- [Physics of Language Models: Part 4.1, Architecture Design and the Magic of Canon Layers](http://zeyuan.allen-zhu.com/paper/2025-canon.pdf)
 - [Position: Levels of AGI for Operationalizing Progress on the Path to AGI](https://arxiv.org/pdf/2311.02462)
 - [Large Language Diffusion Models](https://arxiv.org/pdf/2502.09992)
 - [Smarter, Better, Faster, Longer: A Modern Bidirectional Encoder for Fast, Memory Efficient, and Long Context Finetuning and Inference](https://arxiv.org/pdf/2412.13663)
