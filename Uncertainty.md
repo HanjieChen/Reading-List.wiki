@@ -1,3 +1,4 @@
+- [How Alignment Shrinks the Generative Horizon](https://arxiv.org/pdf/2506.17871)
 - [Uncertainty-Aware Evaluation for Vision-Language Models](https://arxiv.org/pdf/2402.14418)
 - [Enhancing Language Model Factuality via Activation-Based Confidence Calibration and Guided Decoding](https://arxiv.org/pdf/2406.13230)
 - [API Is Enough: Conformal Prediction for Large Language Models Without Logit-Access](https://arxiv.org/pdf/2403.01216v1)
