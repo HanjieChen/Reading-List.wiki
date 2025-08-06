@@ -1,3 +1,4 @@
+- [Refusal in Language Models Is Mediated by a Single Direction](https://arxiv.org/pdf/2406.11717)
 - [How Alignment and Jailbreak Work: Explain LLM Safety through Intermediate Hidden States](https://arxiv.org/pdf/2406.05644)
 - [Uncovering Safety Risks of Large Language Models through Concept Activation Vector](https://arxiv.org/pdf/2404.12038)
 - [SAFETY LAYERS IN ALIGNED LARGE LANGUAGE MODELS: THE KEY TO LLM SECURITY](https://arxiv.org/pdf/2408.17003)
