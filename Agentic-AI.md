@@ -1,5 +1,6 @@
 ## System
 - [Agent Hospital: A Simulacrum of Hospital with Evolvable Medical Agents](https://arxiv.org/pdf/2405.02957)
+- [Agent ai: Surveying the horizons of multimodal interaction](https://arxiv.org/abs/2401.03568)
 
 ## Benchmark
 - [AgentClinic: a multimodal agent benchmark to evaluate AI in simulated clinical environments](https://arxiv.org/abs/2405.07960)
