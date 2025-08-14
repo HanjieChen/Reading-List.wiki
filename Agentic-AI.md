@@ -16,6 +16,7 @@
 - [T-Eval: Evaluating the Tool Utilization Capability of Large Language Models Step by Step](https://arxiv.org/abs/2312.14033)
 - [CharacterEval: A Chinese Benchmark for Role-Playing Conversational Agent Evaluation](https://arxiv.org/abs/2401.01275)
 - [τ-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains](https://arxiv.org/abs/2406.12045)
+- [Tell me more! towards implicit user intention understanding of language model driven agents](https://arxiv.org/abs/2402.09205)
 
 ## Application
 - [Can large language model agents simulate human trust behavior?](https://arxiv.org/abs/2402.04559)
