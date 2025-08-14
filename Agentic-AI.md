@@ -7,6 +7,7 @@
 - [MedAgentBoard: Benchmarking Multi-Agent Collaboration with Conventional Methods for Diverse Medical Tasks](https://arxiv.org/abs/2505.12371)
 - [AI Hospital: Benchmarking Large Language Models in a Multi-agent Medical Interaction Simulator](https://arxiv.org/pdf/2402.09742)
 - [EscapeBench: Towards Advancing Creative Intelligence of Language Model Agents](https://arxiv.org/abs/2412.13549)
+- [Legalagentbench: Evaluating llm agents in legal domain](https://arxiv.org/abs/2412.17259)
 
 ## Application
 - [Can large language model agents simulate human trust behavior?](https://arxiv.org/abs/2402.04559)
