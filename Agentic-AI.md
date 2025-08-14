@@ -21,6 +21,7 @@
 - [Gui agents with foundation models: A comprehensive survey](https://arxiv.org/abs/2411.04890)
 - [Ui-tars: Pioneering automated gui interaction with native agents](https://arxiv.org/abs/2501.12326)
 - [Fact-audit: An adaptive multi-agent framework for dynamic fact-checking evaluation of large language models](https://arxiv.org/abs/2502.17924)
+- [Oasis: Open agent social interaction simulations with one million agents](https://arxiv.org/abs/2411.11581)
 
 ## Evaluation
 - [Agent-as-a-Judge: Evaluate Agents with Agents](https://arxiv.org/abs/2410.10934)
