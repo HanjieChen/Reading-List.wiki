@@ -24,6 +24,7 @@
 - [Fact-audit: An adaptive multi-agent framework for dynamic fact-checking evaluation of large language models](https://arxiv.org/abs/2502.17924)
 - [Oasis: Open agent social interaction simulations with one million agents](https://arxiv.org/abs/2411.11581)
 - [LLM agents in interaction: Measuring personality consistency and linguistic alignment in interacting populations of large language models](https://arxiv.org/abs/2402.02896)
+- [Swe-agent: Agent-computer interfaces enable automated software engineering](https://arxiv.org/abs/2405.15793)
 
 ## Evaluation
 - [Agent-as-a-Judge: Evaluate Agents with Agents](https://arxiv.org/abs/2410.10934)
