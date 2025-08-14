@@ -10,6 +10,7 @@
 ## Application
 - [Can large language model agents simulate human trust behavior?](https://arxiv.org/abs/2402.04559)
 - [Gui agents with foundation models: A comprehensive survey](https://arxiv.org/abs/2411.04890)
+- [Ui-tars: Pioneering automated gui interaction with native agents](https://arxiv.org/abs/2501.12326)
 
 ## Evaluation
 
