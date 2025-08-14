@@ -21,6 +21,7 @@
 - [Fact-audit: An adaptive multi-agent framework for dynamic fact-checking evaluation of large language models](https://arxiv.org/abs/2502.17924)
 
 ## Evaluation
+- [Agent-as-a-Judge: Evaluate Agents with Agents](https://arxiv.org/abs/2410.10934)
 
 ## Human-AI Interaction
 - [Understanding Sophia? On human interaction with artificial agents](https://link.springer.com/article/10.1007/s11097-022-09848-0)
