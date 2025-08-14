@@ -12,6 +12,7 @@
 - [Agentboard: An analytical evaluation board of multi-turn llm agents](https://arxiv.org/abs/2401.13178)
 - [ToolQA: A Dataset for LLM Question Answering with External Tools](https://arxiv.org/abs/2306.13304)
 - [T-Eval: Evaluating the Tool Utilization Capability of Large Language Models Step by Step](https://arxiv.org/abs/2312.14033)
+- [CharacterEval: A Chinese Benchmark for Role-Playing Conversational Agent Evaluation])(https://arxiv.org/abs/2401.01275)
 
 ## Application
 - [Can large language model agents simulate human trust behavior?](https://arxiv.org/abs/2402.04559)
