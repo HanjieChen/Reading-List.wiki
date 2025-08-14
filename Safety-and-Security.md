@@ -1,3 +1,4 @@
+- [HaloScope: Harnessing Unlabeled LLM Generations for Hallucination Detection](https://arxiv.org/pdf/2409.17504)
 - [Refusal in Language Models Is Mediated by a Single Direction](https://arxiv.org/pdf/2406.11717)
 - [How Alignment and Jailbreak Work: Explain LLM Safety through Intermediate Hidden States](https://arxiv.org/pdf/2406.05644)
 - [Uncovering Safety Risks of Large Language Models through Concept Activation Vector](https://arxiv.org/pdf/2404.12038)
