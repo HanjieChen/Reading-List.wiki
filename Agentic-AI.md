@@ -9,6 +9,7 @@
 - [EscapeBench: Towards Advancing Creative Intelligence of Language Model Agents](https://arxiv.org/abs/2412.13549)
 - [Legalagentbench: Evaluating llm agents in legal domain](https://arxiv.org/abs/2412.17259)
 - [Agentbench: Evaluating llms as agents](https://arxiv.org/abs/2308.03688)
+- [Agentboard: An analytical evaluation board of multi-turn llm agents](https://arxiv.org/abs/2401.13178)
 
 ## Application
 - [Can large language model agents simulate human trust behavior?](https://arxiv.org/abs/2402.04559)
