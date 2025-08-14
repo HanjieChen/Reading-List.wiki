@@ -22,8 +22,10 @@
 
 ## Evaluation
 - [Agent-as-a-Judge: Evaluate Agents with Agents](https://arxiv.org/abs/2410.10934)
+- [AI Agents That Matter](https://arxiv.org/pdf/2407.01502)
 
 ## Human-AI Interaction
 - [Understanding Sophia? On human interaction with artificial agents](https://link.springer.com/article/10.1007/s11097-022-09848-0)
+
 ## Agentic Interpretability
 - [Because we have LLMs, we Can and Should Pursue Agentic Interpretability](https://arxiv.org/pdf/2506.12152)
