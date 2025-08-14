@@ -8,7 +8,7 @@
 - [AI Hospital: Benchmarking Large Language Models in a Multi-agent Medical Interaction Simulator](https://arxiv.org/pdf/2402.09742)
 
 ## Application
-
+- [Can large language model agents simulate human trust behavior?](https://arxiv.org/abs/2402.04559)
 
 ## Evaluation
 
