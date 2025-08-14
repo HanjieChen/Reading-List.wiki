@@ -13,6 +13,7 @@
 - [Ui-tars: Pioneering automated gui interaction with native agents](https://arxiv.org/abs/2501.12326)
 
 ## Evaluation
+- [Fact-audit: An adaptive multi-agent framework for dynamic fact-checking evaluation of large language models](https://arxiv.org/abs/2502.17924)
 
 ## Human-AI Interaction
 - [Understanding Sophia? On human interaction with artificial agents](https://link.springer.com/article/10.1007/s11097-022-09848-0)
