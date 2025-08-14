@@ -26,6 +26,7 @@
 
 ## Human-AI Interaction
 - [Understanding Sophia? On human interaction with artificial agents](https://link.springer.com/article/10.1007/s11097-022-09848-0)
+- [[Advancing Human-Agent Interaction: Bridging the Gap Between Vision and Reality]](https://www.ijahci.com/index.php/ijahci/article/view/5)
 
 ## Agentic Interpretability
 - [Because we have LLMs, we Can and Should Pursue Agentic Interpretability](https://arxiv.org/pdf/2506.12152)
