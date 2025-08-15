@@ -1,15 +1,3 @@
-## Representation Learning and Analysis
-- [Does Representation Matter? Exploring Intermediate Layers in Large Language Models](https://arxiv.org/pdf/2412.09563)
-- [Large Language Models Share Representations of Latent Grammatical Concepts Across Typologically Diverse Languages](https://arxiv.org/pdf/2501.06346)
-- [FORMATION OF REPRESENTATIONS IN NEURAL NETWORKS](https://openreview.net/pdf?id=Njx1NjHIx4)
-- [Learning Diverse and Discriminative Representations via the Principle of Maximal Coding Rate Reduction](https://arxiv.org/pdf/2006.08558)
-- [REPRESENTATION ENGINEERING: A TOP-DOWN APPROACH TO AI TRANSPARENCY](https://arxiv.org/pdf/2310.01405)
-- [Investigating Gender Bias in Language Models Using Causal Mediation Analysis](https://proceedings.neurips.cc/paper/2020/file/92650b2e92217715fe312e6fa7b90d82-Paper.pdf)
-- [Beyond Single Concept Vector: Modeling Concept Subspace in LLMs with Gaussian Distribution](https://arxiv.org/pdf/2410.00153)
-- [LoFiT: Localized Fine-tuning on LLM Representations](https://arxiv.org/pdf/2406.01563)
-- [ReFT: Representation Finetuning for Language Models](https://arxiv.org/pdf/2404.03592)
-- [Finding Alignments Between Interpretable Causal Variables and Distributed Neural Representations](https://arxiv.org/pdf/2303.02536)
-- [Word Embeddings Are Steers for Language Models](https://arxiv.org/pdf/2305.12798)
 
 ## Efficiency
 - [What Matters in Transformers? Not All Attention is Needed](https://arxiv.org/pdf/2406.15786v6)
