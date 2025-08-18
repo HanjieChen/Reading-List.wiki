@@ -2,6 +2,8 @@
 - [Agent Hospital: A Simulacrum of Hospital with Evolvable Medical Agents](https://arxiv.org/pdf/2405.02957)
 - [Agent ai: Surveying the horizons of multimodal interaction](https://arxiv.org/abs/2401.03568)
 - [Agent q: Advanced reasoning and learning for autonomous ai agents](https://arxiv.org/abs/2408.07199)
+- [Encouraging Divergent Thinking in Large Language Models through Multi-Agent Debate](https://arxiv.org/abs/2305.19118)
+- [RECONCILE: Round-Table Conference Improves Reasoning via Consensus among Diverse LLMs](https://arxiv.org/abs/2309.13007)
 
 ## Benchmark
 - [AgentClinic: a multimodal agent benchmark to evaluate AI in simulated clinical environments](https://arxiv.org/abs/2405.07960)
@@ -17,6 +19,9 @@
 - [CharacterEval: A Chinese Benchmark for Role-Playing Conversational Agent Evaluation](https://arxiv.org/abs/2401.01275)
 - [τ-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains](https://arxiv.org/abs/2406.12045)
 - [Tell me more! towards implicit user intention understanding of language model driven agents](https://arxiv.org/abs/2402.09205)
+- [SocialBench: Sociality Evaluation of Role-Playing Conversational Agents](https://aclanthology.org/2024.findings-acl.125.pdf)
+- [EmbodiedBench: Comprehensive Benchmarking Multi-modal Large Language Models for Vision-Driven Embodied Agents](https://arxiv.org/abs/2502.09560)
+- [AgentHarm: A Benchmark for Measuring Harmfulness of LLM Agents](https://arxiv.org/abs/2410.09024)
 
 ## Application
 - [Can large language model agents simulate human trust behavior?](https://arxiv.org/abs/2402.04559)
@@ -26,14 +31,20 @@
 - [Oasis: Open agent social interaction simulations with one million agents](https://arxiv.org/abs/2411.11581)
 - [LLM agents in interaction: Measuring personality consistency and linguistic alignment in interacting populations of large language models](https://arxiv.org/abs/2402.02896)
 - [Swe-agent: Agent-computer interfaces enable automated software engineering](https://arxiv.org/abs/2405.15793)
+- [FinCon: A Synthesized LLM Multi-Agent System with Conceptual Verbal Reinforcement for Enhanced Financial Decision Making
+](https://arxiv.org/abs/2407.06567)
+- [Multi-Agent System for Comprehensive Soccer Understanding](https://arxiv.org/abs/2505.03735)
 
 ## Evaluation
 - [Agent-as-a-Judge: Evaluate Agents with Agents](https://arxiv.org/abs/2410.10934)
 - [AI Agents That Matter](https://arxiv.org/pdf/2407.01502)
-
+- [AgentQuest: A Modular Benchmark Framework to Measure Progress and Improve LLM Agents](https://arxiv.org/abs/2404.06411)
+- [An Evaluation Mechanism of LLM-based Agents on Manipulating APIs](https://aclanthology.org/2024.findings-emnlp.267.pdf)
 ## Human-AI Interaction
 - [Understanding Sophia? On human interaction with artificial agents](https://link.springer.com/article/10.1007/s11097-022-09848-0)
 - [Advancing Human-Agent Interaction: Bridging the Gap Between Vision and Reality](https://www.ijahci.com/index.php/ijahci/article/view/5)
+- [BleacherBot: AI Agent as a Sports Co-Viewing Partner](https://dl.acm.org/doi/pdf/10.1145/3706598.3714178)
+- [VisualWebArena: Evaluating Multimodal Agents on Realistic Visual Web Tasks](https://aclanthology.org/2024.acl-long.50.pdf)
 
 ## Agentic Interpretability
 - [Because we have LLMs, we Can and Should Pursue Agentic Interpretability](https://arxiv.org/pdf/2506.12152)
