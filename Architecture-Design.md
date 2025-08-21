@@ -26,7 +26,7 @@
 * [Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer](https://arxiv.org/abs/1701.06538)
 
 ## Diffusion (V)LM
-- [DPad: Efficient Diffusion Language Models with Suffix Dropout](https://arxiv.org/pdf/2508.14148)
+* [DPad: Efficient Diffusion Language Models with Suffix Dropout](https://arxiv.org/pdf/2508.14148)
 * [Diffusion-LM Improves Controllable Text Generation](https://proceedings.neurips.cc/paper_files/paper/2022/file/1be5bc25d50895ee656b8c2d9eb89d6a-Paper-Conference.pdf) 
 * [Large Language Diffusion Models](https://arxiv.org/pdf/2502.09992) 
 * [Constrained Decoding of Diffusion LLMs with Context-Free Grammars](https://arxiv.org/pdf/2508.10111)
