@@ -1,3 +1,4 @@
+- [Representation Noising: A Defence Mechanism Against Harmful Finetuning](https://arxiv.org/abs/2405.14577)
 - [What Makes and Breaks Safety Fine-tuning? A Mechanistic Study](https://openreview.net/pdf?id=JEflV4nRlH)
 - [A Mechanistic Understanding of Alignment Algorithms: A Case Study on DPO and Toxicity](https://arxiv.org/pdf/2401.01967)
 - [Alignment faking in large language models](https://arxiv.org/pdf/2412.14093)
