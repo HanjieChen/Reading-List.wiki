@@ -1,3 +1,6 @@
+## Model Analysis
+- [A Comprehensive Analysis for Visual Object Hallucination in Large Vision-Language Models](https://arxiv.org/pdf/2505.01958)
+
 ## Human Eval
 - [Challenges in Trustworthy Human Evaluation of Chatbots](https://arxiv.org/pdf/2412.04363)
 
