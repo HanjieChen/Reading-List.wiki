@@ -1,3 +1,8 @@
+## Steering
+- [Feature Extraction and Steering for Enhanced Chain-of-Thought Reasoning in Language Models](https://arxiv.org/pdf/2505.15634)
+- [SAE-SSV: Supervised Steering in Sparse Representation Spaces for Reliable Control of Language Models](https://arxiv.org/pdf/2505.16188)
+- [Improving LLM Reasoning through Interpretable Role-Playing Steering](https://arxiv.org/pdf/2506.07335)
+
 ## Agentic Interpretability
 - [Because we have LLMs, we Can and Should Pursue Agentic Interpretability](https://arxiv.org/pdf/2506.12152)
 
