@@ -1,3 +1,4 @@
+- [ON THE ROLE OF ATTENTION HEADS IN LARGE LANGUAGE MODEL SAFETY](https://arxiv.org/pdf/2410.13708)
 - [Representation Noising: A Defence Mechanism Against Harmful Finetuning](https://arxiv.org/abs/2405.14577)
 - [What Makes and Breaks Safety Fine-tuning? A Mechanistic Study](https://openreview.net/pdf?id=JEflV4nRlH)
 - [A Mechanistic Understanding of Alignment Algorithms: A Case Study on DPO and Toxicity](https://arxiv.org/pdf/2401.01967)
