@@ -6,6 +6,15 @@
 * [Constrained Decoding of Diffusion LLMs with Context-Free Grammars](https://arxiv.org/pdf/2508.10111)
 
 ## Efficiency
+
+### Multi-token Prediction (MTP)
+- [ProphetNet: Predicting Future N-gram for Sequence-to-Sequence Pre-training](https://arxiv.org/pdf/2001.04063)
+- [Blockwise Parallel Decoding for Deep Autoregressive Models](https://arxiv.org/pdf/1811.03115)
+- [MEDUSA: Simple LLM Inference Acceleration Framework with Multiple Decoding Heads]()
+- [Better & Faster Large Language Models via Multi-token Prediction](https://arxiv.org/pdf/2404.19737)
+- [MTP in Deepseek-V3 Technical Report](https://arxiv.org/pdf/2412.19437v1)
+
+### Pruning
 - [What Matters in Transformers? Not All Attention is Needed](https://arxiv.org/pdf/2406.15786v6)
 - [Rethinking the Role of Scale for In-Context Learning: An Interpretability-based Case Study at 66 Billion Scale](https://arxiv.org/pdf/2212.09095)
 
