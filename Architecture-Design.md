@@ -10,7 +10,8 @@
 ### Multi-token Prediction (MTP)
 - [ProphetNet: Predicting Future N-gram for Sequence-to-Sequence Pre-training](https://arxiv.org/pdf/2001.04063)
 - [Blockwise Parallel Decoding for Deep Autoregressive Models](https://arxiv.org/pdf/1811.03115)
-- [MEDUSA: Simple LLM Inference Acceleration Framework with Multiple Decoding Heads]()
+- [MEDUSA: Simple LLM Inference Acceleration Framework with Multiple Decoding Heads](https://arxiv.org/abs/2401.10774)
+- [Accelerating Transformer Inference for Translation via Parallel Decoding ](https://aclanthology.org/2023.acl-long.689.pdf)(**Jacobi Decoding**)
 - [Better & Faster Large Language Models via Multi-token Prediction](https://arxiv.org/pdf/2404.19737)
 - [MTP in Deepseek-V3 Technical Report](https://arxiv.org/pdf/2412.19437v1)
 
