@@ -1,3 +1,8 @@
+## Concept-level Language Model
+*  [Backpack Language Models](https://arxiv.org/abs/2305.16765) - ACL 2023 outstanding paper
+*  [Large Concept Models: Language Modeling in a Sentence Representation Space](https://arxiv.org/pdf/2412.08821)
+*  [LLM Pretraining with Continuous Concepts](https://arxiv.org/abs/2502.08524)
+
 ## Diffusion (V)LM
 * [Seed Diffusion: A Large-Scale Diffusion Language Model with High-Speed Inference](https://www.arxiv.org/pdf/2508.02193)
 * [DPad: Efficient Diffusion Language Models with Suffix Dropout](https://arxiv.org/pdf/2508.14148)
@@ -30,10 +35,7 @@
 * [Mamba: Linear-Time Sequence Modeling with Selective State Spaces](https://arxiv.org/ftp/arxiv/papers/2312/2312.00752.pdf)
 * [MambaByte: Token-free Selective State Space Model](https://arxiv.org/pdf/2401.13660.pdf)
 
-## Concept-level Language Model
-*  [Backpack Language Models](https://arxiv.org/abs/2305.16765) - ACL 2023 outstanding paper
-*  [Large Concept Models: Language Modeling in a Sentence Representation Space](https://arxiv.org/pdf/2412.08821)
-*  [LLM Pretraining with Continuous Concepts](https://arxiv.org/abs/2502.08524)
+
 
 ## RWKV
 * [RWKV: Reinventing RNNs for the Transformer Era](https://arxiv.org/pdf/2305.13048)
