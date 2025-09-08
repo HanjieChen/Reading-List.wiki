@@ -30,10 +30,10 @@
 * [Mamba: Linear-Time Sequence Modeling with Selective State Spaces](https://arxiv.org/ftp/arxiv/papers/2312/2312.00752.pdf)
 * [MambaByte: Token-free Selective State Space Model](https://arxiv.org/pdf/2401.13660.pdf)
 
-## Backpack Language Model
+## Concept-level Language Model
 *  [Backpack Language Models](https://arxiv.org/abs/2305.16765) - ACL 2023 outstanding paper
-*  [Character-level Chinese Backpack Language Models](https://arxiv.org/pdf/2310.12751.pdf)
-*  [Model Editing with Canonical Examples](https://arxiv.org/abs/2402.06155)
+*  [Large Concept Models: Language Modeling in a Sentence Representation Space](https://arxiv.org/pdf/2412.08821)
+*  [LLM Pretraining with Continuous Concepts](https://arxiv.org/abs/2502.08524)
 
 ## RWKV
 * [RWKV: Reinventing RNNs for the Transformer Era](https://arxiv.org/pdf/2305.13048)
