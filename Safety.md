@@ -1,3 +1,4 @@
+- [Why Language Models Hallucinate](https://www.arxiv.org/pdf/2509.04664)
 - [Language Models Resist Alignment: Evidence From Data Compression](https://arxiv.org/pdf/2406.06144)
 - [ON THE ROLE OF ATTENTION HEADS IN LARGE LANGUAGE MODEL SAFETY](https://arxiv.org/pdf/2410.13708)
 - [Representation Noising: A Defence Mechanism Against Harmful Finetuning](https://arxiv.org/abs/2405.14577)
