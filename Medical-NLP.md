@@ -29,6 +29,8 @@
 - [Capabilities of GPT-4 on Medical Challenge Problems](https://arxiv.org/pdf/2303.13375.pdf)
 
 ## Data
+- [MedAgentsBench: Benchmarking Thinking Models and Agent Frameworks for Complex Medical Reasoning](https://arxiv.org/pdf/2503.07459)
+- [HealthBranches: Synthesizing Clinically-Grounded Question Answering Datasets via Decision Pathways](https://arxiv.org/pdf/2508.07308)
 - [MSDiagnosis: A Benchmark for Evaluating Large Language Models in Multi-Step Clinical Diagnosis](https://arxiv.org/pdf/2408.10039)
 - [HealthBench: Evaluating Large Language Models Towards Improved Human Health](https://arxiv.org/pdf/2505.08775)
 - [Large Language Models in the Clinic: A Comprehensive Benchmark](https://arxiv.org/pdf/2405.00716)
