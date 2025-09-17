@@ -29,6 +29,7 @@
 - [Capabilities of GPT-4 on Medical Challenge Problems](https://arxiv.org/pdf/2303.13375.pdf)
 
 ## Data
+- [MedAgentBench: A Virtual EHR Environment to Benchmark Medical LLM Agents](https://ai.nejm.org/doi/full/10.1056/AIdbp2500144)
 - [MedAgentsBench: Benchmarking Thinking Models and Agent Frameworks for Complex Medical Reasoning](https://arxiv.org/pdf/2503.07459)
 - [HealthBranches: Synthesizing Clinically-Grounded Question Answering Datasets via Decision Pathways](https://arxiv.org/pdf/2508.07308)
 - [MSDiagnosis: A Benchmark for Evaluating Large Language Models in Multi-Step Clinical Diagnosis](https://arxiv.org/pdf/2408.10039)
