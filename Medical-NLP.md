@@ -1,4 +1,10 @@
 ## Model
+- [MDAgents: An Adaptive Collaboration of LLMs for Medical Decision-Making](https://proceedings.neurips.cc/paper_files/paper/2024/file/90d1fc07f46e31387978b88e7e057a31-Paper-Conference.pdf)
+- [AgentClinic: a multimodal agent benchmark to evaluate AI in simulated clinical environments](https://arxiv.org/pdf/2405.07960)
+- [Agent Hospital: A Simulacrum of Hospital with Evolvable Medical Agents](https://arxiv.org/pdf/2405.02957)
+- [A Survey of LLM-based Agents in Medicine: How far are we from Baymax?](https://arxiv.org/pdf/2502.11211)
+- [LLM-based agentic systems in medicine and healthcare](https://www.nature.com/articles/s42256-024-00944-1)
+- [Sequential Diagnosis with Language Models](https://arxiv.org/pdf/2506.22405)
 - [Retrieval Augmented Thought Process for Private Data Handling in Healthcare](https://arxiv.org/pdf/2402.07812)
 - [DILA: Dictionary Label Attention for Mechanistic Interpretability in High-dimensional Multi-label Medical Coding Prediction](https://arxiv.org/pdf/2409.10504)
 - [Open (Clinical) LLMs are Sensitive to Instruction Phrasings](https://arxiv.org/pdf/2407.09429v1)
@@ -45,6 +51,7 @@
 - [What Disease Does This Patient Have? A Large-Scale Open Domain Question Answering Dataset from Medical Exams](https://www.mdpi.com/2076-3417/11/14/6421)
 
 ## Evaluation
+- [Evaluating large language models as agents in the clinic](https://www.nature.com/articles/s41746-024-01083-y)
 - [Testing and Evaluation of Health Care Applications of Large Language Models A Systematic Review](https://jamanetwork.com/journals/jama/fullarticle/2825147)
 - [A PRELIMINARY STUDY OF O1 IN MEDICINE: ARE WE CLOSER TO AN AI DOCTOR](https://arxiv.org/pdf/2409.15277)
 - [Capabilities of Gemini Models in Medicine](https://arxiv.org/pdf/2404.18416)
