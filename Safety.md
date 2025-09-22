@@ -1,3 +1,4 @@
+- [Fine-tuning Aligned Language Models Compromises Safety, Even When Users Do Not Intend To!](https://arxiv.org/pdf/2310.03693)
 - [Why Language Models Hallucinate](https://www.arxiv.org/pdf/2509.04664)
 - [Language Models Resist Alignment: Evidence From Data Compression](https://arxiv.org/pdf/2406.06144)
 - [ON THE ROLE OF ATTENTION HEADS IN LARGE LANGUAGE MODEL SAFETY](https://arxiv.org/pdf/2410.13708)
