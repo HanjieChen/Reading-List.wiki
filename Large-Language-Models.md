@@ -12,6 +12,7 @@
 - [Word Embeddings Are Steers for Language Models](https://arxiv.org/pdf/2305.12798)
 
 ## Advancements
+- [A Survey on Diffusion Language Models](https://arxiv.org/pdf/2508.10875)
 - [To model human linguistic prediction, make LLMs less superhuman](https://arxiv.org/pdf/2510.05141)
 - [Large Language Diffusion Models](https://arxiv.org/pdf/2502.09992)
 - [Constrained Decoding of Diffusion LLMs with Context-Free Grammars](https://arxiv.org/pdf/2508.10111)
