@@ -4,6 +4,8 @@
 *  [LLM Pretraining with Continuous Concepts](https://arxiv.org/abs/2502.08524)
 
 ## Diffusion (V)LM
+* [Next Semantic Scale Prediction via Hierarchical Diffusion Language Models](https://arxiv.org/pdf/2510.08632v1)
+* [A Survey on Diffusion Language Models](https://arxiv.org/pdf/2508.10875)
 * [Seed Diffusion: A Large-Scale Diffusion Language Model with High-Speed Inference](https://www.arxiv.org/pdf/2508.02193)
 * [DPad: Efficient Diffusion Language Models with Suffix Dropout](https://arxiv.org/pdf/2508.14148)
 * [Diffusion-LM Improves Controllable Text Generation](https://proceedings.neurips.cc/paper_files/paper/2022/file/1be5bc25d50895ee656b8c2d9eb89d6a-Paper-Conference.pdf) 
