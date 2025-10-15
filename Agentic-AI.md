@@ -40,7 +40,8 @@
 - [AI Agents That Matter](https://arxiv.org/pdf/2407.01502)
 - [AgentQuest: A Modular Benchmark Framework to Measure Progress and Improve LLM Agents](https://arxiv.org/abs/2404.06411)
 - [An Evaluation Mechanism of LLM-based Agents on Manipulating APIs](https://aclanthology.org/2024.findings-emnlp.267.pdf)
-## Human-AI Interaction
+## Human-AI Interaction/Collaboration
+- [Towards Bidirectional Human-AI Alignment: A Systematic Review for Clarifications, Framework, and Future Directions](https://www.yihaopeng.tw/pdf/bialign.pdf)
 - [Understanding Sophia? On human interaction with artificial agents](https://link.springer.com/article/10.1007/s11097-022-09848-0)
 - [Advancing Human-Agent Interaction: Bridging the Gap Between Vision and Reality](https://www.ijahci.com/index.php/ijahci/article/view/5)
 - [BleacherBot: AI Agent as a Sports Co-Viewing Partner](https://dl.acm.org/doi/pdf/10.1145/3706598.3714178)
