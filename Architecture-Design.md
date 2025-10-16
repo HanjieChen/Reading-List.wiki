@@ -4,6 +4,8 @@
 *  [LLM Pretraining with Continuous Concepts](https://arxiv.org/abs/2502.08524)
 
 ## Diffusion (V)LM
+* [MMaDA: Multimodal Large Diffusion Language Models](https://arxiv.org/pdf/2505.15809)
+* [Diffusion Language Models Know the Answer Before Decoding](https://arxiv.org/pdf/2508.19982)
 * [Next Semantic Scale Prediction via Hierarchical Diffusion Language Models](https://arxiv.org/pdf/2510.08632v1)
 * [A Survey on Diffusion Language Models](https://arxiv.org/pdf/2508.10875)
 * [Seed Diffusion: A Large-Scale Diffusion Language Model with High-Speed Inference](https://www.arxiv.org/pdf/2508.02193)
