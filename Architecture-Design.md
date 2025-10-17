@@ -4,6 +4,7 @@
 *  [LLM Pretraining with Continuous Concepts](https://arxiv.org/abs/2502.08524)
 
 ## Diffusion (V)LM
+* [SPG: Sandwiched Policy Gradient for Masked Diffusion Language Models](https://arxiv.org/pdf/2510.09541)
 * [Theoretical Benefit and Limitation of Diffusion Language Model](https://arxiv.org/pdf/2502.09622)
 * [Block Diffusion: Interpolating Between Autoregressive and Diffusion Language Models](https://openreview.net/pdf?id=tyEyYT267x)
 * [MMaDA: Multimodal Large Diffusion Language Models](https://arxiv.org/pdf/2505.15809)
