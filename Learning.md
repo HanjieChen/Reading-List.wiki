@@ -1,3 +1,6 @@
+## Representation learning
+- [I-CON: A UNIFYING FRAMEWORK FOR REPRESENTATION LEARNING](https://arxiv.org/pdf/2504.16929)
+
 ## Few-shot learning
 - [Generalizing from a Few Examples: A Survey on Few-Shot Learning](https://arxiv.org/pdf/1904.05046.pdf)
 - [SimpleShot: Revisiting Nearest-Neighbor Classification for Few-Shot Learning](https://arxiv.org/pdf/1911.04623v2.pdf)
