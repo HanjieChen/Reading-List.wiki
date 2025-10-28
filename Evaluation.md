@@ -1,3 +1,6 @@
+## LLM as a Judge
+- [HPSS: Heuristic Prompting Strategy Search for LLM Evaluators](https://arxiv.org/pdf/2502.13031)
+
 ## Model Analysis
 - [A Comprehensive Analysis for Visual Object Hallucination in Large Vision-Language Models](https://arxiv.org/pdf/2505.01958)
 
