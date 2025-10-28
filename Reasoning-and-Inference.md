@@ -1,3 +1,4 @@
+- [Rethinking the Text-Vision Reasoning Imbalance in MLLMs through the Lens of Training Recipes](https://arxiv.org/pdf/2510.22836)
 - [Feature Extraction and Steering for Enhanced Chain-of-Thought Reasoning in Language Models](https://arxiv.org/pdf/2505.15634)
 - [Reasoning about Uncertainty: Do Reasoning Models Know When They Don't Know?](https://arxiv.org/pdf/2506.18183)
 - [MUR : Momentum Uncertainty guided Reasoning for Large Language Models](https://arxiv.org/pdf/2507.14958)
