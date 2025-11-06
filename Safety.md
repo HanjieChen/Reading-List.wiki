@@ -1,3 +1,5 @@
+- [Lisa: Lazy Safety Alignment for Large Language Models against Harmful Fine-tuning Attack](https://arxiv.org/pdf/2405.18641)
+- [Keeping LLMs Aligned After Fine-tuning: The Crucial Role of Prompt Templates](https://proceedings.neurips.cc/paper_files/paper/2024/file/d6f034bb216b472fc7d32ec7aff20342-Paper-Conference.pdf)
 - [Fine-tuning Aligned Language Models Compromises Safety, Even When Users Do Not Intend To!](https://arxiv.org/pdf/2310.03693)
 - [Why Language Models Hallucinate](https://www.arxiv.org/pdf/2509.04664)
 - [Language Models Resist Alignment: Evidence From Data Compression](https://arxiv.org/pdf/2406.06144)
