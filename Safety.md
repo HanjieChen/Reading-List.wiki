@@ -1,3 +1,4 @@
+- [What is in Your Safe Data? Identifying Benign Data that Breaks Safety](https://arxiv.org/pdf/2404.01099)
 - [Extracting alignment data in open models](https://arxiv.org/pdf/2510.18554)
 - [A Single Character can Make or Break Your LLM Evals](https://arxiv.org/pdf/2510.05152)
 - [GuardReasoner: Towards Reasoning-based LLM Safeguards](https://arxiv.org/pdf/2501.18492)
