@@ -1,3 +1,4 @@
+- [Extracting alignment data in open models](https://arxiv.org/pdf/2510.18554)
 - [A Single Character can Make or Break Your LLM Evals](https://arxiv.org/pdf/2510.05152)
 - [GuardReasoner: Towards Reasoning-based LLM Safeguards](https://arxiv.org/pdf/2501.18492)
 - [Safety Fine-Tuning at (Almost) No Cost: A Baseline for Vision Large Language Models](https://arxiv.org/pdf/2402.02207)
