@@ -1,3 +1,8 @@
+- [Personalized Safety in LLMs: A Benchmark and A Planning-Based Agent Approach](https://arxiv.org/pdf/2505.18882)
+- [Information Retrieval Induced Safety Degradation in AI Agents](https://arxiv.org/pdf/2505.14215)
+- [Agent-SafetyBench: Evaluating the Safety of LLM Agents](https://arxiv.org/pdf/2412.14470)
+- [Evaluating LLM Safety Across Child Development Stages: A Simulated Agent Approach](https://arxiv.org/pdf/2510.05484)
+- [Safe-Child-LLM: A Developmental Benchmark for Evaluating LLM Safety in Child-LLM Interactions](https://arxiv.org/pdf/2506.13510)
 - [What is in Your Safe Data? Identifying Benign Data that Breaks Safety](https://arxiv.org/pdf/2404.01099)
 - [Extracting alignment data in open models](https://arxiv.org/pdf/2510.18554)
 - [A Single Character can Make or Break Your LLM Evals](https://arxiv.org/pdf/2510.05152)
