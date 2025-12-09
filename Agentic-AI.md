@@ -48,4 +48,5 @@
 - [VisualWebArena: Evaluating Multimodal Agents on Realistic Visual Web Tasks](https://aclanthology.org/2024.acl-long.50.pdf)
 
 ## Agentic Interpretability
+- [Towards Ethical Multi-Agent Systems of Large Language Models: A Mechanistic Interpretability Perspective](https://arxiv.org/pdf/2512.04691)
 - [Because we have LLMs, we Can and Should Pursue Agentic Interpretability](https://arxiv.org/pdf/2506.12152)
