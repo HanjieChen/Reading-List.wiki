@@ -1,4 +1,5 @@
 ## Model Architecture
+* [PaTH Attention: Position Encoding via Accumulating Householder Transformations](https://arxiv.org/pdf/2505.16381)
 * [Multiverse: Your Language Models Secretly Decide How to Parallelize and Merge Generation](https://arxiv.org/abs/2506.09991)
 * [Continuous Autoregressive Language Models](https://arxiv.org/pdf/2510.27688)
 * [RWKV: Reinventing RNNs for the Transformer Era](https://arxiv.org/pdf/2305.13048)
