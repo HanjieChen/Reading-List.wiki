@@ -1,3 +1,18 @@
+## Circuit Complexity & Transformers
+- [Relations among Complexity Measures](https://dl.acm.org/doi/10.1145/322123.322138) (1979)
+- [Theoretical Limitations of Self-Attention in Neural Sequence Models](https://arxiv.org/abs/1906.06755) (2019)
+- [On the Power of Saturated Transformers: A View from Circuit Complexity](https://arxiv.org/pdf/2106.16213) (2021)
+- [Formal Language Recognition by Hard Attention Transformers: Perspectives from Circuit Complexity](https://arxiv.org/pdf/2204.06618) (2022)
+- [What Makes Instruction Learning Hard? An Investigation and a New Challenge in a Synthetic Environment](https://arxiv.org/pdf/2207.00729) (2022)
+- [Transformers Learn Shortcuts to Automata](https://arxiv.org/abs/2210.10749) (2022)
+- [The Parallelism Tradeoff: Limitations of Log-Precision Transformers](https://arxiv.org/pdf/2207.00729) (2023)
+- [Towards Revealing the Mystery behind Chain of Thought: A Theoretical Perspective](https://arxiv.org/pdf/2305.15408) (2023)
+- [Chain of Thought Empowers Transformers to Solve Inherently Serial Problems](https://arxiv.org/pdf/2402.12875) (2024)
+- [A Little Depth Goes a Long Way: The Expressive Power of Log-Depth Transformers](https://arxiv.org/pdf/2503.03961) (2025)
+- [Exact Expressive Power of Transformers with Padding](https://arxiv.org/pdf/2505.18948) (2025)
+- [Transformers Learn to Implement Multi-Step Gradient Descent with Chain of Thought](https://arxiv.org/abs/2502.21212) (2025)
+
+
 ## Steering
 - [Feature Extraction and Steering for Enhanced Chain-of-Thought Reasoning in Language Models](https://arxiv.org/pdf/2505.15634)
 - [SAE-SSV: Supervised Steering in Sparse Representation Spaces for Reliable Control of Language Models](https://arxiv.org/pdf/2505.16188)
