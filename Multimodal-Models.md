@@ -9,10 +9,9 @@
 - [Unlocking multimodal mathematical reasoning via process reward model](http://arxiv.org/abs/2501.04686)
 
 - [SAIL-RL: Guiding MLLMs in When and How to Think via Dual-Reward RL Tuning](https://arxiv.org/abs/2511.02280)
-- [Video-R1: Reinforcing Video Reasoning in MLLMs] (https://arxiv.org/abs/2503.21776)
-- [DeepEyesV2: Toward Agentic Multimodal Model] (https://arxiv.org/abs/2511.05271)
-- [FrameThinker: Learning to Think with Long Videos via Multi-Turn Frame Spotlighting] (https://arxiv.org/abs/2509.24304)
-- [Thinking With Videos: Multimodal Tool-Augmented Reinforcement Learning for Long Video Reasoning] (https://arxiv.org/abs/2508.04416)
-- [Video-Thinker: Sparking "Thinking with Videos" via Reinforcement Learning] (https://arxiv.org/abs/2508.04416)
-- [FrameMind: Frame-Interleaved Video Reasoning via Reinforcement Learning] (https://arxiv.org/abs/2509.24008)
-- 
+- [Video-R1: Reinforcing Video Reasoning in MLLMs](https://arxiv.org/abs/2503.21776)
+- [DeepEyesV2: Toward Agentic Multimodal Model](https://arxiv.org/abs/2511.05271)
+- [FrameThinker: Learning to Think with Long Videos via Multi-Turn Frame Spotlighting](https://arxiv.org/abs/2509.24304)
+- [Thinking With Videos: Multimodal Tool-Augmented Reinforcement Learning for Long Video Reasoning](https://arxiv.org/abs/2508.04416)
+- [Video-Thinker: Sparking "Thinking with Videos" via Reinforcement Learning](https://arxiv.org/abs/2508.04416)
+- [FrameMind: Frame-Interleaved Video Reasoning via Reinforcement Learning](https://arxiv.org/abs/2509.24008)
