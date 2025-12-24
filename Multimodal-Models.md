@@ -6,7 +6,7 @@
 - [Latent Chain-of-Thought for Visual Reasoning](https://arxiv.org/pdf/2510.23925)
 - [Interleaved-Modal Chain-of-Thought](https://arxiv.org/pdf/2411.19488)
 - [Rethinking Chain-of-Thought Reasoning for Videos](https://arxiv.org/pdf/2512.09616)
-- [Compositional Chain-of-Thought Prompting for Large Multimodal Models] (https://arxiv.org/pdf/2311.17076)
+- [Compositional Chain-of-Thought Prompting for Large Multimodal Models](https://arxiv.org/pdf/2311.17076)
 
 
 ## Reasoning
@@ -21,4 +21,3 @@
 - [FrameMind: Frame-Interleaved Video Reasoning via Reinforcement Learning](https://arxiv.org/abs/2509.24008)
 - [When Thinking Drifts: Evidential Grounding for Robust Video Reasoning](https://arxiv.org/pdf/2510.06077)
 - [GRIT: Teaching MLLMs to Think with Images](https://arxiv.org/pdf/2505.15879)
-- 
