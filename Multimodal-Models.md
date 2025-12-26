@@ -7,7 +7,7 @@
 - [Interleaved-Modal Chain-of-Thought](https://arxiv.org/pdf/2411.19488)
 - [Rethinking Chain-of-Thought Reasoning for Videos](https://arxiv.org/pdf/2512.09616)
 - [Compositional Chain-of-Thought Prompting for Large Multimodal Models](https://arxiv.org/pdf/2311.17076)
-
+- [Latent Implicit Visual Reasoning](https://arxiv.org/pdf/2512.21218)
 
 ## Reasoning
 
