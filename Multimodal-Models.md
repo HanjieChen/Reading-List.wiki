@@ -8,6 +8,12 @@
 - [Rethinking Chain-of-Thought Reasoning for Videos](https://arxiv.org/pdf/2512.09616)
 - [Compositional Chain-of-Thought Prompting for Large Multimodal Models](https://arxiv.org/pdf/2311.17076)
 - [Latent Implicit Visual Reasoning](https://arxiv.org/pdf/2512.21218)
+- [Machine Mental Imagery: Empower Multimodal Reasoning with Latent Visual Tokens](https://arxiv.org/pdf/2506.17218)
+- [Latent Visual Reasoning](https://arxiv.org/pdf/2509.24251)
+- [Reasoning in the Dark: Interleaved Vision-Text Reasoning in Latent Space](https://arxiv.org/pdf/2510.12603)
+- [VisMem: Latent Vision Memory Unlocks Potential of Vision-Language Models](https://arxiv.org/pdf/2511.11007)
+- [Reasoning Within the Mind: Dynamic Multimodal Interleaving in Latent Space](https://arxiv.org/pdf/2512.12623)
+
 
 ## Reasoning
 
@@ -21,3 +27,4 @@
 - [FrameMind: Frame-Interleaved Video Reasoning via Reinforcement Learning](https://arxiv.org/abs/2509.24008)
 - [When Thinking Drifts: Evidential Grounding for Robust Video Reasoning](https://arxiv.org/pdf/2510.06077)
 - [GRIT: Teaching MLLMs to Think with Images](https://arxiv.org/pdf/2505.15879)
+- [Hybrid Latent Reasoning via Reinforcement Learning](https://arxiv.org/pdf/2505.18454)
