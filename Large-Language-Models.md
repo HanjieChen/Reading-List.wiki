@@ -47,6 +47,7 @@
 - [Rethinking the Role of Demonstrations: What Makes In-Context Learning Work?](https://aclanthology.org/2022.emnlp-main.759.pdf)
 
 ## Challenges and Open Questions
+- [Not All Needles Are Found: How Fact Distribution and Don’t Make It Up Prompts Shape Literal Extraction, Logical Inference, and Hallucination Risks in Long-Context LLMs](https://arxiv.org/pdf/2601.02023)
 - [Reverse That Number! Decoding Order Matters in Arithmetic Learning](https://arxiv.org/pdf/2403.05845)
 - [Premise Order Matters in Reasoning with Large Language Models](https://arxiv.org/pdf/2402.08939)
 - [Be like a Goldfish, Don’t Memorize! Mitigating Memorization in Generative LLMs](https://arxiv.org/pdf/2406.10209)
