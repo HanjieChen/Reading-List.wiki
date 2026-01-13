@@ -28,6 +28,9 @@
 
 ## Efficiency
 
+### Mixture-of-Experts (MoE)
+- [Conditional Memory via Scalable Lookup: A New Axis of Sparsity for Large Language Models](https://arxiv.org/pdf/2601.07372)
+
 ### Multi-token Prediction (MTP)
 - [ProphetNet: Predicting Future N-gram for Sequence-to-Sequence Pre-training](https://arxiv.org/pdf/2001.04063)
 - [Blockwise Parallel Decoding for Deep Autoregressive Models](https://arxiv.org/pdf/1811.03115)
