@@ -1,7 +1,10 @@
-## Representation learning
+### Test-Time Training
+- [End-to-End Test-Time Training for Long Context](https://arxiv.org/pdf/2512.23675)
+
+### Representation learning
 - [I-CON: A UNIFYING FRAMEWORK FOR REPRESENTATION LEARNING](https://arxiv.org/pdf/2504.16929)
 
-## Few-shot learning
+### Few-shot learning
 - [Generalizing from a Few Examples: A Survey on Few-Shot Learning](https://arxiv.org/pdf/1904.05046.pdf)
 - [SimpleShot: Revisiting Nearest-Neighbor Classification for Few-Shot Learning](https://arxiv.org/pdf/1911.04623v2.pdf)
 
