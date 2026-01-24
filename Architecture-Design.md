@@ -25,11 +25,14 @@
 
 ## Model Architecture
 * [Recursive Language Models](https://arxiv.org/pdf/2512.24601)
-* [PaTH Attention: Position Encoding via Accumulating Householder Transformations](https://arxiv.org/pdf/2505.16381)
+
 * [Multiverse: Your Language Models Secretly Decide How to Parallelize and Merge Generation](https://arxiv.org/abs/2506.09991)
 * [Continuous Autoregressive Language Models](https://arxiv.org/pdf/2510.27688)
 * [RWKV: Reinventing RNNs for the Transformer Era](https://arxiv.org/pdf/2305.13048)
 * [Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer](https://arxiv.org/abs/1701.06538)
+
+## Position Encoding
+* [PaTH Attention: Position Encoding via Accumulating Householder Transformations](https://arxiv.org/pdf/2505.16381)
 
 ## Concept-level Language Model
 *  [Backpack Language Models](https://arxiv.org/abs/2305.16765) - ACL 2023 outstanding paper
