@@ -1,3 +1,28 @@
+## Linear Attention
+* [Transformers Are RNNs: Fast Autoregressive Transformers with Linear Attention (2020)](https://arxiv.org/pdf/2509.25223)
+* [Linear Transformers Are Secretly Fast Weight Programmers (DeltaNet, 2021)](https://arxiv.org/pdf/2102.11174)
+* [Hungry Hungry Hippos: Towards Language Modeling with State Space Models (H3, 2022)](https://arxiv.org/abs/2212.14052)
+* [Retentive Network: A Successor to Transformer for Large Language Models (RetNet, 2023)](https://arxiv.org/abs/2307.08621)
+* [Gated Linear Attention Transformers with Hardware-Efficient Training (GLA, 2023)](https://arxiv.org/abs/2312.06635)
+* [Mamba: Linear-Time Sequence Modeling with Selective State Spaces (2023)](https://arxiv.org/abs/2312.00752)
+* [Mechanistic Design and Scaling of Hybrid Architectures (2024)](https://arxiv.org/pdf/2403.17844)
+* [Parallelizing Linear Transformers with the Delta Rule over Sequence Length (2024)](https://arxiv.org/abs/2406.06484)
+* [Learning to (Learn at Test Time): RNNs with Expressive Hidden States (TTT, 2024)](https://arxiv.org/abs/2407.04620)
+* [Transformers Are SSMs: Generalized Models and Efficient Algorithms Through Structured State Space Duality (Mamba-2, 2024)](https://arxiv.org/abs/2405)
+* [HGRN2: Gated Linear RNNs with State Expansion (2024)](https://arxiv.org/pdf/2404.07904)
+* [Gated Delta Networks: Improving Mamba2 with Delta Rule (GDN, 2024)](https://arxiv.org/abs/2412.06464)
+* [Titans: Learning to Memorize at Test Time (2024)](https://arxiv.org/pdf/2501.00663)
+* [Unlocking State-Tracking in Linear RNNs Through Negative Eigenvalues (2024)](https://arxiv.org/abs/2411.12537)
+* [A Systematic Analysis of Hybrid Linear Attention (2025)](https://arxiv.org/pdf/2507.06457)
+* [Residual Linear Attention (RLA, 2025)](https://arxiv.org/pdf/2509.25223)
+* [High Order Linear Attention (2025)](https://arxiv.org/pdf/2510.27258)
+* [Kimi Linear: An Expressive, Efficient Attention Architecture (KDA, 2025)](https://arxiv.org/abs/2510.26692)
+* [MesaNet: Sequence Modeling by Locally Optimal Test-Time Training (2025)](https://arxiv.org/abs/2506.05233)
+* [End-to-End Test-Time Training for Long Context (TTT-E2E, 2025)](https://arxiv.org/abs/2512.23675)
+* [Error-Free Linear Attention Is a Free Lunch: Exact Solution from Continuous-Time Dynamics (2025)](https://arxiv.org/pdf/2512.12602)
+* [DeltaProduct: Improving State-Tracking in Linear RNNs via Householder Products (2025)](https://openreview.net/pdf?id=nvb60szj5C)
+
+
 ## Model Architecture
 * [Recursive Language Models](https://arxiv.org/pdf/2512.24601)
 * [PaTH Attention: Position Encoding via Accumulating Householder Transformations](https://arxiv.org/pdf/2505.16381)
