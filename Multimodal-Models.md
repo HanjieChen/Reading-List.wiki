@@ -1,3 +1,6 @@
+## Interpretability
+- [LatentLens: Revealing Highly Interpretable Visual Tokens in LLMs](https://arxiv.org/pdf/2602.00462)
+
 ## Model
 - [Molmo2 Open Weights and Data for Vision-Language Models with Video Understanding and Grounding](https://www.datocms-assets.com/64837/1766008501-molmo2-tech-report.pdf)
 
