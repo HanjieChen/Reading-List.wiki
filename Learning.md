@@ -2,6 +2,7 @@
 - [End-to-End Test-Time Training for Long Context](https://arxiv.org/pdf/2512.23675)
 
 ### Representation learning
+- [Learning a Generative Meta-Model of LLM Activations](https://arxiv.org/pdf/2602.06964)
 - [I-CON: A UNIFYING FRAMEWORK FOR REPRESENTATION LEARNING](https://arxiv.org/pdf/2504.16929)
 
 ### Few-shot learning
