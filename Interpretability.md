@@ -151,6 +151,7 @@ via Lossy Data Coding and Compression](https://people.eecs.berkeley.edu/~yima/co
 - [Post-hoc Concept Bottleneck Models](https://arxiv.org/pdf/2205.15480.pdf)
 
 ## Interpretability, Explainability, Robustness
+- [TRUE: A Trustworthy Unified Explanation Framework for Large Language Model Reasoning](https://arxiv.org/pdf/2602.18905v1)
 - [From Insights to Actions: The Impact of Interpretability and Analysis Research on NLP](https://arxiv.org/pdf/2406.12618)
 - [Causal Abstraction for Faithful Model Interpretation](https://arxiv.org/pdf/2301.04709)
 - [Interpretability and Explainability: A Machine Learning Zoo Mini-tour](https://arxiv.org/pdf/2012.01805.pdf)
