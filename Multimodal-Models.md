@@ -19,7 +19,7 @@
 
 
 ## Reasoning
-
+- [Interleaved Latent Visual Reasoning with Selective Perceptual Modeling](https://arxiv.org/pdf/2512.05665)
 - [Unlocking multimodal mathematical reasoning via process reward model](http://arxiv.org/abs/2501.04686)
 - [SAIL-RL: Guiding MLLMs in When and How to Think via Dual-Reward RL Tuning](https://arxiv.org/abs/2511.02280)
 - [Video-R1: Reinforcing Video Reasoning in MLLMs](https://arxiv.org/abs/2503.21776)
