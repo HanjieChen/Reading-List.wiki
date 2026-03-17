@@ -1,3 +1,6 @@
+### Pretraining
+- [Knowledge Entropy Decay during Language Model Pretraining Hinders New Knowledge Acquisition](https://openreview.net/pdf?id=eHehzSDUFp)
+
 ### Test-Time Training
 - [End-to-End Test-Time Training for Long Context](https://arxiv.org/pdf/2512.23675)
 
