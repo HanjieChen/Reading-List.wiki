@@ -1,3 +1,4 @@
+- [Understanding Jailbreak Success: A Study of Latent Space Dynamics in Large Language Models](https://aclanthology.org/2026.eacl-long.12.pdf)
 - [EVALUATING & REDUCING DECEPTIVE DIALOGUE FROM LANGUAGE MODELS WITH MULTI-TURN RL](https://arxiv.org/pdf/2510.14318v1)
 - [Personalized Safety in LLMs: A Benchmark and A Planning-Based Agent Approach](https://arxiv.org/pdf/2505.18882)
 - [Information Retrieval Induced Safety Degradation in AI Agents](https://arxiv.org/pdf/2505.14215)
