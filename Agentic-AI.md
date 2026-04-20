@@ -1,4 +1,5 @@
 ## System
+- [AI Agents as Universal Task Solvers](https://arxiv.org/pdf/2510.12066)
 - [Multi-Agent Collaboration via Evolving Orchestration](https://arxiv.org/pdf/2505.19591)
 - [Agent Hospital: A Simulacrum of Hospital with Evolvable Medical Agents](https://arxiv.org/pdf/2405.02957)
 - [Agent ai: Surveying the horizons of multimodal interaction](https://arxiv.org/abs/2401.03568)
