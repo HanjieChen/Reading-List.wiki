@@ -1,3 +1,4 @@
+- [HarmBench: A Standardized Evaluation Framework for Automated Red Teaming and Robust Refusal](https://arxiv.org/pdf/2402.04249)
 - [Goal-Aware Identification and Rectification of Misinformation in Multi-Agent Systems](https://arxiv.org/pdf/2506.00509)
 - [Understanding Jailbreak Success: A Study of Latent Space Dynamics in Large Language Models](https://aclanthology.org/2026.eacl-long.12.pdf)
 - [EVALUATING & REDUCING DECEPTIVE DIALOGUE FROM LANGUAGE MODELS WITH MULTI-TURN RL](https://arxiv.org/pdf/2510.14318v1)
