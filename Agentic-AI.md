@@ -39,11 +39,13 @@
 - [Multi-Agent System for Comprehensive Soccer Understanding](https://arxiv.org/abs/2505.03735)
 
 ## Evaluation
+- [Relying on the Metrics of Evaluated Agents](https://arxiv.org/pdf/2402.14005)
 - [Why Do Multi-Agent LLM Systems Fail?](https://arxiv.org/pdf/2503.13657)
 - [Agent-as-a-Judge: Evaluate Agents with Agents](https://arxiv.org/abs/2410.10934)
 - [AI Agents That Matter](https://arxiv.org/pdf/2407.01502)
 - [AgentQuest: A Modular Benchmark Framework to Measure Progress and Improve LLM Agents](https://arxiv.org/abs/2404.06411)
 - [An Evaluation Mechanism of LLM-based Agents on Manipulating APIs](https://aclanthology.org/2024.findings-emnlp.267.pdf)
+
 ## Human-AI Interaction/Collaboration
 - [Towards Bidirectional Human-AI Alignment: A Systematic Review for Clarifications, Framework, and Future Directions](https://www.yihaopeng.tw/pdf/bialign.pdf)
 - [Understanding Sophia? On human interaction with artificial agents](https://link.springer.com/article/10.1007/s11097-022-09848-0)
