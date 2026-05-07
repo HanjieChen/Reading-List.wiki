@@ -1,3 +1,6 @@
+### Reinforcement Learning
+- [Outcome Rewards Do Not Guarantee Verifiable or Causally Important Reasoning](https://arxiv.org/pdf/2604.22074)
+
 ### Pretraining
 - [Knowledge Entropy Decay during Language Model Pretraining Hinders New Knowledge Acquisition](https://openreview.net/pdf?id=eHehzSDUFp)
 
