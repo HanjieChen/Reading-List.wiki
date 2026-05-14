@@ -1,3 +1,6 @@
+## Psychometrics
+- [ADAPTIVE TESTING FOR LLM EVALUATION: A PSYCHOMETRIC ALTERNATIVE TO STATIC BENCHMARKS](https://arxiv.org/pdf/2511.04689)
+
 ## LLM as a Judge
 - [HPSS: Heuristic Prompting Strategy Search for LLM Evaluators](https://arxiv.org/pdf/2502.13031)
 
