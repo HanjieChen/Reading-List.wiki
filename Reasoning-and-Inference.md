@@ -1,3 +1,4 @@
+- [Reasoning Models Don’t Always Say What They Think](https://arxiv.org/pdf/2505.05410)
 - [Do Latent Tokens Think? A Causal and Adversarial Analysis of Chain-of-Continuous-Thought](https://www.arxiv.org/pdf/2512.21711)
 - [Rethinking the Text-Vision Reasoning Imbalance in MLLMs through the Lens of Training Recipes](https://arxiv.org/pdf/2510.22836)
 - [Feature Extraction and Steering for Enhanced Chain-of-Thought Reasoning in Language Models](https://arxiv.org/pdf/2505.15634)
