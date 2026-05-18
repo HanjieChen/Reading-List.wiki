@@ -1,3 +1,4 @@
+- [Measuring Chain of Thought Faithfulness by Unlearning Reasoning Steps](https://arxiv.org/pdf/2604.09544)
 - [AI Alignment via Incentives and Correction](https://arxiv.org/pdf/2605.01643)
 - [ProSafePrune: Projected Safety Pruning for Mitigating Over-Refusal in LLMs](https://openreview.net/pdf?id=QkHKaPfRAB)
 - [HarmBench: A Standardized Evaluation Framework for Automated Red Teaming and Robust Refusal](https://arxiv.org/pdf/2402.04249)
