@@ -11,6 +11,7 @@
 - [Challenges in Trustworthy Human Evaluation of Chatbots](https://arxiv.org/pdf/2412.04363)
 
 ## Explanation/Rationale/Reasoning
+- [Measuring Chain of Thought Faithfulness by Unlearning Reasoning Steps](https://aclanthology.org/2025.emnlp-main.504v2.pdf)
 - [Evaluating Mathematical Reasoning Beyond Accuracy](https://arxiv.org/pdf/2404.05692)
 - [GLoRE: Evaluating Logical Reasoning of Large Language Models](https://arxiv.org/pdf/2310.09107)
 - [SOCREVAL: Large Language Models with the Socratic Method for Reference-Free Reasoning Evaluation](https://arxiv.org/pdf/2310.00074)
