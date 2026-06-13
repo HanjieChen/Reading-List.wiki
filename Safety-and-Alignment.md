@@ -1,3 +1,4 @@
+- [Unsafer in Many Turns: Benchmarking and Defending Multi-Turn Safety Risks in Tool-Using Agents](https://arxiv.org/pdf/2602.13379)
 - [Large Language Models Generate Harmful Content Using a Distinct, Unified Mechanism](https://arxiv.org/pdf/2604.09544)
 - [AI Alignment via Incentives and Correction](https://arxiv.org/pdf/2605.01643)
 - [ProSafePrune: Projected Safety Pruning for Mitigating Over-Refusal in LLMs](https://openreview.net/pdf?id=QkHKaPfRAB)
