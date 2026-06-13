@@ -1,3 +1,6 @@
+## Attribution
+- [Towards Long-Horizon Interpretability: Efficient and Faithful Multi-Token Attribution for Reasoning LLMs](https://arxiv.org/pdf/2602.01914) (ICML 2026)
+
 ## Circuit Complexity & Transformers
 - [Relations among Complexity Measures](https://dl.acm.org/doi/10.1145/322123.322138) (1979)
 - [Theoretical Limitations of Self-Attention in Neural Sequence Models](https://arxiv.org/abs/1906.06755) (2019)
