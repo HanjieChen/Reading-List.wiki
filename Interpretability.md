@@ -38,6 +38,7 @@ via Lossy Data Coding and Compression](https://people.eecs.berkeley.edu/~yima/co
 - [Scaling White-Box Transformers for Vision](https://arxiv.org/pdf/2405.20299)
 
 ## Information-Theoretic Analysis
+- [Information Flow Routes: Automatically Interpreting Language Models at Scale](https://aclanthology.org/2024.emnlp-main.965.pdf)
 - [How much do language models memorize?](https://arxiv.org/pdf/2505.24832)
 - [ADAPTIVE LANGUAGE MODELING USING THE MAXIMUM ENTROPY PRINCIPLE](https://aclanthology.org/H93-1021.pdf)
 - [Adaptive Statistical Language Modeling: A Maximum Entropy Approach](https://www.researchgate.net/profile/Salim-Roukos/publication/2596889_Adaptive_Statistical_Language_Modeling_A_Maximum_Entropy_Approach/links/54dca00b0cf25b09b9126f98/Adaptive-Statistical-Language-Modeling-A-Maximum-Entropy-Approach.pdf)
