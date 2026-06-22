@@ -24,8 +24,8 @@
 
 
 ## Model Architecture
+* [Parallel Loop Transformer for Efficient Test-Time Computation Scaling](https://arxiv.org/pdf/2510.24824)
 * [Recursive Language Models](https://arxiv.org/pdf/2512.24601)
-
 * [Multiverse: Your Language Models Secretly Decide How to Parallelize and Merge Generation](https://arxiv.org/abs/2506.09991)
 * [Continuous Autoregressive Language Models](https://arxiv.org/pdf/2510.27688)
 * [RWKV: Reinventing RNNs for the Transformer Era](https://arxiv.org/pdf/2305.13048)
