@@ -24,6 +24,7 @@
 
 
 ## Model Architecture
+* [LoopMoE: Unifying Iterative Computation with Mixture-of-Experts for Language Modeling](https://arxiv.org/pdf/2606.04438v1)
 * [Parallel Loop Transformer for Efficient Test-Time Computation Scaling](https://arxiv.org/pdf/2510.24824)
 * [Recursive Language Models](https://arxiv.org/pdf/2512.24601)
 * [Multiverse: Your Language Models Secretly Decide How to Parallelize and Merge Generation](https://arxiv.org/abs/2506.09991)
