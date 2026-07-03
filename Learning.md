@@ -6,6 +6,9 @@
 
 ### Test-Time Training
 - [End-to-End Test-Time Training for Long Context](https://arxiv.org/pdf/2512.23675)
+- [SHINE: A Scalable In-Context Hypernetwork for Mapping Context to LoRA in a Single Pass](https://arxiv.org/pdf/2602.06358)
+- [LatentSkill: From In-Context Textual Skills to In-Weight Latent Skills for LLM Agents](https://arxiv.org/pdf/2606.06087)
+- [Parametric Skills](https://arxiv.org/pdf/2606.30015)
 
 ### Representation learning
 - [Learning a Generative Meta-Model of LLM Activations](https://arxiv.org/pdf/2602.06964)
