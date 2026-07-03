@@ -1,3 +1,7 @@
+## Looped Transformers
+* [Training-Free Looped Transformers](https://arxiv.org/pdf/2605.23872)
+* [LoopMoE: Unifying Iterative Computation with Mixture-of-Experts for Language Modeling](https://arxiv.org/pdf/2606.04438v1)
+
 ## Linear Attention
 * [Transformers Are RNNs: Fast Autoregressive Transformers with Linear Attention (2020)](https://arxiv.org/pdf/2509.25223)
 * [Linear Transformers Are Secretly Fast Weight Programmers (DeltaNet, 2021)](https://arxiv.org/pdf/2102.11174)
