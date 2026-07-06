@@ -1,4 +1,5 @@
 ### Reinforcement Learning
+- [Just-In-Time Reinforcement Learning: Continual Learning in LLM Agents Without Gradient Updates](https://arxiv.org/pdf/2601.18510)
 - [Outcome Rewards Do Not Guarantee Verifiable or Causally Important Reasoning](https://arxiv.org/pdf/2604.22074)
 
 ### Pretraining
