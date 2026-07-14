@@ -47,6 +47,7 @@
 - [Multi-Agent System for Comprehensive Soccer Understanding](https://arxiv.org/abs/2505.03735)
 
 ## Evaluation
+- [On the Resilience of LLM-Based Multi-Agent Collaboration with Faulty Agents](https://arxiv.org/pdf/2408.00989)
 - [Relying on the Metrics of Evaluated Agents](https://arxiv.org/pdf/2402.14005)
 - [Why Do Multi-Agent LLM Systems Fail?](https://arxiv.org/pdf/2503.13657)
 - [Agent-as-a-Judge: Evaluate Agents with Agents](https://arxiv.org/abs/2410.10934)
