@@ -6,6 +6,7 @@
 - [Knowledge Entropy Decay during Language Model Pretraining Hinders New Knowledge Acquisition](https://openreview.net/pdf?id=eHehzSDUFp)
 
 ### Test-Time Training
+- [Self-Guided Test-Time Training for Long-Context LLMs](https://arxiv.org/pdf/2607.09415)
 - [End-to-End Test-Time Training for Long Context](https://arxiv.org/pdf/2512.23675)
 - [SHINE: A Scalable In-Context Hypernetwork for Mapping Context to LoRA in a Single Pass](https://arxiv.org/pdf/2602.06358)
 - [LatentSkill: From In-Context Textual Skills to In-Weight Latent Skills for LLM Agents](https://arxiv.org/pdf/2606.06087)
