@@ -1,4 +1,5 @@
 ## Looped Transformers
+* [Parcae: Scaling Laws For Stable Looped Language Models](https://arxiv.org/pdf/2604.12946)
 * [Training-Free Looped Transformers](https://arxiv.org/pdf/2605.23872)
 * [LoopMoE: Unifying Iterative Computation with Mixture-of-Experts for Language Modeling](https://arxiv.org/pdf/2606.04438v1)
 
