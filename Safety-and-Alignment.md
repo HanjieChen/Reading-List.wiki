@@ -1,3 +1,4 @@
+- [International AI Safety Report 2026](https://arxiv.org/pdf/2602.21012)
 - [Multi-Agent Risks from Advanced AI](https://arxiv.org/pdf/2502.14143)
 - [Distributional AGI Safety](https://arxiv.org/pdf/2512.16856)
 - [Unsafer in Many Turns: Benchmarking and Defending Multi-Turn Safety Risks in Tool-Using Agents](https://arxiv.org/pdf/2602.13379)
