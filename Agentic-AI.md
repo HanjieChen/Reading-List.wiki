@@ -2,6 +2,7 @@
 - [Critique of Agent Model](https://arxiv.org/pdf/2606.23991)
 
 ## Method
+- [Emergent Coordination in Multi-Agent Language Models](https://arxiv.org/pdf/2510.05174)
 - [Enabling Agents to Communicate Entirely in Latent Space](https://aclanthology.org/2026.acl-long.1248.pdf)
 - [EVOCHAMBER: Test-Time Co-evolution of Multi-Agent System at Individual, Team, and Population Scales](https://arxiv.org/pdf/2605.11136)
 - [AgentNet: Decentralized Evolutionary Coordination for LLM-based Multi-Agent Systems](https://proceedings.neurips.cc/paper_files/paper/2025/file/9a379c1b05793d1c42dc832269834515-Paper-Conference.pdf)
