@@ -2,6 +2,7 @@
 - [Critique of Agent Model](https://arxiv.org/pdf/2606.23991)
 
 ## Method
+- [Multi-Agent LLMs Fail to Explore Each Other](https://arxiv.org/pdf/2607.11250)
 - [Emergent Coordination in Multi-Agent Language Models](https://arxiv.org/pdf/2510.05174)
 - [Enabling Agents to Communicate Entirely in Latent Space](https://aclanthology.org/2026.acl-long.1248.pdf)
 - [EVOCHAMBER: Test-Time Co-evolution of Multi-Agent System at Individual, Team, and Population Scales](https://arxiv.org/pdf/2605.11136)
@@ -15,6 +16,7 @@
 - [RECONCILE: Round-Table Conference Improves Reasoning via Consensus among Diverse LLMs](https://arxiv.org/abs/2309.13007)
 
 ## Benchmark
+- [Harnessing the Collective Intelligence of AI Agents in the Wild for New Discoveries](https://arxiv.org/pdf/2606.10402)
 - [Autonomous Agents for Collaborative Task under Information Asymmetry](https://proceedings.neurips.cc/paper_files/paper/2024/file/0534abc9e6db91683d82186ef0d68202-Paper-Conference.pdf)
 - [Agents' Last Exam](https://arxiv.org/pdf/2606.05405)
 - [Why Do Multi-Agent LLM Systems Fail?](https://proceedings.neurips.cc/paper_files/paper/2025/file/b1041e52d3be19f0a9bc491657488e4a-Paper-Datasets_and_Benchmarks_Track.pdf)
