@@ -1,3 +1,6 @@
+## Open-World Evaluation
+- [Open-World Evaluations for Measuring Frontier AI Capabilities](https://arxiv.org/pdf/2605.20520)
+
 ## Psychometrics
 - [ADAPTIVE TESTING FOR LLM EVALUATION: A PSYCHOMETRIC ALTERNATIVE TO STATIC BENCHMARKS](https://arxiv.org/pdf/2511.04689)
 
