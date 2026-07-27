@@ -1,6 +1,9 @@
 ## Opinion
 - [Critique of Agent Model](https://arxiv.org/pdf/2606.23991)
 
+## Behavior
+- [Stay Focused: Problem Drift in Multi-Agent Debate](https://arxiv.org/pdf/2502.19559)
+
 ## Method
 - [Multi-Agent LLMs Fail to Explore Each Other](https://arxiv.org/pdf/2607.11250)
 - [Emergent Coordination in Multi-Agent Language Models](https://arxiv.org/pdf/2510.05174)
