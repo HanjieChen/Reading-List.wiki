@@ -1,4 +1,5 @@
 ## Interpretability
+- [DISCOVERING AND STEERING INTERPRETABLE CONCEPTS IN LARGE GENERATIVE MUSIC MODELS](https://arxiv.org/pdf/2505.18186)
 - [Revelio: Interpreting and leveraging semantic information in diffusion models](https://arxiv.org/pdf/2411.16725)
 - [Circuit Tracing in Vision–Language Models: Understanding the Internal Mechanisms of Multimodal Thinking](https://arxiv.org/pdf/2602.20330)
 - [SAE-V: Interpreting Multimodal Models for Enhanced Alignment](https://arxiv.org/pdf/2502.17514)
