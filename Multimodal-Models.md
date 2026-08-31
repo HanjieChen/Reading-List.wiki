@@ -1,4 +1,5 @@
 ## Interpretability
+- [Revelio: Interpreting and leveraging semantic information in diffusion models](https://arxiv.org/pdf/2411.16725)
 - [Circuit Tracing in Vision–Language Models: Understanding the Internal Mechanisms of Multimodal Thinking](https://arxiv.org/pdf/2602.20330)
 - [SAE-V: Interpreting Multimodal Models for Enhanced Alignment](https://arxiv.org/pdf/2502.17514)
 - [Inside-Out: Measuring Generalization in Vision Transformers Through Inner Workings](https://arxiv.org/pdf/2604.08192)
