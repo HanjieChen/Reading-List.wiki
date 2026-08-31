@@ -1,5 +1,5 @@
 ## Interpretability
-- [SAE-V: Interpreting Multimodal Models for Enhanced Alignment](https://openreview.net/pdf?id=S4HPn5Bo6k)
+- [SAE-V: Interpreting Multimodal Models for Enhanced Alignment](https://arxiv.org/pdf/2502.17514)
 - [Inside-Out: Measuring Generalization in Vision Transformers Through Inner Workings](https://arxiv.org/pdf/2604.08192)
 - [LatentLens: Revealing Highly Interpretable Visual Tokens in LLMs](https://arxiv.org/pdf/2602.00462)
 
