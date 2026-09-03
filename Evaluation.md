@@ -58,7 +58,8 @@
 - [On the Possibilities of AI-Generated Text Detection](https://arxiv.org/pdf/2304.04736.pdf)
 - [MAUVE: Measuring the Gap Between Neural Text and Human Text using Divergence Frontiers](https://proceedings.neurips.cc/paper/2021/file/260c2432a0eecc28ce03c10dadc078a4-Paper.pdf)
 
-## Dataset
+## Data
+- [Measuring Data Diversity for Instruction Tuning: A Systematic Analysis and A Reliable Metric](https://arxiv.org/pdf/2502.17184)
 - [Socratic Question Generation: A Novel Dataset, Models, and Evaluation](https://aclanthology.org/2023.eacl-main.12.pdf)
 
 ## Meta-Evaluation
