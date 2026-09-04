@@ -56,6 +56,7 @@ via Lossy Data Coding and Compression](https://people.eecs.berkeley.edu/~yima/co
 - [Information-Theoretic Generalization Bounds for Deep Neural Networks](https://arxiv.org/pdf/2404.03176)
 
 ## Mechanistic Interpretability
+- [Natural Language Autoencoders Produce Unsupervised Explanations of LLM Activations](https://transformer-circuits.pub/2026/nla/index.html#introduction)
 - [Weight-sparse transformers have interpretable circuits](https://arxiv.org/pdf/2511.13653)
 - [Superposition Yields Robust Neural Scaling](https://openreview.net/pdf?id=knPz7gtjPW)
 - [Interpreting and Steering LLMs with Mutual Information-based Explanations on Sparse Autoencoders](https://arxiv.org/pdf/2502.15576)
