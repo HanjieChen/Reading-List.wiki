@@ -1,3 +1,4 @@
+- [A Self-Evolving Multi-Agent Framework Defense against LLM Jailbreak Attacks](https://arxiv.org/pdf/2608.26008)
 - [Token-level Data Selection for Safe LLM Fine-tuning](https://arxiv.org/pdf/2603.01185)
 - [International AI Safety Report 2026](https://arxiv.org/pdf/2602.21012)
 - [Multi-Agent Risks from Advanced AI](https://arxiv.org/pdf/2502.14143)
