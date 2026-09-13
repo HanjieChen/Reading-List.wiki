@@ -1,3 +1,4 @@
+- [AuditBench: Evaluating Alignment Auditing Techniques on Models with Hidden Behaviors](https://arxiv.org/pdf/2602.22755v1)
 - [Why are AI agents lying, cheating and coordinating?](https://yoshuabengio.org/en/publication/why-are-ai-agents-lying-cheating-and-coordinating)
 - [A Self-Evolving Multi-Agent Framework Defense against LLM Jailbreak Attacks](https://arxiv.org/pdf/2608.26008)
 - [Token-level Data Selection for Safe LLM Fine-tuning](https://arxiv.org/pdf/2603.01185)
