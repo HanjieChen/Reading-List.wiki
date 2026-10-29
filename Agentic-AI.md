@@ -2,6 +2,7 @@
 - [Critique of Agent Model](https://arxiv.org/pdf/2606.23991)
 
 ## Behavior
+- [Learning to Steer LLM Agents and Multi-Agent Systems](https://arxiv.org/pdf/2610.22316)
 - [Stay Focused: Problem Drift in Multi-Agent Debate](https://arxiv.org/pdf/2502.19559)
 
 ## Method
