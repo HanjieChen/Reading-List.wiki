@@ -56,6 +56,7 @@ via Lossy Data Coding and Compression](https://people.eecs.berkeley.edu/~yima/co
 - [Information-Theoretic Generalization Bounds for Deep Neural Networks](https://arxiv.org/pdf/2404.03176)
 
 ## Mechanistic Interpretability
+- [Shaping & Monitoring Models through their Internal Representations](https://static.goodfire.ai/mechanistic-shaping/mechanistic-shaping.pdf)
 - [Building Better Activation Oracles](https://arxiv.org/pdf/2512.15674)
 - [Activation Oracles: Training and Evaluating LLMs as General-Purpose Activation Explainers](https://arxiv.org/pdf/2606.02609v1)
 - [Natural Language Autoencoders Produce Unsupervised Explanations of LLM Activations](https://transformer-circuits.pub/2026/nla/index.html#introduction)
