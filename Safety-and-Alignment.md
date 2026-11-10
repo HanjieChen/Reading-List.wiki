@@ -1,3 +1,4 @@
+- [Understanding AI from the Inside: The State of Mechanistic Interpretability for AI Safety](https://arxiv.org/pdf/2611.08438)
 - [AuditBench: Evaluating Alignment Auditing Techniques on Models with Hidden Behaviors](https://arxiv.org/pdf/2602.22755v1)
 - [Why are AI agents lying, cheating and coordinating?](https://yoshuabengio.org/en/publication/why-are-ai-agents-lying-cheating-and-coordinating)
 - [A Self-Evolving Multi-Agent Framework Defense against LLM Jailbreak Attacks](https://arxiv.org/pdf/2608.26008)
