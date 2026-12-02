@@ -6,6 +6,7 @@
 - [Stay Focused: Problem Drift in Multi-Agent Debate](https://arxiv.org/pdf/2502.19559)
 
 ## Method
+- [s3: Simple Scaling of Swarms via Cooperative Multi-agent RL](https://arxiv.org/pdf/2611.08615)
 - [Consolidating Reasoning with Test-Time Training](https://arxiv.org/pdf/2611.02104)
 - [Social Agents: Collective Intelligence Improves LLM Predictions](https://proceedings.iclr.cc/paper_files/paper/2026/file/1b4c78c268c0660b78b3e05c752b915a-Paper-Conference.pdf)
 - [Multi-Agent LLMs Fail to Explore Each Other](https://arxiv.org/pdf/2607.11250)
