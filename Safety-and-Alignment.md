@@ -1,3 +1,4 @@
+- [Superficial Safety Alignment Hypothesis](https://proceedings.iclr.cc/paper_files/paper/2026/file/eab780aff8d47494e203f96af54f9425-Paper-Conference.pdf)
 - [ALPHASTEER: LEARNING REFUSAL STEERING WITH PRINCIPLED NULL-SPACE CONSTRAINT](https://proceedings.iclr.cc/paper_files/paper/2026/file/2b6a012bf448722524531421ff76b31f-Paper-Conference.pdf)
 - [Understanding AI from the Inside: The State of Mechanistic Interpretability for AI Safety](https://arxiv.org/pdf/2611.08438)
 - [AuditBench: Evaluating Alignment Auditing Techniques on Models with Hidden Behaviors](https://arxiv.org/pdf/2602.22755v1)
