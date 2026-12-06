@@ -23,6 +23,7 @@
 - [RECONCILE: Round-Table Conference Improves Reasoning via Consensus among Diverse LLMs](https://arxiv.org/abs/2309.13007)
 
 ## Benchmark
+- [AgentSociety 2: An Integrated Research Environment for Executable Social Science](https://arxiv.org/pdf/2607.11895)
 - [Harnessing the Collective Intelligence of AI Agents in the Wild for New Discoveries](https://arxiv.org/pdf/2606.10402)
 - [Autonomous Agents for Collaborative Task under Information Asymmetry](https://proceedings.neurips.cc/paper_files/paper/2024/file/0534abc9e6db91683d82186ef0d68202-Paper-Conference.pdf)
 - [Agents' Last Exam](https://arxiv.org/pdf/2606.05405)
