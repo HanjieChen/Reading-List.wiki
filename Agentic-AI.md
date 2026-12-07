@@ -1,4 +1,5 @@
 ## Opinion
+- [Advances and Challenges in Foundation Agents: From Brain-Inspired Intelligence to Evolutionary, Collaborative, and Safe Systems](https://arxiv.org/pdf/2504.01990)
 - [Critique of Agent Model](https://arxiv.org/pdf/2606.23991)
 
 ## Behavior
