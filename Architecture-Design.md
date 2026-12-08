@@ -1,9 +1,14 @@
-## Novel Language Models
-* [Nemotron-Cascade: Scaling Cascaded Reinforcement Learning for General-Purpose Reasoning Models](https://openreview.net/pdf?id=96v36aMNTx)
+## Novel Language Model Architecture
 * [Looped Diffusion Language Models](https://arxiv.org/pdf/2605.26106)
 * [Parcae: Scaling Laws For Stable Looped Language Models](https://arxiv.org/pdf/2604.12946)
 * [Training-Free Looped Transformers](https://arxiv.org/pdf/2605.23872)
 * [LoopMoE: Unifying Iterative Computation with Mixture-of-Experts for Language Modeling](https://arxiv.org/pdf/2606.04438v1)
+* [Parallel Loop Transformer for Efficient Test-Time Computation Scaling](https://arxiv.org/pdf/2510.24824)
+* [Recursive Language Models](https://arxiv.org/pdf/2512.24601)
+* [Multiverse: Your Language Models Secretly Decide How to Parallelize and Merge Generation](https://arxiv.org/abs/2506.09991)
+* [Continuous Autoregressive Language Models](https://arxiv.org/pdf/2510.27688)
+* [RWKV: Reinventing RNNs for the Transformer Era](https://arxiv.org/pdf/2305.13048)
+* [Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer](https://arxiv.org/abs/1701.06538)
 
 ## Linear Attention
 * [Transformers Are RNNs: Fast Autoregressive Transformers with Linear Attention (2020)](https://arxiv.org/pdf/2509.25223)
@@ -29,16 +34,6 @@
 * [Error-Free Linear Attention Is a Free Lunch: Exact Solution from Continuous-Time Dynamics (2025)](https://arxiv.org/pdf/2512.12602)
 * [DeltaProduct: Improving State-Tracking in Linear RNNs via Householder Products (2025)](https://openreview.net/pdf?id=nvb60szj5C)
 
-
-## Model Architecture
-* [LoopMoE: Unifying Iterative Computation with Mixture-of-Experts for Language Modeling](https://arxiv.org/pdf/2606.04438v1)
-* [Parallel Loop Transformer for Efficient Test-Time Computation Scaling](https://arxiv.org/pdf/2510.24824)
-* [Recursive Language Models](https://arxiv.org/pdf/2512.24601)
-* [Multiverse: Your Language Models Secretly Decide How to Parallelize and Merge Generation](https://arxiv.org/abs/2506.09991)
-* [Continuous Autoregressive Language Models](https://arxiv.org/pdf/2510.27688)
-* [RWKV: Reinventing RNNs for the Transformer Era](https://arxiv.org/pdf/2305.13048)
-* [Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer](https://arxiv.org/abs/1701.06538)
-
 ## Position Encoding
 * [PaTH Attention: Position Encoding via Accumulating Householder Transformations](https://arxiv.org/pdf/2505.16381)
 
@@ -61,8 +56,6 @@
 * [Diffusion-LM Improves Controllable Text Generation](https://proceedings.neurips.cc/paper_files/paper/2022/file/1be5bc25d50895ee656b8c2d9eb89d6a-Paper-Conference.pdf) 
 * [Large Language Diffusion Models](https://arxiv.org/pdf/2502.09992) 
 * [Constrained Decoding of Diffusion LLMs with Context-Free Grammars](https://arxiv.org/pdf/2508.10111)
-
-## Efficiency
 
 ### Mixture-of-Experts (MoE)
 - [Conditional Memory via Scalable Lookup: A New Axis of Sparsity for Large Language Models](https://arxiv.org/pdf/2601.07372)
