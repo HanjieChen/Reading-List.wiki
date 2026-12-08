@@ -1,4 +1,5 @@
-## Looped Language Models
+## Novel Language Models
+* [Nemotron-Cascade: Scaling Cascaded Reinforcement Learning for General-Purpose Reasoning Models](https://openreview.net/pdf?id=96v36aMNTx)
 * [Looped Diffusion Language Models](https://arxiv.org/pdf/2605.26106)
 * [Parcae: Scaling Laws For Stable Looped Language Models](https://arxiv.org/pdf/2604.12946)
 * [Training-Free Looped Transformers](https://arxiv.org/pdf/2605.23872)
