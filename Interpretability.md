@@ -24,12 +24,12 @@
 ## Agentic Interpretability
 - [Because we have LLMs, we Can and Should Pursue Agentic Interpretability](https://arxiv.org/pdf/2506.12152)
 
-## Algorithmic learning theory
+## Representation and Theory
+- [Prediction Under Imperfect Compression: A Theory of Approximate MDL](https://openreview.net/pdf?id=id5F8lsOvb)
+- [Geometry-Aware Similarity Metrics for Neural Representations on Riemannian and Statistical Manifolds](https://openreview.net/pdf?id=evbVz4WWXN)
 - [Learning Universal Predictors](https://arxiv.org/pdf/2405.20299)
 - [Language Modeling Is Compression](https://arxiv.org/abs/2309.10668)
 - [Neural Networks and the Chomsky Hierarchy](https://arxiv.org/pdf/2207.02098)
-
-## Rate-Distortion Theory
 - [Segmentation of Multivariate Mixed Data
 via Lossy Data Coding and Compression](https://people.eecs.berkeley.edu/~yima/coding/papers/Ma2007-PAMI.pdf)
 - [Learning Diverse and Discriminative Representations via the Principle of Maximal Coding Rate Reduction](https://arxiv.org/abs/2006.08558)
