@@ -3,10 +3,11 @@
 - [Critique of Agent Model](https://arxiv.org/pdf/2606.23991)
 
 ## Behavior
-- [Learning to Steer LLM Agents and Multi-Agent Systems](https://arxiv.org/pdf/2610.22316)
+- [Recursive Collective Intelligence: Emergence on an Equal-Budget Ladder in Multi-Agent LLM Systems](https://arxiv.org/pdf/2611.32606v1)
 - [Stay Focused: Problem Drift in Multi-Agent Debate](https://arxiv.org/pdf/2502.19559)
 
 ## Method
+- [AgentArk: Distilling Multi-Agent Intelligence into a Single LLM Agent](https://arxiv.org/pdf/2602.03955)
 - [AgentArk: Distilling Multi-Agent Intelligence into a Single LLM Agent](https://arxiv.org/pdf/2602.03955)
 - [s3: Simple Scaling of Swarms via Cooperative Multi-agent RL](https://arxiv.org/pdf/2611.08615)
 - [Consolidating Reasoning with Test-Time Training](https://arxiv.org/pdf/2611.02104)
